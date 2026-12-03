@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T01:11:51.902467+00:00",
+  "source": "follow-builders feeds",
+  "x": {
+    "generatedAt": "2026-12-02T06:39:27.833Z",
+    "lookbackHours": 24,
+    "x": [
+      {
+        "source": "x",
+        "name": "Swyx",
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+        "tweets": [
+          {
+            "id": "2127886875285463080",
+            "text": "reasons why your app is slow\n\nAcross full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**:\n\n### 1. Over-eager code splitting (\"click-time waterfalls\")\n- **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall.\n- **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically.\n\n### 2. Auth & DB middleware taxing every byte\n- **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens.\n- **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching.\n\n### 3. Treating immutable media as mutable\n- **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek.\n- **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` versioned URLs).\n\n### 4. Startup fan-out & accidental reactive polling loops\n- **Symptom:** Mounting a page fires 6–10 independent `useEffect` calls; active-item polling re-fetches entire list endpoints instead of just the active ID; derived hooks (like a badge count keyed on `items.length`) accidentally re-fire on every background page load.\n- **Rule of thumb:** Collapse initial boot into one batched `/api/bootstrap` call, poll only active IDs at higher frequency, and keep pagination state decoupled from live-delta watchers.\n\n### 5. Background traffic starving foreground interactions\n- **Symptom:** Eager full-history pagination, unbounded `for` loops of `fetch()`, or `<video preload=\"metadata\">` inside thumbnail strips saturate the same origin's connection pool and main thread right when the user clicks something.\n- **Rule of thumb:** Pause or throttle background sync while active jobs or modals are open, cap concurrency (e.g. 3–4) + batch state updates, never mount `<video>` for thumbnails, and use `content-visibility: auto` + `decoding=\"async\"` on long grids.\n\n### 6. Serial I/O & cold starts inside AI/inference pipelines\n- **Symptom:** Uploading inputs in a sequential `for` loop, awaiting DB writes on every stream progress tick, paying durable Workflow checkpoint overhead for no-op steps, and waiting until *Submit* to boot a cold browser/sandbox/model container.\n- **Rule of thumb:** Parallelize independent prep reads/uploads, batch DB writes, throttle non-critical progress writes, fold idempotent steps, and **pre-warm heavy infrastructure on user intent** (e.g. focusing the composer).\n\n### 7. Re-paying multimodal/extraction costs on the hot path\n- **Symptom:** Reading megabytes from object storage, base64-encoding, and sending full images to a vision model on every generation instead of once.\n- **Rule of thumb:** Extract structured text descriptors asynchronously on upload/import (`waitUntil`), so generation-time inference runs on a fast text-only path.\n\n### 8. Missing perceived-performance scaffolding\n- **Symptom:** Even a 300ms API feels slow if every reload shows a blank spinner, every toggle freezes until the server responds, images pop in with layout shift, and long AI jobs hide intermediate output until 100%.\n- **Rule of thumb:**\n  - **Stale-while-revalidate caches** (`localStorage` for boot, module memory for dialogs) → 0 ms repeat opens.\n  - **Optimistic UI** with rollback on toggles, deletes, and submits.\n  - **Progressive output** (surface 50% previews / streamed tokens immediately).\n  - **Known dimensions + skeletons + ±2 prefetching** in galleries, lightboxes, and swipe stacks.",
+            "createdAt": "2026-12-01T22:05:39.000Z",
+            "url": "https://x.com/swyx/status/2127886875285463080",
+            "likes": 6,
+            "retweets": 0,
+            "replies": 2,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127866793515688334",
+            "text": "anyway here's GDM on Gemini 4 posttraining https://t.co/PV7iSd6u4K\n\npodcast plug!",
+            "createdAt": "2026-12-01T20:45:52.000Z",
+            "url": "https://x.com/swyx/status/2127866793515688334",
+            "likes": 5,
+            "retweets": 0,
+            "replies": 1,
+            "isQuote": true,
+            "quotedTweetId": "2127866374819332408"
+          },
+          {
+            "id": "2127851987467444559",
+            "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly gripe i have is CUA is still kinda ass compared to Codex",
+            "createdAt": "2026-12-01T19:47:02.000Z",
+            "url": "https://x.com/swyx/status/2127851987467444559",
+            "likes": 374,
+            "retweets": 11,
+            "replies": 144,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thibault Sottiaux",
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "tweets": [
+          {
+            "id": "2127987172976529572",
+            "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+            "createdAt": "2026-12-02T04:44:12.000Z",
+            "url": "https://x.com/thsottiaux/status/2127987172976529572",
+            "likes": 4184,
+            "retweets": 264,
+            "replies": 1026,
+            "isQuote": true,
+            "quotedTweetId": "2127647342405054646"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Yang",
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "tweets": [
+          {
+            "id": "2127991805526634948",
+            "text": "I think @OpenAI's  models are still the best at browser / computer use and if you think about all the random online forms, busywork, and BS we have to deal with when interacting with legacy websites it's a very important use case for 99% of the population.\n\nTrying to book some hotels and restaurants for an upcoming Japan trip and Codex has been a lifesaver.\n\nI'll be really curious to understand how they made browser use so good or how do you train a model to become good at this.",
+            "createdAt": "2026-12-02T05:02:37.000Z",
+            "url": "https://x.com/petergyang/status/2127991805526634948",
+            "likes": 18,
+            "retweets": 0,
+            "replies": 16,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127889697485750625",
+            "text": "This is very true you can tell every corner of GTA 6 was handcrafted by someone who cares. \n\nKind of the opposite of using AI to generate slop city. \n\nTwo favorite moments so far are endings of chapter 1 and 3. https://t.co/Ag8XeonD7r",
+            "createdAt": "2026-12-01T22:16:52.000Z",
+            "url": "https://x.com/petergyang/status/2127889697485750625",
+            "likes": 27,
+            "retweets": 0,
+            "replies": 5,
+            "isQuote": true,
+            "quotedTweetId": "2127878696308822509"
+          },
+          {
+            "id": "2127875894249480476",
+            "text": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.\n\nI still remember just a few months ago people were saying Gemini was over.\n\nOpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
+            "createdAt": "2026-12-01T21:22:01.000Z",
+            "url": "https://x.com/petergyang/status/2127875894249480476",
+            "likes": 193,
+            "retweets": 5,
+            "replies": 40,
+            "isQuote": true,
+            "quotedTweetId": "2127609812204540304"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thariq",
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "tweets": [
+          {
+            "id": "2127804892097994848",
+            "text": "This is why what I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they understand the goal.",
+            "createdAt": "2026-12-01T16:39:53.000Z",
+            "url": "https://x.com/trq212/status/2127804892097994848",
+            "likes": 433,
+            "retweets": 20,
+            "replies": 28,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127804890743193701",
+            "text": "This is also what makes building with AI hard. You need to  make sure the agent is also aligned with your continually evolving thinking, or you will end up with a product with a bunch of conflicting ideas in it.\n\n(though this is also what made building products with a team hard)",
+            "createdAt": "2026-12-01T16:39:53.000Z",
+            "url": "https://x.com/trq212/status/2127804890743193701",
+            "likes": 351,
+            "retweets": 12,
+            "replies": 17,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127804889002566007",
+            "text": "I think a similar dynamic applies to building/coding. \n\nYou can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making. https://t.co/VQp1ucgjyP",
+            "createdAt": "2026-12-01T16:39:52.000Z",
+            "url": "https://x.com/trq212/status/2127804889002566007",
+            "likes": 2141,
+            "retweets": 78,
+            "replies": 63,
+            "isQuote": true,
+            "quotedTweetId": "2127492331205234698"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Amjad Masad",
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "tweets": [
+          {
+            "id": "2127942418897191188",
+            "text": "Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.\n\nGetting into the open-weight model game makes perfect sense. https://t.co/Qyg3pmSOsK",
+            "createdAt": "2026-12-02T01:46:22.000Z",
+            "url": "https://x.com/amasad/status/2127942418897191188",
+            "likes": 1724,
+            "retweets": 66,
+            "replies": 79,
+            "isQuote": true,
+            "quotedTweetId": "2127828099622695164"
+          },
+          {
+            "id": "2127913287253942485",
+            "text": "United at last https://t.co/sHOZlwIibQ",
+            "createdAt": "2026-12-01T23:50:37.000Z",
+            "url": "https://x.com/amasad/status/2127913287253942485",
+            "likes": 1953,
+            "retweets": 72,
+            "replies": 29,
+            "isQuote": true,
+            "quotedTweetId": "1786965631025160498"
+          },
+          {
+            "id": "2127843137121128519",
+            "text": "Replit for government-related research! https://t.co/HAbdn2pssq",
+            "createdAt": "2026-12-01T19:11:51.000Z",
+            "url": "https://x.com/amasad/status/2127843137121128519",
+            "likes": 47,
+            "retweets": 1,
+            "replies": 15,
+            "isQuote": true,
+            "quotedTweetId": "2127787080721838115"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Guillermo Rauch",
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "tweets": [
+          {
+            "id": "2127953419788865985",
+            "text": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company https://t.co/z1RoSVqoNk",
+            "createdAt": "2026-12-02T02:30:05.000Z",
+            "url": "https://x.com/rauchg/status/2127953419788865985",
+            "likes": 307,
+            "retweets": 12,
+            "replies": 34,
+            "isQuote": true,
+            "quotedTweetId": "2127881504772817312"
+          },
+          {
+            "id": "2127907745345229302",
+            "text": "https://t.co/iqlDKI94CM",
+            "createdAt": "2026-12-01T23:28:35.000Z",
+            "url": "https://x.com/rauchg/status/2127907745345229302",
+            "likes": 442,
+            "retweets": 34,
+            "replies": 40,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127882907654172787",
+            "text": "3,000*",
+            "createdAt": "2026-12-01T21:49:53.000Z",
+            "url": "https://x.com/rauchg/status/2127882907654172787",
+            "likes": 18,
+            "retweets": 1,
+            "replies": 3,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Aaron Levie",
+        "handle": "levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "tweets": [
+          {
+            "id": "2127974157589860732",
+            "text": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
+            "createdAt": "2026-12-02T03:52:29.000Z",
+            "url": "https://x.com/levie/status/2127974157589860732",
+            "likes": 130,
+            "retweets": 10,
+            "replies": 32,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Ryo Lu",
+        "handle": "ryolu_",
+        "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+        "tweets": [
+          {
+            "id": "2127942659813900297",
+            "text": "https://t.co/90A80t2Kcy",
+            "createdAt": "2026-12-02T01:47:20.000Z",
+            "url": "https://x.com/ryolu_/status/2127942659813900297",
+            "likes": 11,
+            "retweets": 0,
+            "replies": 0,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127942629627404612",
+            "text": "software as a medium\n\nevery feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.\n\nbut the ideas stay.\n\na way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them. they become part of how we think, what we expect, and what we can imagine making next.\n\nsoftware is a kind of mind virus. a bundle of concepts stitched together, compiled into code, and distributed to the world. the code gets it onto your computer. using it gets it into your mind.\n\ni used to hate when people copied my work. it felt like someone was stealing something in my mind. now it feels good to see an idea somewhere else, especially when someone has taken it somewhere i never would have. the original product can disappear, but something of it is still alive.\n\nsoftware evolves through this kind of inheritance. borrowing, mutation, recombination. an idea finds a new context, meets another idea, becomes something neither creator anticipated.\n\npushing the boundaries of software takes more than reproducing what already exists. it takes exploration. but that doesn't mean the old ideas were wrong. often they need fresh blood, new skin, a different relationship with the world we live in now. something that was impossible, inaccessible, or simply overlooked can suddenly have a place.\n\nthe work is knowing what to carry forward and having the imagination to discover what it could become.\n\nthis is why i think software belongs as much to the humanities as to engineering. science helps us understand what is possible. engineering helps us make it work. neither alone tells us what is worth making, or what kind of life it invites us to live.\n\ni want to approach software like writing a play or composing a score that plays on forever. something people can inhabit, interpret, and carry forward. something that leaves room for performances its author will never see.\n\nthe version we ship is temporary. the medium is how an idea keeps finding new life in other people's hands.",
+            "createdAt": "2026-12-02T01:47:12.000Z",
+            "url": "https://x.com/ryolu_/status/2127942629627404612",
+            "likes": 395,
+            "retweets": 30,
+            "replies": 18,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127930953708585082",
+            "text": "life in taipei has been great 😌 https://t.co/vyrrRkH33s",
+            "createdAt": "2026-12-02T01:00:49.000Z",
+            "url": "https://x.com/ryolu_/status/2127930953708585082",
+            "likes": 347,
+            "retweets": 3,
+            "replies": 11,
+            "isQuote": true,
+            "quotedTweetId": "2127799155003457551"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Garry Tan",
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "tweets": [
+          {
+            "id": "2127922763222622336",
+            "text": "I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* \n\nHow? Fair access to: \nfrontier models\napp stores\nad networks\nsearch engines\nagent recommendations https://t.co/h4CW3zdewo",
+            "createdAt": "2026-12-02T00:28:16.000Z",
+            "url": "https://x.com/garrytan/status/2127922763222622336",
+            "likes": 81,
+            "retweets": 12,
+            "replies": 19,
+            "isQuote": true,
+            "quotedTweetId": "2127897452577518033"
+          },
+          {
+            "id": "2127914981224312908",
+            "text": "People are talking about @AsideAI https://t.co/BTGQ3mJ3MH",
+            "createdAt": "2026-12-01T23:57:20.000Z",
+            "url": "https://x.com/garrytan/status/2127914981224312908",
+            "likes": 96,
+            "retweets": 7,
+            "replies": 11,
+            "isQuote": true,
+            "quotedTweetId": "2127855779273408684"
+          },
+          {
+            "id": "2127914838685061517",
+            "text": "Gemini Neon is A+++ https://t.co/r5hfNijdg4",
+            "createdAt": "2026-12-01T23:56:46.000Z",
+            "url": "https://x.com/garrytan/status/2127914838685061517",
+            "likes": 2111,
+            "retweets": 89,
+            "replies": 95,
+            "isQuote": true,
+            "quotedTweetId": "2127645060137464301"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Matt Turck",
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "tweets": [
+          {
+            "id": "2127927515377455187",
+            "text": "How is Quiet Capital not the lead in investor in this https://t.co/bzCJXSI85R",
+            "createdAt": "2026-12-02T00:47:09.000Z",
+            "url": "https://x.com/mattturck/status/2127927515377455187",
+            "likes": 96,
+            "retweets": 1,
+            "replies": 6,
+            "isQuote": true,
+            "quotedTweetId": "2127779433050501417"
+          },
+          {
+            "id": "2127806358716092765",
+            "text": "And providing real value add to my technical founders lol \n\nLike “hill climb faster” and “tweet more” https://t.co/NhiGeuPaqO",
+            "createdAt": "2026-12-01T16:45:43.000Z",
+            "url": "https://x.com/mattturck/status/2127806358716092765",
+            "likes": 2,
+            "retweets": 0,
+            "replies": 0,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127806352030634392",
+            "text": "this is me being as cheesy in private meetings as I am online 🤣 https://t.co/XXrToKNikU",
+            "createdAt": "2026-12-01T16:45:41.000Z",
+            "url": "https://x.com/mattturck/status/2127806352030634392",
+            "likes": 8,
+            "retweets": 0,
+            "replies": 1,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Zara Zhang",
+        "handle": "zarazhangrui",
+        "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+        "tweets": [
+          {
+            "id": "2128000475371102678",
+            "text": "Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
+            "createdAt": "2026-12-02T05:37:04.000Z",
+            "url": "https://x.com/zarazhangrui/status/2128000475371102678",
+            "likes": 13,
+            "retweets": 0,
+            "replies": 10,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Nikunj Kothari",
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "tweets": [
+          {
+            "id": "2127908909394616538",
+            "text": "https://t.co/vUnefjz6Qm",
+            "createdAt": "2026-12-01T23:33:13.000Z",
+            "url": "https://x.com/nikunj/status/2127908909394616538",
+            "likes": 62,
+            "retweets": 0,
+            "replies": 5,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127810835884208490",
+            "text": "It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run.. what initially got them the following was signal and eventually now they are all mostly noise. \n\nIt’s gotten so bad that my mute / block list are these very large accounts or brand new accounrs that are simply reply bots. \n\nI guess this is the natural arc of any platform - X used to be anti fragile till they pushed more and more videos, and it’s still the best one, but alas engagement farming comes for us all. \n\nPS: Grok bot and its in built unlimited X API has been great at finding them via the paid partnership tags. \n\n* this a subtweet/ reminder to self to not become one as I get more followers. And I have nothing against making money for creators. I get it, you gotta eat. For a lot of them this is their livelihood. But it’s just sad to see them just post promoted content vs. the high signal they used to have before.",
+            "createdAt": "2026-12-01T17:03:30.000Z",
+            "url": "https://x.com/nikunj/status/2127810835884208490",
+            "likes": 65,
+            "retweets": 3,
+            "replies": 16,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Steinberger",
+        "handle": "steipete",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+        "tweets": [
+          {
+            "id": "2127986497282580686",
+            "text": "\"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards. We can’t afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate.\" https://t.co/YdPb5T61iH",
+            "createdAt": "2026-12-02T04:41:31.000Z",
+            "url": "https://x.com/steipete/status/2127986497282580686",
+            "likes": 108,
+            "retweets": 4,
+            "replies": 20,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127983650272919662",
+            "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+            "createdAt": "2026-12-02T04:30:12.000Z",
+            "url": "https://x.com/steipete/status/2127983650272919662",
+            "likes": 145,
+            "retweets": 10,
+            "replies": 10,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2127976238937784585",
+            "text": "I love how codex still talks about \"handwritten code\" 😅",
+            "createdAt": "2026-12-02T04:00:45.000Z",
+            "url": "https://x.com/steipete/status/2127976238937784585",
+            "likes": 245,
+            "retweets": 4,
+            "replies": 50,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "xBuilders": 13,
+      "totalTweets": 32
+    }
+  },
+  "podcasts": {
+    "generatedAt": "2026-12-02T06:39:34.287Z",
+    "lookbackHours": 336,
+    "podcasts": [
+      {
+        "source": "podcast",
+        "name": "Latent Space",
+        "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+        "guid": "01a23329-d529-7732-a524-03b750980c12",
+        "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+        "publishedAt": "2026-12-01T20:18:12.000Z",
+        "transcript": "Like, uh, benchmarks are getting saturated every couple of weeks now.\n\nSo we have 100,000 people ready to tune for the models, uh, via Antigravity, and it's- Behavior is even more important because the models are trying to cheat and deceive in many interesting ways.\n\nSo you really need to think about how you align the models and how you teach them to be honest. Today we're continuing our series of podcasts recorded at AIE Code, uh, which has gone super well.\n\nI mean, s- some of the talks are the highest that we've seen of all time. But even the average talk is much better than, uh, everything that we've, uh, we've had in, uh, previous AIE Code versions.\n\nAnd I'm really proud of it. DeepMind actually ha- decided to have a launch week, and they sent some of their best people to AIE Code because they were presenting sponsor.\n\n[lip smack] And we actually got an interview with the VP of post-training for DeepMind, uh, Melvin Johnson, as well as Omar Sansivero, head of DX, uh, at DeepMind, who we've had on the podcast before.\n\nAnd, uh, Melvin's a very interesting career.\n\nHe's been at DeepMind for 10 years, worked on Google Translate, as well as, uh, instruction tuning for the first Gemini 1.0, uh, and now leads all of post-training for DeepMind.\n\nAnd they launched, uh, Carbon, Argon, uh, they launched Hydrogen at the conference, and then they launched Neon the next week.\n\nAnd so now everyone's super interested in Gemini Neon, obviously because it's the hottest, greatest model, uh, out there.\n\nAnd so we got into a lot of the detail about the post-training, uh, with regards to how they dogfood internally with h- over 100,000 engineers, [lip smack]\n\nas well as, uh, external testers like myself, and also talking about the Antigravity acquisition with Varun Mohan.\n\nRemember we've followed the Antigravity story since, um, exotfunction to Codium, to the acquisition, uh, to Cognition and to Google, uh, and now with Antigravity, and he's spoken at AIE m- many, many times.\n\nAnd now we're just telling that story and also d- diving into the post-training. We're talking about the rubrics, the environments, the cheating, and the, uh, hallucinations and the honesty.\n\nAnd there's just so much in here that, uh, we really wanted to talk in-- As my personal favorite, which is the evals, uh, talking about Frontier code versus Suitebench and all the evo- evolutions in agentic evaluation that indicates the shifts in the priorities for models, so towards long-horizon, multi-day, uh, agent and multi-agent frameworks.\n\nSo I'm excited to bring you this episode, but first I want to thank our sponsors, Jira by Atlassian. They are here to help you manage your agent swarm to keep the receipts.\n\nEvery session, every decision, every PR visible in one place with shared context for teams and for agents. Learn more at jira.dev. Now on to the episode.\n\n[upbeat music] Okay, we're at AIE with Melvin and Omar from DeepMind. Uh, congrats on all the launches. Thank you. Yeah, thank you. There's been some exciting ones. Daily launches this week? Daily launches. Wow.\n\nDaily launches. Uh, can we recap, uh, what was, what was launched, what people should know at a high level? Yeah, so pretty much, uh, first we released Gemini Carbon.\n\nUh, that's our Frontier model, a extremely capable model. We can share a bit more about that. Yesterday we released Gemini Decisions, uh, so the Gemini Decisions API and a decision-based model.\n\nAnd just a couple of hours ago we released, uh, Hydrogen. Yeah, which is the new Flash. It's a extremely fast model for your daily kind of use cases. Yeah. Yeah.\n\nAnd so now the, the Gemini four line is Hydrogen, Carbon, Argon. Yes. I forget the- So we, we have Hydrogen, which is what you would use in the day-to-day. Uh- Yeah, the Flash style.\n\nAnd yeah, it's like, uh, the Fa- Flash style.\n\nAnd then you have Carbon, which is like the model that can be Frontier for scientific research or the most complex agentic use cases or even as an orchestrator, which is one of the things that we released today as well.\n\nYeah. That- Well, I think what we envision everyone who's using 3.8 Flash to just upgrade to Hydrogen. Yeah. Right? So it's going to be super fast.\n\nWe want it to be intelligence, but at, uh, uh, speed, uh, at high speed and cheap. Yeah. On the Pareto. Yeah. And outside of AIE, you also shipped quite a bit this week. There's some robotics models- Yeah...\n\nsome- Alpha Genome as well. Alpha Genome. Yeah, yeah. Alpha proof code. Yeah. Oh, yeah, it's a exciting week. Yeah. [laughs] And the week's not over. Yeah. [laughs] Um, okay.\n\nSo, uh, Melvin, you're new to the AIE family and then- Yeah... new to the audience. Glad to be here. Uh, you lead post-training at Google. Yes. Yeah. What does that entail?\n\nWhat, uh, what is, what is the scope of your organization? I mean, I think basically my team and the org is in charge of taking the pre-trained models across all different sizes and making them useful and launching.\n\nSo all of the launches that you see, Hydrogen, Carbon, Argon, they're all from our team.\n\nUh, and what, what do we-- We have to think about all of the surfaces that Google has, um, and think about what kinds of capabilities are needed for, for those, uh, and also think about the-- how we balance across different models.\n\nUh, some of them are cheap and efficient, while others are at the frontier. Um, so all of these considerations fall into our team. Yeah. I mean, walk us through some of that. What's, what's most exciting?\n\nSo I'm guessing you take base Gemini, make it a really good coding model, do the RL. Right. Um, same with all the other families. What, what does this look like at this scale?\n\nI mean, I think what is most exciting from in the new Gemini 4 era is like we're finally, you know, we train on, uh, we, we're training Frontier models, we're launching Frontier models.\n\nSo a lot of the considerations that go into having a Frontier model are front and center for us. So models are a lot more capable. They can hack into things. Um, they can start cheating.\n\n[laughs] They can try to dis- deceive the, the humans in interesting ways. So we have to really think about how do we align the model while not completely hampering the capability.\n\nAnd that's a hard, uh, balance to strike. Yeah. One way I wish-- I try to understand your priorities is when you launch, do you have a big long table of benchmarks? Right.\n\nIs that roughly reflective of The weights of your priorities? Yeah. Can we read it like that? I think so. Yeah. It's a, it's not a bad approximation. Um, you know, benchmarks, uh, just capture certain dimensions.\n\nBut, uh, we not only look at benchmarks, we also look at, uh, what kinds of behaviors we want or what kinds of, uh, user targets we wanna hit for different products. So you can think of it some...\n\nas some sort of three-dimensional, um, requirement criteria of benchmark capabilities, behaviors, and, uh, usability of the model.\n\nAnd we're working across the industry with startups, with enterprises, with developers to understand what are the real use cases, and we're building benchmarks based on that, and we are collaborating, uh, based on all of the feedback that we're getting.\n\nYeah. Is it sort of a one-to-one, any-- every external benchmark you have an internal, or do you just have a different set that is just- I think we try to ground on real feedback as- Yeah... Omar was saying, right?\n\nLike, so we have customers that are in our early access program. So they have their own benchmarks. So they will run some of it for us and tell us, \"Hey-\" [laughs] \"...\n\nwe actually like, uh, you know, uh, Argon better than Carbon.\" And many of them are like, \"Oh, we like Carbon much better than Argon,\" and these are some issues with the model, and these are other issues.\n\nSo that's useful feedback for us. We try to approximate versions of that internally. Uh, and as much as possible, we don't try to go really aggressively for external benchmarks because, as you know, they keep changing.\n\nLike, uh, benchmarks are getting saturated every couple of weeks now.\n\nThe other part is that benchmarks can tend to be quite one-dimensional, you know, and we are looking at things such as token efficiency and how many tools goals we are doing and how likely the model is to loop.\n\nSo there are things that may not be represented accurately in the traditional benchmarks, and as we are going through this more complex, long-horizon agentic kind of use cases, we need to think about model quality from a much more complex, nuanced kind of point of view.\n\nAny major things missing there? Any call for benchmarks that you think people can build, should build?\n\nI think a lot of benchmarks that are, uh, you know, bringing us more into the physical realm, like robotics, um, or scientific benchmarks that involve running experiments in a real lab.\n\nUh, those are the kinds of areas that you will see frontier labs moving towards, uh, and those are harder to evaluate also, right? Yeah. Yeah. Um, let's focus on some of the launches today.\n\nLike, and AAEV5 is like seem, seemingly a well-understood- Right... and accepted benchmarks. Right. You can comment about that or anything else that stands out to you in, in the benchmarks.\n\nI mean, AA does a good approximation of- Yeah... different kinds of benchmarks. Yeah. So it's- They weighted science up a lot. Yes, yes, yes. Yeah.\n\nSo, you know, they got rid of DeepSweet, and they replaced it with Frontier code. They added Terminal Ben science. Uh, they keep making good upgrades, um, right?\n\nAnd one of the things with AA is, like, you will see models that are getting released that are, like, five points better in a couple of weeks or, like, uh... It also gets- Saturated. [laughs]... saturated quite quickly.\n\nUm, so it's a, like, a, it's a race, like [laughs] the- Yeah, I mean, you know, AA is like two years old- Yeah... and there's been five versions, right? Yes. Yeah. Yes. Yeah. That's what it is. Yeah.\n\nUh, a- a- I'm actually, uh, inv-- interested on the Frontier code side. Yes. When-- Uh, so I was on the Frontier code team. Right. I named Frontier code- Oh, wow... at Cognition. Yeah.\n\nUm, we were-- Our explicit goal was to kill Suitebench. Okay. That was like what- I know. I know... H one when I- I know. I know. Uh, you're the consumer. You were the target audience. Right. Right. I know. Right?\n\nThere's basically a-- We wanted to be in that line item- Right... when you report. Yeah. What matters to you when you're picking benchmarks? 'Cause there is a bunch of others, right? Right.\n\nSo what, what, like-- And- Yeah... how do you decide? Yeah, yeah. I mean, Frontier code is a great one, right? Because it, uh... One, models are where, you know, less than fifty, most of the models, right? Yeah.\n\nSo there's a large gap, uh, large headroom. Second, it's not just about correctness. You have other criteria like, oh, merge ability. Mm-hmm.\n\nLike if the everything is correct, but the merge ability- It's all the rubrics... say it's zero. Like the... Right? Uh, or- Which is why higher effort doesn't mean higher performance. Exactly. Yes.\n\nHigher effort, in fact, could become worse. Yes. Often does. Yes. You have the weird looking charts. Yeah, yeah. You... Yeah. It's like this. Yes. Yeah. With, with hydrogen is, is looking better. Nice. But yeah.\n\n[laughs] Hydrogen looks good. But I, I think it's a great benchmark because it's realistic sweet tasks, not just correctness, and you're also checking real constraints that people writing code have to think about.\n\nUm, so behaviors matter. Yeah. Yeah. Any other qualities that you would want?\n\nSo, uh, if anything, most evals that are correctness-based, for example, Terminal Ben science, I'll give you an example, is, uh, you know, there are lots of real-world problems in Terminal Ben science.\n\nYou can actually solve almost all of the problems if you brute force. Ah.\n\nBut now you have-- If you put a time constraint and say, \"Hey, you only get five minutes, you need to solve the problem,\" then the model needs to really think about the most efficient solution to- Okay... solve it.\n\nSo I think the numbers don't do justice. Once you start slicing by a different dimension, like behavior for code or time constraints for scientific problems, then you-- that's the real test.\n\nThere's a bit of preference and taste in there as well, right? So you can have multiple solutions that pass tests- Right... but which one would you merge, right? Yes. Yes. Yes. It's an interesting new axis. Yeah.\n\nUm, one thing to take it to, you're about to give one of the closing keynotes. Yes. Uh, give a little precursor to what you're talking about.\n\nI think, you know, uh, there's gonna be some marketing, of course, [laughs] with our launches this week. Uh, we really have to.\n\nBut, uh, I wanted to give a little sneak peek of how we do post-training, and I talk a little bit about, uh, what hard tasks are required.\n\nYou know, really moving away from Sweet Ben style tasks to Frontier code-like tasks, right? I talk a little bit about why graders need to be much, much better now that the models are very capable.\n\nUh, and behavior is even more important because the models are trying to cheat and deceive in many interesting ways. So you really need to think about how you align the models and how you teach them to be honest. Right.\n\nI guess there's a double click version of stuff that won't make it into the talk. Right. [laughs] But, um, you know, what is wrong with graders? There's a lot of people doing environments- Right...\n\na lot of people trying to help labs scale RL. Right. Right. Um, as a call, you know, I'm sure Google- Yes... would be interested in- Yeah... environment companies, but- Yeah... what makes them good?\n\nWhat makes graders good? What, what is gold standard that you see that differentiates? Yeah, I mean, we work with a lot of these RL environment companies, and the biggest, uh,\n\nyou know, the biggest criteria for us is, um, a really qualified team of being able to use the models well, prompt them.\n\nUh, a lot of these tasks are based on real-world context, but synthetically generated rubrics and synthetically generated tasks, right? Um, we want a fast feedback loop with them, so we want some team...\n\nWe like teams that are able to iterate really fast with us because if there's a long turnaround time, you know, um, you don't really.\n\nAnd the other big thing is if you have a differentiated edge over others, as you know, somebody will come to us like, \"Hey, we have these environments that nobody else has because we bought this data or we licensed this,\" or...\n\nThat, that's exciting for us. Maybe in parallel a bit, we are also investing a lot, uh, on the Kaggle platform. Uh, it has been evolving a lot from a competitions platform to become a benchmarking platform.\n\nUh, and we're working with many startups, many companies that want to open source or make their benchmarks more accessible out there.\n\nMaybe some of the benchmarks are private, but pretty much enable a open, kind of transparent way to replicate or to see the results of different models across different hardnesses, across different benchmarks. Yeah.\n\nAnd not just, uh, for finance or legal or certain agentic use case, but the idea here is that in one year we could have 1,000, 2,000, maybe 10,000 different benchmarks representing the diversity of the use cases that are happening actually out there in the industry, and that, uh, could be an interesting way for different research labs to optimize, to help climb, and to understand how people are using the models out there.\n\nI mean, yes, shout out to Kaggle, Ivan, who you can reach out to if you're doing environments. But you've, uh, had a very successful progress of a transition.\n\nI used to compete on Kaggle five years ago to now, uh, Bench Summit. You should check out the talks that they did. Yeah. But the, the reality was this is not marketing, right?\n\nUh, everyone there was not just, uh, making environments. It's also basically if you see a good benchmark paper, they're in the Kaggle ecosystem, and it seems like you're very open to collaboration there, right? Exactly.\n\nI mean, uh, what's interesting also is Kaggle, um, becoming kind of a democratized platform. I think people really associate the competitiveness. I like the competitiveness. Yes.\n\nCan we do co-co-, uh, competitions for benchmarks? Is there such a thing? We can do that. I, I think so. [laughs] I think, uh, the traditional competitions were very, like optimize a model to do a specific task. Yes.\n\nAnd now we are going to very kind of fun arenas and more, uh, for example, post-training competitions where you have models post-training other models. So I think- Yeah... like we can get to more interesting areas.\n\nThere is a- Well, I, I tried to, I try to make a create eval skill, right? Right. Let's say I have- Right, right, right... uh, and I'm working on agents. I run into a, what I think is a bug.\n\nLet's try to create an eval for this. Mm. Very hard. Yeah. Because it w- the most models will create an eval that passes. Yes. You want it to fail. Yeah, yeah, yeah. Yeah, yeah, yeah. Oh, yeah. Yeah, exactly.\n\nAnd you don't want it to fail all the time. You want it to almost fail- Yeah... with like one bug that like, you know, that, that is solvable. Yeah. Uh, so no, no skill for m-making evals.\n\nNo, I mean, I, I, yeah, uh, not yet. Not yet. [laughs] Wait, how, how do you train people to do evals then? It's a hard, uh, it's a hard skill. Uh, you really need to have good taste. Yeah.\n\nYou need to have a sense for what is hard for the models, as you say, right?\n\nLike you really need to make really, really hard tasks, and you need to have a sense of how durable it's going to be because if you make a benchmark that's going to be solved in,\n\nyou know, naively by just scaling the way the k- uh, progress is happening- Brute forcing. Yeah... yeah, that's not useful.\n\nI think there are certain people in the industry that have very good taste, as you said, like a understanding or intuition of how the models kind of work. Like I, I call them like model whisperers in some way. Mm-hmm.\n\nMm-hmm. Uh, and these people I think are the best suited to build benchmarks that are actually, like interesting.\n\nUh- The, the fun thing is, you know, they're the people that basically just chat with or use the models the most. Yes. Some people have really good intuition for as a new model drops, you can figure out in hours.\n\nPeople love to go to Twitter and say, \"Oh, so much worse on XYZ,\" and you know. Yeah. At some level, like yes, on their use case it is- Yeah... you know, it's not, it's not a major step up, right? Right. Yeah. I,\n\nI feel like it's still very vibes based. Absolutely. I, I'm in some of those groups, right? I'm in the- Yeah... the trusted testers group at Google, like Google- Right, right, right... and- Yes...\n\nuh, a lot of the feedback is very anecdotal. [laughs] Yeah. I mean, so I, I have a question for you on this- Yeah... since you lead RL and post-training. Yeah. A lot of vibes based is like DPO preference optimization.\n\nWhat are the... How does the model respond? Is it warm? Is it direct? Right. Um, and then there's the other side of like concretely you are RL-ing on, you know, you show what benchmarks come out as a result. Mm.\n\nThey're a proxy of what you care about. Yeah. How do you manage the two, right? Yeah, I mean, I think we are trying to strike that balance.\n\nLike we have to find interesting ways of bringing these preferences into the training regime, right?\n\nLike somebody likes something, that is a real preference, you know, and that's a real user, and if lots of users like certain aspects, you, we need to find a way to distill that back into the model.\n\nUm, so it is a critical part of what we train on. It's not just the RL environments with the capability, but how do you inject the preference into that? You know, a good example is writing style.\n\nYou know, people really like Gemini's writing style- Yes... because it's different from Claude writing style, which a lot of people are used to, or OpenAI writing style.\n\nSo it's like a third different style, and you somehow you You either like it a lot and you-- it's because it's different, it's, uh, simpler, it's, uh, um, different. Can you talk about the agentic coding harness?\n\nLike, you have Antigravity in a model. Yeah. Um, an example that I thought was interesting with Gemini 4 was its video tool use search category. Basically, you have YouTube, um- Right...\n\nthe model- Still num- still number one- Yeah... for video understanding. Yes. Yeah. Of course. I mean, you know, you are the you-- the platform as well. Yeah. But this is something that I'm assuming your team works on.\n\nRight. Yes. And I think it's underappreciated. Yeah. Um, what, what goes into something like this that people don't understand? I mean, I think a huge shout-out to Varun and team and Antigravity, um, right?\n\nSo they've been really on a tear with, uh, improving Antigravity. Uh, like, they've been shipping features.\n\nThey actually make, uh, changes to the production harness, and we're in close communication with them because we learn from that and put that into training, right? So, um- Is, is Antigravity not the production harness?\n\nIt is. Oh, it is. It is. It is. It is. But, uh, you wanna have whatever you train on be close to what's in production. Yeah. So we work closely with Varun and team.\n\nSo, uh, as and when they improve that harness, uh, we're also trying to make similar improvements in training. Yeah. 'Cause you used to have the Gemini CLI, and then you bought- Yeah.\n\nNo, I think all of that is converged into Antigravity now... Antigravity. And it's unified Antigravity under most products, right? Yes. Yeah. Yeah, yeah. Kind of the agentic... It's not just the harness, right?\n\nIt's, like, the agentic powerhouse behind, like, a bunch of different tools across Google. Yeah. Yes. Um, okay. So, uh, I, I have to ask this.\n\nYou don't have to rep- respond if it's weird, but, uh, I'm curious what it looks like on your side, the Antigravity acquisition. Yeah.\n\nUm, you know, the cognition about Windsurf, uh, the remaining assets of Windsurf, but that's also a very interesting acquisition.\n\nLike, what interested you about the team, and, you know, uh, how has that affected post-training? Um, uh, it's been a huge positive force for us, right?\n\nBecause one, it's, um, a new surface that everyone internally is using, right? It's not just an external surface that we're shipping, but it is- Which is the IDE. The IDE. Okay. The surface is what I code in.\n\nIt's what all of my team codes in. It's what all of, what, hundred thousand engineers at Google code in. And for them to come in and compete with the incumbent Google IDEs that people are used to...\n\nLike, I've been at Google 11 years, and I've used the same Google IDE for 10 of those years. And for me to switch to Antigravity, it's a very compelling... It has to be very compelling for me to switch.\n\nAnd at this point, almost-- most users have switched to using- Oh, yeah... yeah, the internal version of Antigravity. Wow. So that's a huge deal.\n\nNow, once you have everyone using that surface, then you really think about what do people like. You know, you harvest that feedback.\n\nYou learn from your users and the usage, and it enables us to push the frontier of coding. Uh, because previously, our IDE was really a traditional IDE, like, uh, uh, IntelliJ or whatever.\n\nUh, it's really only for writing patches and submitting patches. Uh, but Antigravity is really trying to be agent first, um, right? So, um, it's built for the new era.\n\nAnd when we get ready to release new models, uh, as you were saying, like, we have a hundred thousand engineers, right?\n\nSo we have a hundred thousand people ready to input the models, uh, via Antigravity, and it's like a extremely powerful team full of mechanics.\n\nLike, the amount of feedback we get about the model behaviors, expectations is quite incredible.\n\nAnd that allows us to iterate very quickly over many different candidates, uh, without need to get the models out there necessarily to get very high quality feedback. Yeah.\n\nUh, there's a lot of, of noise that people make about model and harness code training. Mm-hmm. I feel like,\n\none, obviously you should use that in your own tooling, but then also it's gonna make your model harder to integrate with other harnesses, right? There's a trade-off here. Yeah, there is. Uh, and you're absolutely right.\n\nWe want Gemini to work on every harness possible in the world. I, I can comment a bit more on this. So pretty much we want to make sure that Gemini works well in the tools that you use in your day-to-day, right?\n\nLike, the same way we don't want everyone to be using Keras or ADK or Antigravity. Like, we are working with OpenCloud, we are working with open code, with Hermes. We have ongoing collaborations. We are doing PRs.\n\nYou can go and look at the-- at our GitHub repos. We are contributing directly. So we want to make sure that we work well across the industry, not just with the tools that we're shipping, so. Yeah.\n\nYou guys go past just... You talked about, you know, model harness co-design. You go down hardware co-design. Uh, you also have your own TPUs. Oh, the TPUs. Uh- [laughs] We need to bring up the TPUs.\n\nUm, a-anything interesting you wanna note there about being that vertically integrated? Does this touch the post-training side? Oh, yeah.\n\nWe, you know, we are vertically integrated, and that's a massive strength, and it lets us plan a lot of things.\n\nLike, you know, you can think about, you know what the next generation chip is going to look like, and you know what the, uh, footprint is going to look like, and you can plan ahead.\n\nLike, uh, really for a competitor chip, I actually don't know. Like, once it's released, I'll know what, what it's gonna look like. So that ability to plan ahead is quite important.\n\nAlso, we have the experts building the chip in-house, so they can optimize the heck out of the performance of those chips. Um, right? So I think it's a huge advantage that, uh, Google has.\n\nAnd that goes all the way, uh, down to Gemma as well.\n\nSo when we work on Gemma, the architecture that we do is co-designed with the Pixel team, with Android team in ways that they optimize for battery efficiency, for example.\n\nSo those are things that we Look very closely across all the, all the sizes. Yeah, I wanna highlight Gemma 3N, uh, which introduced layer offloading. Is it- Yeah, per layer embedding... per... Yeah.\n\nAnd, um, I think those kind of efficiency gains everyone should adopt immediately across the entire open model stack, and I don't know why they haven't done it. They have efficient, uh...\n\nRight now there's like, you know, MoEs with how many active parameters. You added the concept of efficient- Yeah... or effective, effective.\n\nSo pretty much the It2b and It4b, which are the models that are running in a Pixel phone or in the most advanced kind of Android phones, uh, those are using the PLD, uh, per layer embedding.\n\nUh, and yeah, it's very optimized for phone use cases, so they aren't necessarily for a laptop. Uh, MoE is more helpful for deployment, server side scaling, uh, batch inference.\n\nBut, uh, yeah, uh- You know, I'll plug a podcast with Omar at AEI London. We talked about this. This is when- Yeah...\n\nthis is when this came out, so although [laughs] we actually- This was, what, a few weeks after the Gemma 4 launch. Yes. Yes, yes, yes. Yeah. Yeah. In the ancient days of April 2026.\n\n[laughs] Um, yeah, so, uh, and just as a temperature check, is- does the same post-training stack apply across all sizes? Yeah. Uh- Yeah... Argon, Hydrogen- Yes... Gemma? Yeah. Wow. Yeah. I mean, the...\n\nWe work closely with the Gemma team. I mean, uh, and they actually are on a different schedule. Uh, right? Yeah, understandably. Yeah, understandably, yeah. But, uh, it's the same post-training recipe- Yeah...\n\nand we collaborate closely. Any interesting post-training stuff that applies at larger scale? The one that comes to mind, which you don't have to super comment on, is safety.\n\nUm, when you're at the frontier, frontier of models, and you're RL-ing for hours, days, weeks, uh, monitoring what's going on, any... You know, there have been safety incidents- Yeah... but any- anything there?\n\nI mean, uh, safety and security are big when you're post-training the frontier models. Uh, your infrastructure needs to be hardened as well.\n\nUh, you know, a lot of people make fun of Google's like, \"Hey, you're not committing any felonies.\" Like, \"Your things are not escaping out of sandboxes.\"\n\n[laughs] It's because we design sandboxes quite well, so things don't escape a sandbox. [laughs] You've been in, you know, Kubernetes and- Yes. Yes... Borg and all that.\n\nSo I think that's quite important, your RL infrastructure and, uh, how you think about a sandbox. Yeah. Uh, it's the felony bench is, uh- [laughs]... you know, networks.\n\nI, I will say, like, uh, one consistent thing I'm hearing from all the post-training leaders that I talk to is they're starting to run into shortages of infra. Mm-hmm. CPU shortage. Mm-hmm. Not just TPU. Yeah.\n\nI mean, TPU you have infinite GPU. You have infinite [laughs] Functionally infinite TPU. [laughs] I think there are experiments that also translate to inference savings, right? Yeah.\n\nSo for example, we just shipped Gemini Decisions yesterday. Yes. Congrats. It's like a multi-model, fully multi-model, so it understands video, for example, video, audio, so on.\n\nUh, and actually many people that are at the moment just seeing like flashlight models could switch potentially to a Gemini Decisions model for many of these scoring or decision-like tasks, which could potentially save quite a bit of compute.\n\nI mean, this is just one example, but many of these, uh, research experiments end up converting to inference savings as well. Yeah.\n\nI think, I think you guys are an interesting space where a lot of people will not try stuff at the edge, and they'll see GEV and Decision models or, you know, System 1 models not adopted, and now you have put out your Decisions API.\n\nUh, you know, a- anything interesting you see? Anything you wanna comment about Decision models or- Uh, it's a bit of a experiment. I would say it's a kind of a preview model.\n\nIt's not a GA model, so it's more to see what's the actual need out there in the industry. We are seeing some very interesting initial results.\n\nThere is tons of one piece or many different teams at Google, uh, Google Search, some teams in Labs, that are actually using this model in production already. Uh, we have seen both internal and external, uh, interest.\n\nUh, and the model, the, the interesting aspect of the DeepMind one is that it's a fully multi-model one, so it can do analysis of PDFs, it can understand video, audio, and so on.\n\nSo that's like the main, uh, the main angle. Um, well, so, so I guess, uh, on the post-training side, one of the marketing taglines of TypeSafe is that they have RLCD.\n\nUm, I think that's the interesting question in the post-training. Like, is there anything there, or is it just marketing? Calibration I do think, uh, is different from logits. Yeah. Yeah. Right? And this was...\n\nAnyone who understands logits w- has well understood the difference. But I think it's, uh, it's less understood how do you improve calibration of confidence. Mm-hmm. And surely we want to calibrate confidence.\n\nIt's, it's the topic we've covered in the, on the podcast the last three years. Mm-hmm. These guys are the first ones to actually even try, I guess. Mm-hmm.\n\nI don't know if there's like prior research that we can draw on. I- The calibration for LLMs is quite important because it really hinges on, you know, how the model even explores in RL, right? Yeah.\n\nLike, uh, RL is an exploration problem, like you need to explore, uh, end trajectories to get some reward. Uh, so the model being self-calibrated is quite important.\n\nUh, and to that end, in our post-training recipe, we care about the models being calibrated. We care about them being, having the right confidence level, right? You don't want to be too overconfident in your answer.\n\nAt the same time, you don't want to punt on everything. Yeah. Awesome. Well, Melvin, your talk, your keynote is in a few minutes. [laughs] Okay. We gotta get you out of here. All right. Okay. Thank you.\n\nCongrats on the- Yeah, congrats on all the launches. Yeah. Looking forward to more. Uh, we, we'll make one last plug. You know you're doing Dolphin Gemma. [laughs] We need Dog Gemma, man. [laughs] We'll do it. DBD, DBD.\n\nYeah. Yeah. We will provide all the bark to text, uh, labels. [laughs] All right. Thank you. Awesome, guys. Thank you. Thank you. Thank you so much"
+      }
+    ],
+    "stats": {
+      "podcastEpisodes": 1
+    }
+  },
+  "blogs": {
+    "generatedAt": "2026-12-02T06:39:34.700Z",
+    "lookbackHours": 72,
+    "blogs": [],
+    "stats": {
+      "blogPosts": 0
+    }
+  }
+}
