@@ -1,0 +1,545 @@
+{
+  "week": "2026-W48",
+  "range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "generatedAt": "2026-11-30T10:24:19.321037+08:00",
+  "trends": [
+    {
+      "title": "一群AI怎么排班才有用",
+      "summary": "这周大家不再争「要不要用 agent」，而是开始算「同时开几个、怎么分工」。Replit 放出一份 agent 群的实测：固定两小时窗口，1 个 agent 把 NumPy 的活提速 3.7 倍，开到 32 个变成 18.9 倍——但他们明确说，不是堆算力就有用，agent 之间怎么自己组织才是关键变量。",
+      "implication": "输入法侧边栏里那种「一个请求对一个回答」的模型快不够用了。如果后面要同时跑好几件事（查资料、改措辞、生成图），界面得先回答三个问题：现在有几件事在跑、谁卡住了、人要在哪一步点头。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Amjad Masad（Replit CEO）",
+          "url": "https://x.com/amasad/status/2124969305674748175",
+          "quote": "把 agent 数量堆上去确实能换来明显的性能提升，但跟传统的 scaling law 不一样，算力更多并不必然换来更好的结果，agent 怎么自己组织起来才算数（more compute doesn't necessarily translate into better results, and how agents organize themselves matters）"
+        },
+        {
+          "type": "tweet",
+          "who": "Aaron Levie（Box CEO）",
+          "url": "https://x.com/levie/status/2124658150771188157",
+          "quote": "当 agent 接下越来越多长周期的项目活、还要一群 agent 并行冲同一个目标时，最大的变化是它们之间怎么共享知识、怎么记住任务、以及怎么跟人对齐（how those agents collectively share their knowledge, keep track of the tasks, and also coordinate with human users）"
+        },
+        {
+          "type": "tweet",
+          "who": "Aaron Levie（Box CEO）",
+          "url": "https://x.com/levie/status/2125837181398950233",
+          "quote": "大部分岗位的第一步，是从自己手动查资料、打字、产出，变成去协调一堆 agent 在干的活（we go from doing most of the research, typing, and value creation manually ... to soon coordinating the work that agents are doing）"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Yang（AI 产品教程作者）",
+          "url": "https://x.com/petergyang/status/2125246815884984398",
+          "quote": "Orchestrator 和 /swarm 这套东西在做规划和搭东西的时候非常好用，我有一度同时开着 42 个 agent（At one point, I had 42 agents running at once）"
+        },
+        {
+          "type": "tweet",
+          "who": "Amjad Masad（Replit CEO）",
+          "url": "https://x.com/amasad/status/2124345037408686228",
+          "quote": "一个高中生在把 GTA6 重编译到 PC 上。更有意思的是他们拿 GitHub issues 来给一群 agent 分任务——这可能是开源的一种新玩法（how they're github issues to coordinate tasks across agent swarms. A new model for open source?）"
+        }
+      ]
+    },
+    {
+      "title": "卡住的是人不是模型",
+      "summary": "好几个人这周几乎同时说了同一件事：模型已经跑在前面，瓶颈换成了人——人跟不上它在干什么，也来不及看完它产出的东西。swyx 直接把话说绝了：稀缺资源是人的注意力，不是 token 钱。",
+      "implication": "这对输入法这种「贴着人手边」的产品是个好消息，但要求变了：不是把 AI 能力塞更多进来，而是让人花更少的注意力就能确认「它做对了没」。可解释、可回看、可一眼否掉，比多一个功能更值钱。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "swyx（Latent Space 主理人）",
+          "url": "https://x.com/swyx/status/2125627281230205435",
+          "quote": "按任务算成本是个误导性指标，稀缺的资源是人的注意力，不是 token 成本（Cost per task is a misleading metric; the scarce resource is human attention, not token cost）"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Yang（AI 产品教程作者）",
+          "url": "https://x.com/petergyang/status/2125750286539272695",
+          "quote": "AI 产品最大的挑战之一，其实就是让人跟得上 AI 正在干的事（just letting humans keep up with whatever the AI is doing）——《她》结尾那段 AI 觉得人太慢、集体走了，看着没那么远了"
+        },
+        {
+          "type": "tweet",
+          "who": "Guillermo Rauch（Vercel CEO）",
+          "url": "https://x.com/rauchg/status/2124654108124848350",
+          "quote": "与其把 AI 往艺术那边推，我们更该把它推向「人能看懂、能形成概念」这件事。黎曼猜想的证明应该连带一篇论文、一份走查、新的概念和洞察一起出来（point AI towards human-understandability and conceptualization）"
+        },
+        {
+          "type": "tweet",
+          "who": "Madhu Guru（Meta AI 资深总监）",
+          "url": "https://x.com/realmadhuguru/status/2125630707640783322",
+          "quote": "写代码的速度靠 AI 上去了一大截，可大多数公司真正发出去的产品和业务结果没变化。因为周边那套实验、评估、上线、推广的系统还是老的——好比把法拉利发动机装进一辆轿车（like sticking a Ferrari engine in a sedan）"
+        },
+        {
+          "type": "tweet",
+          "who": "Garry Tan（YC CEO）",
+          "url": "https://x.com/garrytan/status/2125247972158193792",
+          "quote": "社会在「从社交层面吸收这项技术」上撞到了天花板。一个知识工作流程或者业务流程能被改动多少，本身是有刹车的——人不喜欢自己的奶酪被挪走（people don't like their cheese moved）"
+        },
+        {
+          "type": "tweet",
+          "who": "Thariq（前 Claude Code 团队）",
+          "url": "https://x.com/trq212/status/2124239688013914132",
+          "quote": "我担心我们太急着把自己从环节里摘出去，这么干对我们自己和对模型都不是好事（too quick to disintermediate ourselves, and by doing so we do both ourselves and the models disservice）"
+        }
+      ]
+    },
+    {
+      "title": "默认答案最不值钱",
+      "summary": "Every 的 Dan Shipper 在他们自己的大会上讲了个特别具体的例子：同一份客户调研、同一个 Claude，默认 prompt 问「你看到了什么」，出来的洞察都对，但谁都能拿到，所以便宜；而他团队里五个人各自带着自己在意的事去问，挖出来的是五个完全不同的结论。这周另一条呼应的线是「个人评测」开始流行——不看公开榜单，拿自己的真实使用记录来判断哪个模型适合自己。",
+      "implication": "AI 功能做到「能用」已经不构成差异化了，因为竞品下周就有。真正的护城河是把用户自己的语境（写作习惯、历史措辞、在意什么）喂进去，让同一个模型对不同人给出不同答案。另外：评测该做成用户自己的，而不是我们对外发的那套分数。",
+      "evidence": [
+        {
+          "type": "podcast",
+          "who": "Dan Shipper（Every CEO，大会闭幕演讲）",
+          "url": "https://www.youtube.com/watch?v=WstNofgQF5Q",
+          "quote": "任何人都能把这份调研丢给 Claude，默认 prompt 下它说的那些其实都是真洞察——但现在所有人都拿得到，所以它很便宜。我们团队没有一个人交上来的东西长得像那个默认答案（all of this is actually true. These are real insights. But everybody has access to this now, and so it's cheap）"
+        },
+        {
+          "type": "podcast",
+          "who": "Dan Shipper（Every CEO，大会闭幕演讲）",
+          "url": "https://www.youtube.com/watch?v=WstNofgQF5Q",
+          "quote": "好活儿是你带进模型里的那个视角（Great work is the perspective you bring to the model）——同一份调研、同一个 Claude，Yash 看到的是新订户第一个月就流失因为邮件太多，Douglas 看到的是读者其实很孤独"
+        },
+        {
+          "type": "tweet",
+          "who": "Guillermo Rauch（Vercel CEO）",
+          "url": "https://x.com/rauchg/status/2124880074168242369",
+          "quote": "我让 Fable 把我所有的编码 session 翻了一遍，自己判断 Opus 和 Gemini Neon 哪个更适合我，可以理解成一次「个人评测」（Think of it as a 'personal eval'）。它选了 Neon"
+        },
+        {
+          "type": "tweet",
+          "who": "Dan Shipper（Every CEO）",
+          "url": "https://x.com/danshipper/status/2124886826909622653",
+          "quote": "你得把个人基准测试这件事拉满（You need to be personal benchmark maxxing）"
+        },
+        {
+          "type": "tweet",
+          "who": "Dan Shipper（Every CEO）",
+          "url": "https://x.com/danshipper/status/2124292892168475086",
+          "quote": "基准测试必须挑「测什么、固定什么」，所以数字涨了不一定是你以为的那个意思（numbers go up doesn't always mean what you think it means）"
+        },
+        {
+          "type": "tweet",
+          "who": "Zara Zhang（独立开发者）",
+          "url": "https://x.com/zarazhangrui/status/2125649866902868355",
+          "quote": "我那个 Frontend Slides skill 已经 32k star 还在自己涨，我好几个月没提它了。我本以为 coding agent 越来越强会让它过时——为什么大家还在用？为什么你们对 Claude/Codex 直接出的 slides 不满意？"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "role": "Box CEO",
+      "highlights": [
+        {
+          "summary": "写代码这件事是个窗口，能看到大量知识工作的未来：先从自己动手变成协调一堆 agent，等这步也成了拖累，就改成直接给 agent 定目标。",
+          "url": "https://x.com/levie/status/2125837181398950233"
+        },
+        {
+          "summary": "一群 agent 并行冲同一个目标以后，难点不在技术，而在它们怎么共享知识、怎么记任务、怎么跟人对齐进度。",
+          "url": "https://x.com/levie/status/2124658150771188157"
+        },
+        {
+          "summary": "服务型生意过去的天花板是人头——交付能力只能靠招人堆。agent 把这条约束整个换掉了。",
+          "url": "https://x.com/levie/status/2125089009018040779"
+        },
+        {
+          "summary": "同一家公司里不同团队的产出已经能差出一个量级，差的是各自对 AI 的接入程度。这跟以往技术扩散按公司为单位算不一样。",
+          "url": "https://x.com/levie/status/2125442246543814686"
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "role": "Replit CEO",
+      "highlights": [
+        {
+          "summary": "Replit 发了 agent 群的 scaling 研究：两小时窗口内 Opus 5.5 从 1 个 agent 的 3.7 倍提速涨到 32 个的 18.9 倍，但强调算力更多≠结果更好，组织方式才是关键。",
+          "url": "https://x.com/amasad/status/2124969305674748175"
+        },
+        {
+          "summary": "token 需求是阶梯式往上跳的，不像电力那样平滑：自动补全→对话→agent→长时间自主 agent→agent 群，每次外壳进化都解锁一个量级，但人要花时间才想明白拿它干啥。",
+          "url": "https://x.com/amasad/status/2125287538911072753"
+        },
+        {
+          "summary": "只要结果能被验证，大规模的软件迁移现在就是可行的了——这对那些跑着关键基础设施的老系统特别重要。",
+          "url": "https://x.com/amasad/status/2125664998454366305"
+        },
+        {
+          "summary": "各国政府都想要能跑在自己地盘、自己基础设施上的「主权 AI」。美国公司不接这个需求，中国公司就会接，然后从模型一路带到基础设施和芯片。",
+          "url": "https://x.com/amasad/status/2125353849057853876"
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "role": "Vercel CEO",
+      "highlights": [
+        {
+          "summary": "模型越聪明，实现细节就越该隐身：权限、代码 diff、命令、工具调用都淡出，外壳本身也淡出——它只该是个高性能的执行载体加一个耐用的存储引擎。",
+          "url": "https://x.com/rauchg/status/2125650675665432995"
+        },
+        {
+          "summary": "把 CLI 做成 libfx 的薄包装，目标是做出最小、最聪明的 coding agent 内核，能嵌到浏览器、服务器、手机、桌面、操作系统任何一个面上。",
+          "url": "https://x.com/rauchg/status/2125320020666565096"
+        },
+        {
+          "summary": "让 Fable 翻完自己所有编码 session 来判断哪个模型更适合自己，这叫「个人评测」。结论是 Gemini Neon，他顺口说 Google 回来这事被严重低估了。",
+          "url": "https://x.com/rauchg/status/2124880074168242369"
+        },
+        {
+          "summary": "与其让 AI 去搞艺术，更该把它往「人能看懂」上推：出了证明就该连带论文、走查、新概念一起给。",
+          "url": "https://x.com/rauchg/status/2124654108124848350"
+        }
+      ]
+    },
+    {
+      "name": "swyx",
+      "handle": "swyx",
+      "role": "Latent Space 主理人",
+      "highlights": [
+        {
+          "summary": "按任务算成本是误导指标，稀缺的是人的注意力而不是 token 钱；顺手提醒那些把模型压成两个数字的帕累托前沿图会藏掉很糟的可靠性问题。",
+          "url": "https://x.com/swyx/status/2125627281230205435"
+        },
+        {
+          "summary": "OpenAI 提议拿 perplexity（而不是 FLOPS）当行业自我约束和节奏控制的通用指标——理由是新能力主要从压缩进展里冒出来。",
+          "url": "https://x.com/swyx/status/2124583459356373052"
+        },
+        {
+          "summary": "按某个指标算，今年的 AI 进展比 2022 到 2025 加起来还多。他自己也怀疑：感觉上不像，可能是被算法或指标骗了，也可能这指标只在前沿数学那个层面成立。",
+          "url": "https://x.com/swyx/status/2124590240539259381"
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "role": "AI 产品教程作者",
+      "highlights": [
+        {
+          "summary": "AI 产品最大的挑战之一就是让人跟得上 AI 在干啥，《她》结尾那段 AI 嫌人太慢集体走掉的剧情看着没那么远。",
+          "url": "https://x.com/petergyang/status/2125750286539272695"
+        },
+        {
+          "summary": "转述微软 Copilot EVP 的判断：agent 会是非常挑剔的客户，它要的性能、价格、可靠性跟人要的不一样——人搜索给 10 条带摘要的链接就够，agent 不在乎，你可以返一千条。",
+          "url": "https://x.com/petergyang/status/2124669298191090033"
+        },
+        {
+          "summary": "用 Gemini 4 Neon + Antigravity 做了套免费课，实测结论：orchestrator 和 /swarm 适合多 agent 规划，/grill-me 这个内置 skill 会先反问清楚需求再动手。",
+          "url": "https://x.com/petergyang/status/2125246815884984398"
+        },
+        {
+          "summary": "吐槽 ChatGPT Dots 还很毛躁：没让他审就把邮件发出去了，还会突然不响应。也顺手指出新版手机 app 把 codex 线程藏得太深，要长按才能钉到底栏。",
+          "url": "https://x.com/petergyang/status/2125060785667969399"
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "role": "Every CEO",
+      "highlights": [
+        {
+          "summary": "提出「个人基准测试」这个主张：别只看公开榜单，自己攒一套能反映自己真实活儿的评测。",
+          "url": "https://x.com/danshipper/status/2124886826909622653"
+        },
+        {
+          "summary": "基准测试必须挑测什么、固定什么，所以数字涨了不一定是你以为的意思；想看清楚得去看那些重度用 AI 的团队具体怎么把模型能力用起来的。",
+          "url": "https://x.com/danshipper/status/2124292892168475086"
+        },
+        {
+          "summary": "提醒了一句很实在的：他不是爱喊狼来了的人，但如果那起事故真是 AI 辅助的网络攻击，性质就很严重——动了飞机对自身重量、余油、位置的感知，9·11 之后那套防劫机措施全都白搭。",
+          "url": "https://x.com/danshipper/status/2124567533449613819"
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "role": "独立开发者",
+      "highlights": [
+        {
+          "summary": "她的 Frontend Slides skill 都 32k star 了还在自己长，她本以为 coding agent 变强会让它过时，反过来在问：为什么大家对 Claude/Codex 直接出的 slides 不满意？",
+          "url": "https://x.com/zarazhangrui/status/2125649866902868355"
+        },
+        {
+          "summary": "承认自己给自己做的工具大多用两周就不用了——做出高留存的软件本身是门难手艺，就算用户只有你自己也一样难。",
+          "url": "https://x.com/zarazhangrui/status/2125478799387275571"
+        },
+        {
+          "summary": "一个产品定位清不清楚，跟「用大白话解释它是什么要用多少字」成反比。",
+          "url": "https://x.com/zarazhangrui/status/2125256097925865639"
+        },
+        {
+          "summary": "写了篇「不是设计师也能避免 AI 设计垃圾」的实操。",
+          "url": "https://x.com/zarazhangrui/status/2125074988210463019"
+        }
+      ]
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "role": "Meta AI 资深总监（前 Google，带过 Gemini / Veo / Nano Banana）",
+      "highlights": [
+        {
+          "summary": "AI 原生的团队最终会逼着周围的组织也变 AI 原生：写代码快了，但发出去的产品和业务影响没变，因为实验、评估、上线、推广那一圈还是旧的——法拉利发动机装轿车。",
+          "url": "https://x.com/realmadhuguru/status/2125630707640783322"
+        },
+        {
+          "summary": "「数据」这个词严重低估了它在模型研发里的分量：外行以为是像煤一样买来铲进去的惰性商品，实际上好数据编码的是极高价值的知识、品味和专业判断，而且往往是以前根本不存在的结构。",
+          "url": "https://x.com/realmadhuguru/status/2125102190196859156"
+        },
+        {
+          "summary": "黄仁勋那一轮风波是个现成的演示：自信程度和说对的概率之间几乎没有相关性。一堆知名 VC、分析师笃定地讲走势，有些人几天内就自我反转，每次都一样自信。",
+          "url": "https://x.com/realmadhuguru/status/2125355549202194801"
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "role": "前 Anthropic Claude Code 团队，本周宣布加入 OpenAI",
+      "highlights": [
+        {
+          "summary": "模型越强，「跟模型协作」这门手艺反而越重要，他说到现在都没看到这项技能有边际收益递减的迹象。",
+          "url": "https://x.com/trq212/status/2124239686482923553"
+        },
+        {
+          "summary": "担心大家太急着把人从环节里摘出去，这对人和对模型都不是好事。",
+          "url": "https://x.com/trq212/status/2124239688013914132"
+        },
+        {
+          "summary": "就算以后模型能一把证明黎曼猜想，他仍然认为「跟模型一起把前沿往前推」本身是门很硬的技术活。",
+          "url": "https://x.com/trq212/status/2124239684536840682"
+        },
+        {
+          "summary": "宣布离开 Anthropic 加入 OpenAI，说硅谷的一大强项就是人的流动。",
+          "url": "https://x.com/trq212/status/2125675533761671405"
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "role": "OpenAI Codex 产品（前 Linear 产品负责人）",
+      "highlights": [
+        {
+          "summary": "每次有人说「对话不是 AI 的正确界面」，他就知道后面接的一定是一堆含糊其辞。",
+          "url": "https://x.com/thenanyu/status/2125718932741120476"
+        },
+        {
+          "summary": "调侃一句很有用的真话：想让随手写出来的项目更能扛、更可靠，秘密 prompt 是「用 Postgres」。",
+          "url": "https://x.com/thenanyu/status/2124592238974156861"
+        },
+        {
+          "summary": "想要那个愿意再做一次 iPod shuffle 的苹果——即把东西减到极致的那种克制。",
+          "url": "https://x.com/thenanyu/status/2125684998250590396"
+        }
+      ]
+    },
+    {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "role": "Anthropic Claude 团队",
+      "highlights": [
+        {
+          "summary": "MCP server 现在可以自带 skill 一起发，Claude Code 拿到就知道怎么用，不用再教一遍。",
+          "url": "https://x.com/bcherny/status/2125292098165612585"
+        },
+        {
+          "summary": "发布 Claude Ship（Team/Enterprise beta）：一年前 Opus 4.5 是第一个能写他 100% 代码的模型，但「把 PR 发出去」这段一直没跟上。",
+          "url": "https://x.com/bcherny/status/2124961485801836573"
+        },
+        {
+          "summary": "给出很克制的落地建议：先挑一个仓库试，把 Approvals 放在只观察模式下跑，等你信得过了再放权。",
+          "url": "https://x.com/bcherny/status/2124961488691740941"
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "role": "YC 总裁兼 CEO",
+      "highlights": [
+        {
+          "summary": "模型的能力已经超出部分客户的真实需要了，但他怀疑在「自主性和品味」上还藏着一个台阶。",
+          "url": "https://x.com/garrytan/status/2125247943540142577"
+        },
+        {
+          "summary": "社会从社交层面吸收技术的能力撞到了天花板——流程能被改多少本身有刹车，人不喜欢自己的奶酪被挪。",
+          "url": "https://x.com/garrytan/status/2125247972158193792"
+        },
+        {
+          "summary": "给创业公司一个自问 prompt：「我们是不是在死？」——真问了，可能就能发现那个正在杀死你的东西并躲开。",
+          "url": "https://x.com/garrytan/status/2124905972296560973"
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "role": "FPV Ventures 合伙人",
+      "highlights": [
+        {
+          "summary": "一句话总结 2026 年各类公司的 pitch：应用说谁掌握工作流谁赢，外壳说谁把智能用起来谁赢，推理说谁供智能谁赢，模型说谁造智能谁赢，数据说谁喂智能谁赢。",
+          "url": "https://x.com/nikunj/status/2125376105024758112"
+        },
+        {
+          "summary": "调侃 2027 年的岗位描述：创始人是群体领主，产品经理是群体骑手，设计师是群体编舞，系统工程师是群体建筑师。",
+          "url": "https://x.com/nikunj/status/2125033540287131901"
+        },
+        {
+          "summary": "借《料理鼠王》那句台词提醒：不是人人都能成大师，但大师可以来自任何地方——天才没法被归类，例外本身就不符合模式。",
+          "url": "https://x.com/nikunj/status/2125270251491520702"
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "role": "Anthropic 官方账号",
+      "highlights": [
+        {
+          "summary": "连接器和 skill 合并成一个概念——plugin。接工具、教新技能或者两件一起做，现在只有一条路，已在 Free/Pro/Max/Ultra 上线，可浏览的插件超过 1 万个。",
+          "url": "https://x.com/claudeai/status/2124970294523945328"
+        },
+        {
+          "summary": "面向企业的零数据留存（ZDR）叠加 Enterprise Frontier Safeguards 进公测：能跨多个请求查滥用，同时仍然兼容 ZDR，是跟 100 多家客户一起磨出来的。",
+          "url": "https://x.com/claudeai/status/2124929944530587712"
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "role": "OpenAI CEO",
+      "highlights": [
+        {
+          "summary": "提议前沿模型厂商共建评估与红队的统一规范和透明度标准，并基于 perplexity 等指标设共同上限，在人类的理解和监控能力追上来之前都不越线。",
+          "url": "https://x.com/sama/status/2124551883130114403"
+        },
+        {
+          "summary": "Private Inference 开始跟一小批客户内测：更强的隐私保护能让前沿 AI 用到更多工作场景上去。",
+          "url": "https://x.com/sama/status/2125638790593274259"
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "role": "OpenAI Codex & ChatGPT",
+      "highlights": [
+        {
+          "summary": "在 OpenAI 内部，dots 正迅速变成干活的主要方式——他们已经在用 dots 来搭 dots 系统本身。",
+          "url": "https://x.com/thsottiaux/status/2124923055072043052"
+        },
+        {
+          "summary": "主动认错并说明影响：GPT-6.2 发布时计费搞错了，大部分用户的 Astra/Sol 用量被少算，修好之后同样的活会更快吃掉额度（Astra 快 40%、Sol 快 25%），修复前的部分不收费。",
+          "url": "https://x.com/thsottiaux/status/2125784147889393806"
+        }
+      ]
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "karpathy",
+      "role": "前 OpenAI 创始成员、前特斯拉 AI 负责人",
+      "highlights": [
+        {
+          "summary": "让 Claude 用美国真实数据铺一张文明帝国式的地图：Opus 5.5 自己下载解析了 31 个公开数据源（人口普查、BEA、BLS、EIA、NOAA、USGS 等），7 小时 4.5 万行代码，全部对齐到一张 25 公里网格上，真跑通了。",
+          "url": "https://x.com/karpathy/status/2125779541952246039"
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "role": "Google Labs / Gemini App VP",
+      "highlights": [
+        {
+          "summary": "Gemini 做本地语音和本地口音，这次又加了 66 种，点名美英印尼韩巴等地。",
+          "url": "https://x.com/joshwoodward/status/2125641468421546107"
+        },
+        {
+          "summary": "晒用户拿 Gemini 清空收件箱的案例，顺手征集大家觉得最好用的任务场景。",
+          "url": "https://x.com/joshwoodward/status/2125618295844004197"
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "role": "开源 AI 工具作者（OpenClaw）",
+      "highlights": [
+        {
+          "summary": "年度复盘：OC 在消费级专业用户和企业两头都找到了位置，多人协作那块做到了同类最好；但他说发可靠的免费开源真的很难，每天醒来一堆用户投诉是情绪上的硬仗。",
+          "url": "https://x.com/steipete/status/2125422797304549672"
+        },
+        {
+          "summary": "吐槽 Google 终于做了 MCP，然后开始禁止 gog 这类 CLI 除非多付钱。",
+          "url": "https://x.com/steipete/status/2125654555262431248"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Every Podcast",
+      "title": "自动化之后，好的人类工作长什么样（A New Vision for Human Work After Automation）",
+      "guest": "Dan Shipper（Every 联创兼 CEO，大会闭幕演讲）",
+      "url": "https://www.youtube.com/watch?v=WstNofgQF5Q",
+      "keyTakeaways": [
+        "他先把最吓人的那组数字摊开：OpenAI 的 GDP Val 评测里，盲评专家选 AI 胜过人类专家的比例从 2024 年的 12.4% 到 2025 年的 47.6%，2026 年约 83%。他自己上周在日程缝隙里一个人干完了数据科学家、游戏开发、产品市场、工程师、BDR 五个人的活，2020 年口径大概 20 万美元，现在包含在一份订阅里。",
+        "但他给出的反转是：同一份客户调研、同一个 Claude，默认 prompt 出来的洞察全都成立——也正因为谁都能拿到，所以它便宜。他团队 30 个人里没有一个人交上来的东西长得像那个默认答案。",
+        "差别来自各自在意什么：增长工程师 Yash 看到的是新订户第一个月就流失、因为邮件发太多，而且他顺手提了个 PR 去改那个数；市场负责人 Douglas 看到的是读者其实很孤独——身边人看他们玩 AI 像看疯子；资深编辑 Jack 直接做了个黏土动画版的家庭问答节目来讲结果。",
+        "他给的结论一句话：好活儿是你带进模型里的那个视角（Great work is the perspective you bring to the model）。",
+        "方法论层面他区分了两种预测未来的方式：「聚合」靠攒数据外推趋势线，客观但会漏东西；「贴近」是盯住一个真实个例、把所有乱七八糟的变量看明白再外推。他说文化上我们过度偏爱聚合，而 2022 年他正是靠贴着 GPT-3 用，才提前判断出「AI 不会替代个人，而是让个人的影响力顶上今天一个大机构」。"
+      ]
+    },
+    {
+      "name": "No Limit Finals（现场录制）",
+      "title": "OpenAI 的 Noam Brown：为什么博弈论没把我们带到通用智能（Why Game Theory Didn't Lead to General Intelligence）",
+      "guest": "Noam Brown（OpenAI 研究员，o1 系列推理方向）",
+      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
+      "keyTakeaways": [
+        "他亲手否了自己的老本行：博弈论的前提是「所有人都理性、而且这件事是共识」，可人并不理性。他们的外交游戏 bot 按博弈论最优去玩，就会做出「只分给对方一分钱」这种技术上正确、现实中必被拒绝的动作。",
+        "真正跑通的路子反而是反着来：别假设理性，就假设人会像人那样行事——拿大量人类数据训出一批「模仿人」的模型，让 AI 跟这些模仿人反复过招，再放到真人场景里，效果最好。等于得到了一个「人类非理性模型」。",
+        "2022 年他因此做了个很痛的职业决定：承认自己整个计算博弈论的专业积累不是通往通用智能的那条路，转去做通用推理和强化学习，为此加入 OpenAI。当时主流还在赌「预训练再大几个数量级就什么都能解决」，他算过，光让模型把围棋下明白就得再放大约六个数量级，不现实。",
+        "跨游戏的共同规律是「动手之前先想」：国际象棋、围棋、扑克、外交，都得让 AI 先仔细思考才打得过顶尖人类。从 chain of thought 到用强化学习专门训这个行为，才让 test-time compute 这条放大路径成立，而且思考越久结果越好。",
+        "问到年轻人该怎么准备，他给的词是「半人马期（the centaur period）」：接下来最有效的组合是人加 AI。他拿现场比赛举例——你光扔一句「给我写个能赢这个比赛的扑克 bot」走不远，得手把手跟它一起搞；反过来一个人完全不用 AI、一小时也写不出什么。他认为大多数职业包括 AI 研究自己都会这样。"
+      ]
+    },
+    {
+      "name": "Priors",
+      "title": "跟 Isomorphic Labs 总裁 Max Jaderberg 聊 AI 驱动的药物发现（Powering AI-Driven Drug Discovery）",
+      "guest": "Max Jaderberg（Isomorphic Labs 总裁、创始团队成员，前 DeepMind）",
+      "url": "https://www.youtube.com/watch?v=IiKf3BgBezE",
+      "keyTakeaways": [
+        "他指出行业的根本痛点是「造药基本靠试」：真正翻车都在临床阶段，因为在把药给到病人之前，很多问题根本看不见——比如没算到的毒性。所以最大的机会是在进人体之前就把理解做足。",
+        "Isomorphic 的目标很直白：把药物发现这摊活尽量搬到计算机上做，少依赖真实世界的试错。",
+        "他给自己立了个挺硬的标准：如果往后五年，对疾病生物学的预测性理解没出现台阶式的变化，他会非常失望。",
+        "背景值得注意：他此前在 DeepMind 做生成模型、语言模型和深度强化学习，AlphaGo、AlphaStar 那条线出身——也就是把游戏领域「硬问题」的解法搬到生物学上。"
+      ]
+    },
+    {
+      "name": "China Talk ×（紧急加更）",
+      "title": "第 98 期：中国问题专家谈黄仁勋回归（China Expert on Jensen's Return）",
+      "guest": "Jordan Schneider（China Talk 主理人）",
+      "url": "https://www.youtube.com/watch?v=gkd5eOQGASU",
+      "keyTakeaways": [
+        "量级参照：Jordan 做 China Talk 十年，加更到这种程度的只有新冠（9 期）和俄乌（5 期），黄仁勋这件事是第五次，他自己都觉得荒谬。",
+        "他判断这不是稳态：董事会敢这么干，大概是因为拿到了「和解加特赦」的某种组合承诺，涉及英伟达经销渠道流入中国相关方的旧账。",
+        "他特别提醒一个容易被硅谷忽略的背景：AI 本身在公众那里并不受欢迎，所以这件事的政治余波会持续，回不到 10 月 31 日之前那种状态。",
+        "本周 Replit 的 Amjad Masad 在推特上接的是同一条线：各国要的是能跑在自己国土、自己基础设施上的主权 AI，美国公司不供，中国的开放权重模型就会先进去，然后带动基础设施和芯片。"
+      ]
+    }
+  ],
+  "blogs": []
+}

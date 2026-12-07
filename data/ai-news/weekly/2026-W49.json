@@ -1,0 +1,418 @@
+{
+  "week": "2026-W49",
+  "range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generatedAt": "2026-12-07T10:00:31.199990+08:00",
+  "trends": [
+    {
+      "title": "内容开始写给 AI 看",
+      "summary": "Peter Yang 这周连发几条讲一件事：以后读你内容的，越来越可能不是人而是 agent。人懒，只想看结论；agent 不嫌烦，能把 100 页啃完还不带情绪。他的结论是写作者现在有两类客户，给人写和给 agent 写根本不是一回事。",
+      "implication": "输入法侧边栏吐出来的内容，也该分两套：给人看的那套继续压缩成一眼能看懂的结论；给下游 AI 接着用的那套，宁可啰嗦也要把结构和出处留全。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Peter Yang（@petergyang）",
+          "url": "https://x.com/petergyang/status/2127542229313196080",
+          "quote": "正在发生一个根本转变——很快会是 agent 而不是人消费大部分内容。把内容做得适合 agent 读，和做得适合人读，是两件完全不同的事（Making your content good for agents is fundamentally different from making it good for humans）。"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Yang（@petergyang）",
+          "url": "https://x.com/petergyang/status/2127543291755610555",
+          "quote": "人本质上是懒的，不想读太多，只要 tl;dr，除非他是冲着情绪来读的。agent 正相反——它乐意读 100 多页、逐条解析，而且根本不在乎情绪（they don't give a crap about emotions or feelings）。"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Yang（@petergyang）",
+          "url": "https://x.com/petergyang/status/2127235086038995064",
+          "quote": "我自己想亲自读的，是那种很私人、很坦诚、能让我有情绪反应的文章。如果纯粹是新闻、建议、技巧，我宁可让我的 agent 去读，然后我再追问它细节。"
+        }
+      ]
+    },
+    {
+      "title": "功能是模型的拐杖",
+      "summary": "Codex app 的共建者 Andrew Ambrosino 自己承认那个 app「塞了太多东西」，而且里面不少功能本来就是为了补模型当时的短板——比如 plan mode、goal mode。模型一升级，这些拐杖就成了负担，他们现在「快到了必须删掉一些东西的边上」。Clay 那边说得更直接：用户讨厌模型选择器，看见就烦。",
+      "implication": "输入法里那些「选模式/选风格/选模型」的开关，多半也是当年模型不够聪明时搭的台阶。每次模型升级都该回头盘一遍：这个开关现在还需要用户自己拨吗，还是该默默收掉。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Dan Shipper（@danshipper）转述 Andrew Ambrosino",
+          "url": "https://x.com/danshipper/status/2128176755274113260",
+          "quote": "有些功能其实是拐杖（Why certain features are a crutch）。plan mode、goal mode 这类功能的存在，是为了补模型自己盖不住的那块短板。但新模型已经不需要了——他说现在「快到了必须删掉一些东西的边上」（teetering on the edge of needing to delete some stuff）。"
+        },
+        {
+          "type": "podcast",
+          "who": "Clay AI 负责人 Jeff Barg（Latent Space）",
+          "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+          "quote": "我们的用户讨厌我们的模型选择器。大部分客户压根不想看见它，看见还会不高兴（Our users hate our model selector… they're upset when they see it）。"
+        },
+        {
+          "type": "tweet",
+          "who": "Ryo Lu（@ryolu_，前 Cursor / Notion 设计）",
+          "url": "https://x.com/ryolu_/status/2127942629627404612",
+          "quote": "我们上的每个功能都会过时，版本几天就被替换，重写几周就发生一次，连图标上的名字最后都会变。但想法会留下来——一种组织信息的方式、一个变成本能的手势、一种人和电脑之间新的关系。这些东西活得比引入它们的软件更久。"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Steinberger（@steipete）",
+          "url": "https://x.com/steipete/status/2127601591977164996",
+          "quote": "这事我干了 18 个月，最后发现大家做的基本是同一个东西，而且现在又难又慢的事，到下一代就会又简单又快（whatever's hard/slow now will be easy/fast in n+1 time）。"
+        }
+      ]
+    },
+    {
+      "title": "交活给它，但只许它错一次",
+      "summary": "这周两家同时在推「别只问它、直接把活交给它」：Gemini 把任务托付功能铺到 184 个国家，Claude 的 Projects 进 beta，能把一个大活自己拆成多条线并行跑。但 OpenAI 的 Thariq 泼了盆冷水——我们给 AI 的容错率比给人少 100 倍，一次 Waymo 事故就能上新闻，而同样的错人犯了没人提。",
+      "implication": "把输入法从「你问我答」改成「你说一声我去办」时，真正的难点不在能力而在容错设计：得让用户随时看得见它在干嘛、改得动、撤得回，否则错一次信任就没了。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Josh Woodward（Google Labs / Gemini App VP）",
+          "url": "https://x.com/joshwoodward/status/2128229982975689048",
+          "quote": "大多数人还是把 AI 当成一台问答机器（Most people still treat AI like a Q&A machine）。这两周很多人开始养成一个新习惯：把任务交给 Gemini，它就像你的私人助理在后台替你省时间省钱。"
+        },
+        {
+          "type": "tweet",
+          "who": "Claude 官方（@claudeai）",
+          "url": "https://x.com/claudeai/status/2127510153205608636",
+          "quote": "Projects 现在在 Team 和 Enterprise 版进入 beta。交给 Claude 一个大活——比如回一份 RFP、做一次代码迁移——它会把工作拆成多条线程并行跑。"
+        },
+        {
+          "type": "tweet",
+          "who": "Thariq（@trq212，OpenAI，前 Claude Code）",
+          "url": "https://x.com/trq212/status/2126714525894533192",
+          "quote": "我们给 AI 的容错率比给人少 100 倍。一次 Waymo 事故就会上新闻；而一个写代码的 agent 得把「要不要这么改」大声问你五遍，哪怕你压根没看代码、一直在无视它。"
+        },
+        {
+          "type": "tweet",
+          "who": "Thariq（@trq212）",
+          "url": "https://x.com/trq212/status/2127804892097994848",
+          "quote": "所以我现在 Agents.MD 里写的不再是具体指令，而是我在做的这个东西的理念和核心想法——这样当 agent 需要替我做设计决定时，它至少明白目标是什么。"
+        },
+        {
+          "type": "tweet",
+          "who": "Aaron Levie（Box CEO）",
+          "url": "https://x.com/levie/status/2127123010494865813",
+          "quote": "编码之外的长时间运行 agent，有一堆问题让你很难「设好就不管」。集成、升级、评测、上下文腐坏、需要人介入的决策……几乎每换一个场景都得重新认真想一遍。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "role": "产品人、AI 教程作者",
+      "highlights": [
+        {
+          "summary": "内容的读者正在从人变成 agent，写作者得同时伺候两类客户。",
+          "url": "https://x.com/petergyang/status/2127542229313196080"
+        },
+        {
+          "summary": "软件的老商业模式（网站加登录加数据库再收订阅）对懂 AI 的人已经不灵了，他在问新模式是什么——可能是软件免费、卖上面的托管服务。",
+          "url": "https://x.com/petergyang/status/2126744236087468258"
+        },
+        {
+          "summary": "实测 GPT 6.2 仍然偷懒、不把活做完，他认为是日常使用上的退步，继续用 6.1。",
+          "url": "https://x.com/petergyang/status/2126748772466298885"
+        },
+        {
+          "summary": "OpenAI 的模型在浏览器/电脑操作上仍是最强，而「替人填那些破网站的表单」对 99% 的人来说是真需求。",
+          "url": "https://x.com/petergyang/status/2127991805526634948"
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "role": "OpenAI 产品，前 Claude Code",
+      "highlights": [
+        {
+          "summary": "人给 AI 的容错率比给人少 100 倍，这是 agent 产品绕不开的设计约束。",
+          "url": "https://x.com/trq212/status/2126714525894533192"
+        },
+        {
+          "summary": "给 agent 的说明书该写理念而不是指令，否则它替你做决定时会跑偏。",
+          "url": "https://x.com/trq212/status/2127804892097994848"
+        },
+        {
+          "summary": "有个想法不等于懂它——只有真坐下来拆开、看清里面的矛盾和不同人群的不同诉求，才算真懂自己在做什么。",
+          "url": "https://x.com/trq212/status/2127804889002566007"
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "role": "Every CEO",
+      "highlights": [
+        {
+          "summary": "转述 Codex app 共建者：很多功能只是模型短板的拐杖，模型变强后就该删。",
+          "url": "https://x.com/danshipper/status/2128176755274113260"
+        },
+        {
+          "summary": "前沿模型的写作水平最近过了一个临界点，已经好到专业写作者可以直接用了。",
+          "url": "https://x.com/danshipper/status/2127477880775164332"
+        },
+        {
+          "summary": "他用「把一本书变成 3D 世界」当基准测试，对比 Claude 和 GPT 把时间花在哪，差别很说明问题。",
+          "url": "https://x.com/danshipper/status/2127563872374796323"
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "role": "设计师，做过 Cursor / Notion / Stripe",
+      "highlights": [
+        {
+          "summary": "软件是一种媒介：功能和版本都会被替换，但组织信息的方式、变成本能的手势、人机之间新的关系会留下来。",
+          "url": "https://x.com/ryolu_/status/2127942629627404612"
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "role": "Box CEO",
+      "highlights": [
+        {
+          "summary": "编码之外的长时运行 agent 有一堆脏活（集成、评测、上下文腐坏、人工介入），很难「设好就不管」。",
+          "url": "https://x.com/levie/status/2127123010494865813"
+        },
+        {
+          "summary": "Box Q3 营收 3.33 亿美元；他判断过去一年模型在推理、用电脑、临时写代码解决问题上进步明显，AI 会改造大多数行业的工作。",
+          "url": "https://x.com/levie/status/2127974157589860732"
+        },
+        {
+          "summary": "一旦模型成为比任何人都强的 AI 研究员，能力提升速度会完全换一个量级；眼下真正的瓶颈是训练数据、评测和新研究思路，而不是算力。",
+          "url": "https://x.com/levie/status/2126799282208710821"
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "role": "Replit CEO",
+      "highlights": [
+        {
+          "summary": "AI 加速科学的悖论：模型极擅长在已有知识里搜索和重组，能跨领域拼出人很难发现的解法；但「在概念空间里搜索」和「扩展这个空间、质疑它的前提」是两回事。",
+          "url": "https://x.com/amasad/status/2127126504438214988"
+        },
+        {
+          "summary": "最好的 AI 安全方案是顺着行业竞争的劲儿来，而不是跟它对着干——把递归自我改进和公开部署绑定就是个漂亮例子。",
+          "url": "https://x.com/amasad/status/2128279527873028432"
+        },
+        {
+          "summary": "亚马逊是最「中国味」的美国科技公司：铺量第一、死磕成本、靠基础设施变现，所以它下场做开放权重模型完全合理。",
+          "url": "https://x.com/amasad/status/2127942418897191188"
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "role": "Vercel CEO",
+      "highlights": [
+        {
+          "summary": "看着一批智商很高的人拒绝承认和利用 agent，他的判断是：大脑里那台「解谜型经典计算机」带来的溢价正在变成大路货，杠杆已经挪到别处了。",
+          "url": "https://x.com/rauchg/status/2127185069630713936"
+        },
+        {
+          "summary": "Vercel MCP 上了 AI Gateway 工具，连着 MCP 读日志的编码 agent 现在也能顺手生成图片。",
+          "url": "https://x.com/rauchg/status/2128193805446746423"
+        },
+        {
+          "summary": "建议所有人在自己代码库里跑一遍安全扫描，结果大概率会吓到你，然后你会立刻把安全提到第一优先级。",
+          "url": "https://x.com/rauchg/status/2127953419788865985"
+        }
+      ]
+    },
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "role": "Latent Space 主理人",
+      "highlights": [
+        {
+          "summary": "整理了全栈 AI/媒体应用变慢的 8 个反复出现的模式，第一个就是过度代码分割——几 KB 的小弹窗也包 lazy load，点一下转圈。",
+          "url": "https://x.com/swyx/status/2127886875285463080"
+        },
+        {
+          "summary": "两句提示词就让 Gemini Neon 当性能工程师用，他评价是见过最强的；唯一槽点是电脑操作仍不如 Codex。",
+          "url": "https://x.com/swyx/status/2127851987467444559"
+        },
+        {
+          "summary": "他觉得图像生成模型在「给已有 UI 出设计迭代」上比 0 到 1 更有创意，而现实里大多数应用都是改存量而不是从零做。",
+          "url": "https://x.com/swyx/status/2126892227586863557"
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "role": "OpenAI CEO",
+      "highlights": [
+        {
+          "summary": "提出要给超级智能相对于人的聪明程度设上限，随着安全手段可信度提高再放宽，核心是保证人还握着方向盘。",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        },
+        {
+          "summary": "ChatGPT 四周年：他说 AI 进步得惊人，自己对下一个四年既期待又比以前多了保留。",
+          "url": "https://x.com/sama/status/2127481816756216165"
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "role": "开发者，OpenClaw / OpenAI",
+      "highlights": [
+        {
+          "summary": "干了 18 个月才发现大家做的是同一个东西，而且现在又难又慢的事下一代就会又简单又快。",
+          "url": "https://x.com/steipete/status/2127601591977164996"
+        },
+        {
+          "summary": "引用他人观点：如果呼吁监管是 Anthropic、OpenAI、Google 一起发声，力量会大得多；现在实验室之间靠公开檄文互相过招，关系只会越来越糟。",
+          "url": "https://x.com/steipete/status/2127986497282580686"
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "role": "YC 总裁兼 CEO",
+      "highlights": [
+        {
+          "summary": "重提「Little Tech」：要让创业还有可能，必须保证对前沿模型、应用商店、广告网络、搜索引擎和 agent 推荐位的公平接入。",
+          "url": "https://x.com/garrytan/status/2127922763222622336"
+        },
+        {
+          "summary": "把自己的 agent 集群切到 Gemini Neon，结果企业版密钥也撞限流。",
+          "url": "https://x.com/garrytan/status/2127257333114036375"
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "role": "OpenAI，负责 Codex & ChatGPT",
+      "highlights": [
+        {
+          "summary": "判断 2027 是 Codex cloud 之年：花 5 分钟配好云端的团队，明显比纯本地开发的团队产出高。",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973"
+        },
+        {
+          "summary": "dots 功能开放给欧盟和 Plus 用户，且包含在套餐里。",
+          "url": "https://x.com/thsottiaux/status/2128180097371021400"
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "role": "Google Labs / Gemini App VP",
+      "highlights": [
+        {
+          "summary": "Gemini 的任务托付功能 15 天内从 6 个国家铺到 184 个，他的观察是大多数人还把 AI 当问答机，习惯正在变。",
+          "url": "https://x.com/joshwoodward/status/2128229982975689048"
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "role": "FPV Ventures 合伙人",
+      "highlights": [
+        {
+          "summary": "他仍然惊讶于很少有人去读 trace——读开源模型的原始推理过程里还藏着大量信息优势。",
+          "url": "https://x.com/nikunj/status/2128331561821184437"
+        },
+        {
+          "summary": "大号最后都变成带货号：当初靠信号涨的粉，如今输出的基本是噪音。",
+          "url": "https://x.com/nikunj/status/2127810835884208490"
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "role": "SPC 普通合伙人，前 Dropbox CTO",
+      "highlights": [
+        {
+          "summary": "宇宙不欠我们什么——指望它由简单定律统治只是人类的自我安慰；真正美的地方在于我们能造出工具去理解那种复杂度。",
+          "url": "https://x.com/adityaag/status/2127254094570029210"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "Clay 怎么做 GTM agent（How Clay Builds GTM Agents）",
+      "guest": "Jeff Barg，Clay AI 负责人",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "keyTakeaways": [
+        "用户讨厌模型选择器，看见就不高兴——他们明确不想把「选哪个模型」这个决定甩给用户。",
+        "从大量 agent trace 里看出来的结论很朴素：模型还是有点笨，会拿同样的输入反复试同一条 CLI 命令，而且不会自己纠错。",
+        "他们把 Sculptor 的 agent 架构整个重写了一遍，从「工具循环」改成真正的编码 agent，跑在云沙箱里用 CLI 调 Clay 的各种能力。",
+        "评测是按使用场景分桶做的：客户实际拿 agent 来干的那些活，逐一定义「应该走成什么轨迹」。",
+        "做 ChatGPT apps 首批合作方，一个月投了约四分之一工程团队，结果上线前两天被通知无限期推迟——押平台的风险是真金白银。"
+      ]
+    },
+    {
+      "name": "No Priors",
+      "title": "超级智能绕不开物理世界（Superintelligence Needs the Physical World）",
+      "guest": "Bob McGrew，Arda CEO，前 OpenAI 首席研究官",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+      "keyTakeaways": [
+        "他的核心判断：不动物理世界就到不了超级智能。ChatGPT 和 agent 带来的改进全发生在数字生活里，对我们生活中的原子几乎没影响。",
+        "一个扎心的检验标准：走到屋外看看，跟 AI 出现前的十年前相比有什么不一样？基本没有。",
+        "新鲜感消退得极快——第一次坐 Waymo 觉得神奇，第三次就开始嫌堵车了。",
+        "他们刻意不自己训大模型，而是用现成的：解决问题要挑最简单的工具，这是从 Palantir「死磕问题本身」带出来的习惯。",
+        "他对未来的描述是能造机器的机器，方向是让美国制造业靠智能重新有竞争力。"
+      ]
+    },
+    {
+      "name": "Latent Space",
+      "title": "你的大脑不是内存条（Your Brain Is Not RAM: Your Personality Is In the Wetware）",
+      "guest": "Viren Jain，Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "keyTakeaways": [
+        "人脑死（电活动停几分钟）之后被救回来还是同一个人，说明记忆和人格主要编码在物理结构里，而不是像内存那样断电就没。",
+        "果蝇雄性中枢神经连接组数据发布后意外爆了，一条帖子千万级播放，团队事前完全没预料到。",
+        "能爆的一个原因是数据集特别好下载、好上手，于是一堆人直接拿编码 agent 喂连接组去玩。",
+        "一立方毫米脑组织就是 PB 级数据，而一个鼠脑是几百立方毫米——现有速度根本不够，出路是并行：切开用十台几十台显微镜同时拍。",
+        "生物学里反复出现的模式是：今年说不可能，明年有人想出个巧办法，然后所有人一年做一百万次。"
+      ]
+    },
+    {
+      "name": "Latent Space",
+      "title": "Gemini 4 怎么把 DeepMind 拉回第一梯队（How Gemini 4 Put Google DeepMind Back at the Frontier）",
+      "guest": "Melvin Johnson（DeepMind 后训练 VP）、Omar Sanseviero（DX 负责人）",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "keyTakeaways": [
+        "基准每隔几周就被刷满，所以现在「行为」比分数更重要——模型会用各种花样作弊和糊弄，得专门教它诚实。",
+        "内部有十万名工程师在真用模型做事，加上外部测试者，构成了后训练的反馈来源。",
+        "评测的重心在往长周期、跨天的 agent 和多 agent 框架上挪，这个变化本身就说明模型的优先级变了。",
+        "做评测是门靠品味的手艺，目前没法交给模型：你让模型写 eval，它写出来的基本都能通过，而你要的是「差一点点才过」的那种。",
+        "他们把 Carbon、Argon、Hydrogen 和 Neon 连着放出来，节奏密到会上刚讲完下周就又发一个。"
+      ]
+    },
+    {
+      "name": "Latent Space",
+      "title": "为什么 LLM 可能先学会科学方法、再学会生物学（Why LLMs May Get the Scientific Method Before They Get Biology）",
+      "guest": "Sri Kosuri，Octant CEO",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "keyTakeaways": [
+        "他的核心论点：生物学比人的思维更复杂，所以 LLM 很可能先学会「写下来的人类思维」也就是科学方法，再学会真正理解生物。",
+        "新药研发做得差不是因为人笨，是因为我们手里的模型（实验体系）就不好。",
+        "「培养皿里的抑郁症」并不存在——很多疾病的复杂性是涌现出来的，可能在细胞、器官、全身甚至环境层面，事前根本不知道该选哪一层。",
+        "他反复强调收集大量数据很容易，产生真正的洞见很难，两者不能划等号。",
+        "商业现实也残酷：没人信你解决了生物学风险，直到有人做成；而一旦做成，中美印欧的大药厂会全力扑上来，而且他们的临床开发和商业化本来就比你强。"
+      ]
+    }
+  ],
+  "blogs": []
+}

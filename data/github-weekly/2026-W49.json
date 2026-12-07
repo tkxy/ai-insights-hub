@@ -1,0 +1,561 @@
+{
+  "week": "2026-W49",
+  "range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generatedAt": "2026-12-07T02:00:47.340372+00:00",
+  "count": 20,
+  "items": [
+    {
+      "name": "stablyai/orca",
+      "title": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 160432,
+      "weeklyStars": 15240,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "orca 的走热说明 AI 应用正在拆成更小的能力模块。值得看的不是项目本身多火，而是它解决了 AI 产品链路里的一个具体断点：上下文、记忆、工具、内容生成或评估。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "title": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 35929,
+      "weeklyStars": 7983,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "Agent 产品竞争开始进入「运行框架」阶段。社区关注的不再只是接哪个模型，而是技能、记忆、安全、评估这些让 Agent 长期稳定工作的底层系统。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "title": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 135853,
+      "weeklyStars": 5939,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "awesome-design-md 的走热说明 AI 应用正在拆成更小的能力模块。值得看的不是项目本身多火，而是它解决了 AI 产品链路里的一个具体断点：上下文、记忆、工具、内容生成或评估。",
+      "cases": [
+        {
+          "name": "编码效率提升",
+          "desc": "代码补全、重构建议、Bug 定位辅助"
+        },
+        {
+          "name": "代码审查自动化",
+          "desc": "PR Review 的 AI 辅助和规范检查"
+        },
+        {
+          "name": "技术文档生成",
+          "desc": "从代码自动生成 API 文档和注释"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "obra/superpowers",
+      "title": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 333940,
+      "weeklyStars": 5642,
+      "forks": 0,
+      "language": "Shell",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "Agent 产品竞争开始进入「运行框架」阶段。社区关注的不再只是接哪个模型，而是技能、记忆、安全、评估这些让 Agent 长期稳定工作的底层系统。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "title": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 79938,
+      "weeklyStars": 4658,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "AI 生成内容的下一阶段不是更能写，而是更像人、更有审美。社区开始把「去 AI 味」「设计品味」「语言质感」做成可复用 skill，说明输出质量正在从功能问题变成风格问题。",
+      "cases": [
+        {
+          "name": "编码效率提升",
+          "desc": "代码补全、重构建议、Bug 定位辅助"
+        },
+        {
+          "name": "代码审查自动化",
+          "desc": "PR Review 的 AI 辅助和规范检查"
+        },
+        {
+          "name": "技术文档生成",
+          "desc": "从代码自动生成 API 文档和注释"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "title": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 81473,
+      "weeklyStars": 4233,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "知识工作正在从文件管理变成研究代理。用户需要的不是又一个笔记库，而是能按时间、主题和来源自动整理材料、形成判断的研究系统。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "title": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": 22680,
+      "weeklyStars": 4162,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "autoclip 的走热说明 AI 应用正在拆成更小的能力模块。值得看的不是项目本身多火，而是它解决了 AI 产品链路里的一个具体断点：上下文、记忆、工具、内容生成或评估。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "thesysdev/openui",
+      "title": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 19378,
+      "weeklyStars": 3232,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "openui 的走热说明 AI 应用正在拆成更小的能力模块。值得看的不是项目本身多火，而是它解决了 AI 产品链路里的一个具体断点：上下文、记忆、工具、内容生成或评估。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "title": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": 16983,
+      "weeklyStars": 2853,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "Agent 产品竞争开始进入「运行框架」阶段。社区关注的不再只是接哪个模型，而是技能、记忆、安全、评估这些让 Agent 长期稳定工作的底层系统。",
+      "cases": [
+        {
+          "name": "编码效率提升",
+          "desc": "代码补全、重构建议、Bug 定位辅助"
+        },
+        {
+          "name": "代码审查自动化",
+          "desc": "PR Review 的 AI 辅助和规范检查"
+        },
+        {
+          "name": "技术文档生成",
+          "desc": "从代码自动生成 API 文档和注释"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "kunkundi/crossdesk",
+      "title": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": 12081,
+      "weeklyStars": 2822,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "category": "其他",
+      "insight": "crossdesk 不是简单的热门项目，它代表了一个具体技术方向正在被社区快速验证。需要结合它解决的问题判断是否能迁移到我们的输入法 AI、知识管理或设计工程流程里。",
+      "cases": [
+        {
+          "name": "技术选型参考",
+          "desc": "了解该领域最新技术方向和社区趋势"
+        },
+        {
+          "name": "团队分享素材",
+          "desc": "适合作为技术分享或设计组内部交流的案例"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "p-e-w/heretic",
+      "title": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "url": "https://github.com/p-e-w/heretic",
+      "stars": 46053,
+      "weeklyStars": 2057,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "category": "其他",
+      "insight": "AI 生成内容的下一阶段不是更能写，而是更像人、更有审美。社区开始把「去 AI 味」「设计品味」「语言质感」做成可复用 skill，说明输出质量正在从功能问题变成风格问题。",
+      "cases": [
+        {
+          "name": "技术选型参考",
+          "desc": "了解该领域最新技术方向和社区趋势"
+        },
+        {
+          "name": "团队分享素材",
+          "desc": "适合作为技术分享或设计组内部交流的案例"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "cursor/plugins",
+      "title": "Cursor plugin specification and official plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 22130,
+      "weeklyStars": 1798,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "category": "其他",
+      "insight": "plugins 不是简单的热门项目，它代表了一个具体技术方向正在被社区快速验证。需要结合它解决的问题判断是否能迁移到我们的输入法 AI、知识管理或设计工程流程里。",
+      "cases": [
+        {
+          "name": "技术选型参考",
+          "desc": "了解该领域最新技术方向和社区趋势"
+        },
+        {
+          "name": "团队分享素材",
+          "desc": "适合作为技术分享或设计组内部交流的案例"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "anthropics/formal-math",
+      "title": "暂无描述",
+      "url": "https://github.com/anthropics/formal-math",
+      "stars": 2136,
+      "weeklyStars": 949,
+      "forks": 0,
+      "language": "Lean",
+      "topics": [],
+      "category": "其他",
+      "insight": "formal-math 不是简单的热门项目，它代表了一个具体技术方向正在被社区快速验证。需要结合它解决的问题判断是否能迁移到我们的输入法 AI、知识管理或设计工程流程里。",
+      "cases": [
+        {
+          "name": "技术选型参考",
+          "desc": "了解该领域最新技术方向和社区趋势"
+        },
+        {
+          "name": "团队分享素材",
+          "desc": "适合作为技术分享或设计组内部交流的案例"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "title": "Bitcoin Core integration/staging tree",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars": 91721,
+      "weeklyStars": 724,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "category": "其他",
+      "insight": "bitcoin 不是简单的热门项目，它代表了一个具体技术方向正在被社区快速验证。需要结合它解决的问题判断是否能迁移到我们的输入法 AI、知识管理或设计工程流程里。",
+      "cases": [
+        {
+          "name": "技术选型参考",
+          "desc": "了解该领域最新技术方向和社区趋势"
+        },
+        {
+          "name": "团队分享素材",
+          "desc": "适合作为技术分享或设计组内部交流的案例"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "yc-software/qm",
+      "title": "Multiplayer agent harness for teams",
+      "url": "https://github.com/yc-software/qm",
+      "stars": 16427,
+      "weeklyStars": 405,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "category": "AI / 生成式",
+      "insight": "Agent 产品竞争开始进入「运行框架」阶段。社区关注的不再只是接哪个模型，而是技能、记忆、安全、评估这些让 Agent 长期稳定工作的底层系统。",
+      "cases": [
+        {
+          "name": "智能对话产品",
+          "desc": "集成到客服、助手类产品中提升对话质量和自主能力"
+        },
+        {
+          "name": "内容生产工具",
+          "desc": "文案、代码、图片等内容的 AI 辅助生成"
+        },
+        {
+          "name": "企业知识库",
+          "desc": "基于 RAG 的企业文档问答和知识检索"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "excalidraw/excalidraw",
+      "title": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "stars": 137011,
+      "weeklyStars": 0,
+      "forks": 16508,
+      "language": "TypeScript",
+      "topics": [
+        "canvas",
+        "collaboration",
+        "diagrams",
+        "drawing",
+        "hacktoberfest"
+      ],
+      "category": "画布 / 空间界面",
+      "insight": "画布型交互继续升温，说明复杂任务更适合空间化组织。对设计来说，画布不是白板皮肤，而是一套选择、拖拽、连接、撤销和协作的基础语言。",
+      "cases": [
+        {
+          "name": "协作白板",
+          "desc": "团队脑暴、需求评审、用户旅程图的可视化协作"
+        },
+        {
+          "name": "AI 工作流编排",
+          "desc": "Agent/自动化任务的节点式可视化配置"
+        },
+        {
+          "name": "知识图谱可视化",
+          "desc": "将文档/概念关系以画布形式空间化呈现"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "mrdoob/three.js",
+      "title": "JavaScript 3D Library.",
+      "url": "https://github.com/mrdoob/three.js",
+      "stars": 120512,
+      "weeklyStars": 0,
+      "forks": 37180,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "augmented-reality",
+        "canvas",
+        "html5",
+        "javascript"
+      ],
+      "category": "3D / 空间计算",
+      "insight": "3D Web 项目的关注上升，说明空间界面正在从营销页走向真实产品层。设计师需要开始理解场景、视角、遮挡和空间控件，而不只是平面组件。",
+      "cases": [
+        {
+          "name": "产品 3D 展示",
+          "desc": "电商商品、硬件产品的在线 3D 预览和交互"
+        },
+        {
+          "name": "数字孪生",
+          "desc": "园区/工厂的 3D 实时监控和数据叠加"
+        },
+        {
+          "name": "XR 应用界面",
+          "desc": "VR/AR 场景中的空间 UI 和交互设计"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "juliangarnier/anime",
+      "title": "JavaScript animation engine",
+      "url": "https://github.com/juliangarnier/anime",
+      "stars": 75536,
+      "weeklyStars": 0,
+      "forks": 5151,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "anime",
+        "canvas",
+        "css",
+        "javascript"
+      ],
+      "category": "画布 / 空间界面",
+      "insight": "画布型交互继续升温，说明复杂任务更适合空间化组织。对设计来说，画布不是白板皮肤，而是一套选择、拖拽、连接、撤销和协作的基础语言。",
+      "cases": [
+        {
+          "name": "协作白板",
+          "desc": "团队脑暴、需求评审、用户旅程图的可视化协作"
+        },
+        {
+          "name": "AI 工作流编排",
+          "desc": "Agent/自动化任务的节点式可视化配置"
+        },
+        {
+          "name": "知识图谱可视化",
+          "desc": "将文档/概念关系以画布形式空间化呈现"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "apache/echarts",
+      "title": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+      "url": "https://github.com/apache/echarts",
+      "stars": 67892,
+      "weeklyStars": 0,
+      "forks": 19871,
+      "language": "TypeScript",
+      "topics": [
+        "apache",
+        "canvas",
+        "charting-library",
+        "charts",
+        "data-visualization"
+      ],
+      "category": "画布 / 空间界面",
+      "insight": "可解释可视化比炫技图表更有价值。这个方向说明用户要的不是漂亮图，而是能帮助理解复杂概念的交互式解释结构。",
+      "cases": [
+        {
+          "name": "协作白板",
+          "desc": "团队脑暴、需求评审、用户旅程图的可视化协作"
+        },
+        {
+          "name": "AI 工作流编排",
+          "desc": "Agent/自动化任务的节点式可视化配置"
+        },
+        {
+          "name": "知识图谱可视化",
+          "desc": "将文档/概念关系以画布形式空间化呈现"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "name": "chartjs/Chart.js",
+      "title": "Simple HTML5 Charts using the <canvas> tag",
+      "url": "https://github.com/chartjs/Chart.js",
+      "stars": 67862,
+      "weeklyStars": 0,
+      "forks": 11982,
+      "language": "JavaScript",
+      "topics": [
+        "canvas",
+        "chart",
+        "graph",
+        "html5",
+        "html5-charts"
+      ],
+      "category": "画布 / 空间界面",
+      "insight": "画布型交互继续升温，说明复杂任务更适合空间化组织。对设计来说，画布不是白板皮肤，而是一套选择、拖拽、连接、撤销和协作的基础语言。",
+      "cases": [
+        {
+          "name": "协作白板",
+          "desc": "团队脑暴、需求评审、用户旅程图的可视化协作"
+        },
+        {
+          "name": "AI 工作流编排",
+          "desc": "Agent/自动化任务的节点式可视化配置"
+        },
+        {
+          "name": "知识图谱可视化",
+          "desc": "将文档/概念关系以画布形式空间化呈现"
+        }
+      ],
+      "isNew": false
+    }
+  ]
+}
