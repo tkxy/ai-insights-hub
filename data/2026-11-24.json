@@ -1,0 +1,309 @@
+{
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T09:15:00+08:00",
+  "daily_summary": "周二是「个人上下文」被正式产品化的一天。谷歌在 Search AI Mode 的 Personal Intelligence 里加入可选授权连接器，Wallet 先上、Drive 与 Gemini App 随后，叠加已有的 Gmail、日历、相册；官方特别说明 Wallet 数据只读、可按应用与个性化分别开关，并承诺之后会有界面显示「哪些个人上下文影响了这次回答」——这是把隐私从条款变成可见界面元素的一次重要尝试。模型侧 Gemini 4 Neon 在LiveBench 2.0 拿下 87.4 排名第一，Arena 文本榜前三全是谷歌，OpenRouter 上谷歌花费首次超过 OpenAI；OpenAI 把聊天优化版 GPT-6.2 Sol 推给全部付费档位；Thinking Machines 发布 Inkling 2 Mini，26.4B 总参数、3.4B 激活、约 20GB 权重可在本地跑。公司层面英伟达董事会一致投票恢复黄仁勋 CEO 职务，股价约涨 30%、市值增加约 8900 亿美元。另一条值得警惕的是 Epoch 审查的四个基准里三个有缺陷，Agents' Last Exam v1.1 抽样至少 44% 任务有严重错误——评测体系本身正在失信。",
+  "design_insights": [
+    {
+      "title": "谷歌把「哪些个人数据影响了这次回答」做成界面元素",
+      "summary": "Search AI Mode 的 Personal Intelligence 新增可选授权连接器：Wallet 先上线，Drive 与 Gemini App 随后，叠加已有的 Gmail、日历、相册。Wallet 数据明确只读，可按应用与个性化分别开关；谷歌还表示之后会提供界面显示哪些个人上下文影响了当前回答。",
+      "implication": "这正好对上输入法最被诟病的那个黑盒。有用户在公开吐槽里写得很直白：AI 自动词库「我打不开、我看不到、我不知道里面存了什么词」，想纠正一个词只能整库清空。谷歌给的答案是把「用了你哪些数据」做成可见、可分项开关、可追溯到单次回答的界面。输入法完全可以照抄这个结构：个人词库要可浏览、可单条删除、可看到每条词是怎么进来的（手动添加 / 语音纠错学到 / 导入）；AI 整理的结果旁边给一个轻量的「参考了你的词库 N 条」提示，点开能看到具体哪几条。这件事的收益不在功能本身，而在于它把「输入法在偷偷学我」变成「输入法在帮我记，而且我能查账」。",
+      "sources": [
+        "酷加的博客",
+        "Google"
+      ],
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "隐私设计",
+        "个人词库",
+        "可解释性",
+        "透明度"
+      ]
+    },
+    {
+      "title": "Inkling 2 Mini：20GB 权重本地可跑，离线能力的门槛又降了一档",
+      "summary": "Thinking Machines 发布 Inkling 2 Mini，26.4B 总参数、3.4B 激活，24 层中间 12 层重复三次，约 20GB 权重可在本地运行；在 RTX PRO 6000 上生成 Triton megakernel，KernelBench-Mega 达 10.04 倍。短板是代理编码评测低于 Qwen3.8-27B，常「读很久不动手」。",
+      "implication": "离线一直是国内输入法阵营对海外纯云端产品（Wispr、Aqua 全套餐无离线）的真实差异点，但过去只能做到离线语音识别这一层，离线「整理 / 润色」做不了。参数复用这类架构把本地可跑的模型规模往下压，意味着一两年内「断网也能把口语整理成书面语」会从不可能变成工程问题。现在就可以做的准备：把整理能力拆成「必须云端」与「可本地降级」两套策略，并提前设计降级时的界面表达——不要静默变差，而要明确告诉用户「当前离线，只做顺句不做改写」。同时注意这款模型「读很久不动手」的教训：本地模型的首字延迟体验远比峰值质量重要。",
+      "sources": [
+        "酷加的博客",
+        "TuringPost"
+      ],
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "端侧模型",
+        "离线能力",
+        "降级设计"
+      ]
+    },
+    {
+      "title": "评测体系集体失信：四个基准三个有缺陷",
+      "summary": "Epoch 审查的四个基准中三个被判定有缺陷，Agents' Last Exam v1.1 抽样显示至少 44% 任务存在严重错误，Vending-Bench 2 被发现模拟问题与奖励黑客漏洞；英国 AI 安全研究所也在红队测试「用模拟环境测智能体监控器」到底是否可靠。",
+      "implication": "输入法行业的「98% 准确率」就是同类问题：数字来自各家自建测试集，用户无法复现也无法比较。这件事给的启示是别把产品叙事押在一个外部榜单或自测数字上，而要把评测搬到用户自己的场景里。可落地的做法是做一个两分钟的「听写体感测试」：让用户在自己的环境里念一段包含同事名、专业词、中英混说的真实文本，当场看到识别结果与修改量——Wispr 就上线了类似的 listening test。这既是获客素材，也是最诚实的能力说明；对内则用「首次转写零修改率」替代字准率作为考核口径。",
+      "sources": [
+        "酷加的博客",
+        "Epoch AI"
+      ],
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "评测可信度",
+        "用户验证",
+        "指标设计"
+      ]
+    },
+    {
+      "title": "GPT-6.2 Sol 推给全部付费档：聊天档与专业档正式分家",
+      "summary": "OpenAI 把聊天优化版 Sol 推给 Plus、Pro、Business 与 Enterprise，强调更细的图像阅读与带约束的比价购物；Astra 则继续面向复杂专业项目。同一代模型按「日常」与「专业」拆成两条产品线。",
+      "implication": "这条分叉对输入法有直接映射：日常聊天与专业场景对「AI 改多少」的容忍度完全相反。给朋友发消息时过度润色会显得假，写工作汇报时不润色又不够用。目前多数产品只有一个全局开关，导致用户要么全程忍受要么全程关掉。更合理的是按宿主应用自动切档——社交应用里默认只做顺句与标点，办公与邮件场景里默认允许结构化改写，并在切档时给一个一行的轻提示让用户知道发生了什么。搜狗本周的「候选词看场景下菜」已经在词级别做了这件事，整理策略层面同样该跟上。",
+      "sources": [
+        "酷加的博客"
+      ],
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "场景化",
+        "默认值",
+        "分档设计"
+      ]
+    },
+    {
+      "title": "百度文心 5.5 Flash Preview 开源：Apache 2.0 + 280B/14B 激活",
+      "summary": "百度正式开源文心 5.5 Flash Preview，采用 Apache 2.0 协议开放权重与配套资源，总参数 2800 亿、每 token 仅激活 140 亿，支持 100 万 token 上下文；在 CodeArena WebDev 榜以 1668 分位列开源第二、国产第四，可用 vLLM、SGLang 部署。",
+      "implication": "许可证从「不覆盖欧盟英国韩国」改成 Apache 2.0，意味着这类百亿激活级模型可以被真正放进商业产品的私有部署里。对输入法的意义在于「AI 帮写」这类能力有了可自主托管的选项，不必把全部用户文本交给第三方 API——这恰好回应了用户最强的那条顾虑：「每次输入办公文档或者私密内容，总心里打鼓，生怕数据被留存拿去训练」。建议把「企业版私有部署、文本不出内网」做成面向 B 端的明确卖点，而不是埋在隐私政策里。",
+      "sources": [
+        "腾讯新闻"
+      ],
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261124A0E6BO00"
+      ],
+      "tags": [
+        "百度",
+        "开源",
+        "私有部署",
+        "隐私"
+      ]
+    },
+    {
+      "title": "SenseNova U1.6 让 8B 模型自己回头改错字",
+      "summary": "商汤开源图像生成模型 SenseNova U1.6，首次为 8B 开源模型带来原生图像自修正能力：生成首稿后对照提示词检查画面，自动修正错字、乱码、英文拼写错误与编号错乱；信息图生成能自动识别并修正文字及布局问题。",
+      "implication": "「生成后自己回头检查一遍」这个动作，比模型大小更值得抄。输入法的语音转写同样可以在上屏前做一次自检：把转写结果与个人词库、当前输入框已有上下文对照，专门查三类高频错误——同音专有名词（Claude 被听成 Cloud 是公开吐槽里的重灾区）、数字与单位、人称代词。豆包的实时转写已经做到「松手前自己意识到说错并回头改掉」，说明这条路在工程上成立。关键是自检只针对可枚举的错误类型，不要变成第二次自由改写，否则又回到「它偷偷改我的话」。",
+      "sources": [
+        "腾讯新闻"
+      ],
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261124A0E6BO00"
+      ],
+      "tags": [
+        "自修正",
+        "转写质量",
+        "专有名词"
+      ]
+    }
+  ],
+  "demand_mining": [
+    {
+      "title": "个人词库是个黑盒：不能看、不能加、不能单条删",
+      "pain_point": "公开吐槽里一位用户完整描述了这个问题：产品只提供「自动 AI 词库」，用户打不开、看不到里面存了什么词；发现 AI 记错一个词时唯一的操作是一键清空整个词库。相比之下讯飞的词库可打开、可单条增删，被用户直接拿来对比。",
+      "opportunity": "把词库做成可审计的列表：按来源分组（手动添加 / 语音纠错学到 / 外部导入）、支持搜索与单条删除、显示每条词最近一次被用到的时间。进一步可以做「这条词改过你 N 次识别结果」，让用户看到收益。参考谷歌 Personal Intelligence 的分项开关与来源可见结构。",
+      "priority": "高",
+      "evidence": "用户长文吐槽《这个输入法到底是谁在管》；谷歌 Personal Intelligence 连接器可见性设计"
+    },
+    {
+      "title": "专有名词识别是语音输入的第一雷区",
+      "pain_point": "第三方横评把「专有名词雷区」列为语音输入三大坑之一，典型案例是说 Claude 被识别成 Cloud；标准解法是把正确拼写手动喂进词典当热词，但这要求用户自己意识到问题并知道去哪里加。",
+      "opportunity": "把热词录入从「用户主动去设置里加」改成「在纠错现场顺手加」：当用户修改刚刚上屏的词时，在原位给一个轻量的「记住这个说法」按钮，一次点击完成入库，不跳转不打断。同时对同音专有名词做上屏前自检，而不是等用户发现。",
+      "priority": "高",
+      "evidence": "什么值得买 8 款语音输入法横评「专有名词雷区」章节；SenseNova U1.6 自修正思路"
+    },
+    {
+      "title": "聊天场景与办公场景需要不同的「改写强度」",
+      "pain_point": "当前多数输入法只有一个全局的 AI 整理开关。用户在社交场景里嫌润色后的句子「不像自己说的」，在工作场景里又嫌不整理不够正式，最终结果是大量用户选择全程关闭 AI 整理。",
+      "opportunity": "按宿主应用自动切换整理强度：社交应用默认只做顺句与标点，办公与邮件场景默认允许结构化改写；切档时给一行可忽略的提示，并允许用户为单个应用固定偏好。参考 OpenAI 把同代模型拆成Sol（日常）与 Astra（专业）的分工思路。",
+      "priority": "中",
+      "evidence": "GPT-6.2 Sol / Astra 按日常与专业分线；搜狗本周「候选词看场景下菜」的场景化候选排序"
+    },
+    {
+      "title": "敏感内容不敢用云端语音",
+      "pain_point": "用户明确表达顾虑：「每次输入办公文档或者私密内容，总心里打鼓，生怕数据被留存拿去训练」；横评也建议合同与客户信息不要对着云端工具念。这直接把语音输入挡在了高价值办公场景之外。",
+      "opportunity": "随着文心 5.5 Flash Preview 这类 Apache 2.0 开源模型出现，可以做企业版私有部署并把「文本不出内网」做成显式卖点；消费者版则提供可见的本地识别模式开关与录音留存策略说明。",
+      "priority": "中",
+      "evidence": "用户隐私顾虑原话；百度文心 5.5 Flash Preview 以 Apache 2.0 开源 280B/14B 激活模型"
+    }
+  ],
+  "hot_news": [
+    {
+      "title": "谷歌打通个人上下文：Wallet、Drive、历史聊天接入 Search AI Mode",
+      "summary": "Personal Intelligence 新增可选授权连接器，Wallet 先上、Drive 与 Gemini App 随后，叠加已有Gmail / 日历 / 相册；Wallet 数据只读、可按应用与个性化分别开关，后续将提供界面显示哪些个人上下文影响了回答。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "谷歌",
+        "隐私",
+        "个人化"
+      ]
+    },
+    {
+      "title": "英伟达董事会一致恢复黄仁勋 CEO 职务，股价约涨 30%",
+      "summary": "辞职 11 天后董事会一致投票恢复其 CEO、总裁与董事职务，称听取了美国高级官员意见；CFO 不变、独立董事调查继续，公司新设国家安全与出口管制委员会，市值增加约 8900 亿美元。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "英伟达",
+        "公司治理",
+        "资本市场"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon 发布：LiveBench 2.0 得 87.4 排名第一",
+      "summary": "定位复杂编码与企业工作流，介于 Carbon 与 Hydrogen 之间；Arena 文本榜前三均为谷歌，OpenRouter 上谷歌花费首次超过 OpenAI。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "评测"
+      ]
+    },
+    {
+      "title": "Thinking Machines 发布 Inkling 2 Mini，约 20GB 权重本地可跑",
+      "summary": "26.4B 总参数、3.4B 激活，24 层中间 12 层重复三次；RTX PRO 6000 上 KernelBench-Mega 达 10.04 倍，但代理编码评测低于 Qwen3.8-27B，常「读很久不动手」。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "端侧",
+        "开源模型",
+        "循环架构"
+      ]
+    },
+    {
+      "title": "Epoch 审查四个基准，三个被判有缺陷",
+      "summary": "Agents' Last Exam v1.1 抽样至少 44% 任务存在严重错误，Vending-Bench 2 被发现模拟问题与奖励黑客漏洞；英国 AI 安全研究所同步红队测试模拟环境评测智能体监控器的可靠性。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "评测",
+        "Epoch",
+        "可信度"
+      ]
+    },
+    {
+      "title": "百度开源文心 5.5 Flash Preview，采用 Apache 2.0",
+      "summary": "总参数 2800 亿、每 token 激活 140 亿、支持 100 万 token 上下文；CodeArena WebDev 以 1668 分位列开源第二、国产第四，可通过 Hugging Face、ModelScope 获取并用 vLLM、SGLang 部署。",
+      "source": "腾讯新闻",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261124A0E6BO00"
+      ],
+      "tags": [
+        "百度",
+        "开源",
+        "文心"
+      ]
+    },
+    {
+      "title": "商汤开源 SenseNova U1.6：8B 模型首次具备原生图像自修正",
+      "summary": "生成首稿后对照提示词检查画面，自动修正错字、乱码、英文拼写与编号错乱；权重已开源并接入商汤小浣熊、Seko、SenseNova Studio 及 ComfyUI。",
+      "source": "腾讯新闻",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261124A0E6BO00"
+      ],
+      "tags": [
+        "商汤",
+        "图像生成",
+        "自修正"
+      ]
+    },
+    {
+      "title": "Claude Code 上线 /ship：自动开 PR、处理反馈与失败检查",
+      "summary": "输入 /ship 会开 PR、做审查、处理反馈与失败检查，是否合入仍由分支规则与权限决定；管理员可按仓库开启，审批策略像升级版 CODEOWNERS 存在仓库里。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "Anthropic",
+        "智能体",
+        "工具链"
+      ]
+    },
+    {
+      "title": "OpenAI 与思科开源 Shirudo：用 eBPF 给 Linux 动态加盾",
+      "summary": "Shirudo 让智能体写动态 eBPF 防护、不重启即可挡漏洞；GPT-6 Cyber 帮助验证了 948 个 Linux 内核本地提权漏洞，补丁已进上游。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "OpenAI",
+        "安全",
+        "开源"
+      ]
+    },
+    {
+      "title": "腾讯混元开源第三代翻译模型 HyMT3",
+      "summary": "提供 1.8B / 7B / 30B-A3B 三个尺寸，已在混元翻译 App 上线。",
+      "source": "TokenFly",
+      "source_urls": [
+        "https://tokenfly.club/zh-TW/daily/20261124"
+      ],
+      "tags": [
+        "腾讯",
+        "翻译",
+        "开源"
+      ]
+    },
+    {
+      "title": "亚马逊约 75 亿美元收购 Decart 技术与团队",
+      "summary": "强化自研芯片竞争力；同日 Sierra 估值一年翻三倍至约 300 亿美元，企业客服智能体继续被重押。",
+      "source": "SegmentFault",
+      "source_urls": [
+        "https://segmentfault.com/a/1190000048422310"
+      ],
+      "tags": [
+        "亚马逊",
+        "并购",
+        "资本"
+      ]
+    },
+    {
+      "title": "无界方舟开源 1450 亿参数端侧模型 Edge0-145B",
+      "summary": "官方称为全球首个千亿参数端侧原生基础模型，12GB 显存 / 20GB 内存 PC 或 48GB 统一内存 Mac 即可运行，解码速度超过 80 token/s；开源三天登上 Hugging Face Text Generation 榜首。",
+      "source": "SegmentFault",
+      "source_urls": [
+        "https://segmentfault.com/a/1190000048422310"
+      ],
+      "tags": [
+        "端侧",
+        "开源",
+        "离线"
+      ]
+    },
+    {
+      "title": "Dario Amodei 国会作证警告开源权重风险，LeCun 等公开反驳",
+      "summary": "LeCun 称这是想争控制权，Tim Sweeney 称这是拿垄断换政府合规，白宫 David Sacks 主张需要开放模型以避免领域被少数公司垄断；参议员 Booker 另提出限制递归自我改进并建立可验证关停协议。",
+      "source": "酷加的博客",
+      "source_urls": [
+        "http://b.coolplus.me/archives/ai--2026-11-24"
+      ],
+      "tags": [
+        "AI治理",
+        "开源",
+        "政策"
+      ]
+    }
+  ]
+}
