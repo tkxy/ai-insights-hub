@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-13",
+  "fetchedAt": "2026-12-13T00:09:37.288783+00:00",
+  "source": "follow-builders feeds",
+  "x": {
+    "generatedAt": "2026-12-12T06:32:30.036Z",
+    "lookbackHours": 24,
+    "x": [
+      {
+        "source": "x",
+        "name": "Swyx",
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+        "tweets": [
+          {
+            "id": "2131621015105294557",
+            "text": "@pangram few more takes, mostly slop\n\n- https://t.co/idzmetKLfO\n- https://t.co/gr5TYflTbp\n- https://t.co/Ce8d1Iz8Lk\n\nslop has always existed, the game is finding the signal",
+            "createdAt": "2026-12-12T05:23:48.000Z",
+            "url": "https://x.com/swyx/status/2131621015105294557",
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "isQuote": true,
+            "quotedTweetId": "2131396044621816061"
+          },
+          {
+            "id": "2131536328760393744",
+            "text": "review drive https://t.co/a3BibEE9iL",
+            "createdAt": "2026-12-11T23:47:17.000Z",
+            "url": "https://x.com/swyx/status/2131536328760393744",
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "isQuote": true,
+            "quotedTweetId": "2131519170579980312"
+          },
+          {
+            "id": "2131522834652692482",
+            "text": "our ai tracker is here https://t.co/HTU80myqR0",
+            "createdAt": "2026-12-11T22:53:40.000Z",
+            "url": "https://x.com/swyx/status/2131522834652692482",
+            "likes": 3,
+            "retweets": 0,
+            "replies": 1,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thibault Sottiaux",
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "tweets": [
+          {
+            "id": "2131634402371518654",
+            "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+            "createdAt": "2026-12-12T06:17:00.000Z",
+            "url": "https://x.com/thsottiaux/status/2131634402371518654",
+            "likes": 1423,
+            "retweets": 90,
+            "replies": 209,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131602423676641488",
+            "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+            "createdAt": "2026-12-12T04:09:55.000Z",
+            "url": "https://x.com/thsottiaux/status/2131602423676641488",
+            "likes": 6182,
+            "retweets": 286,
+            "replies": 1024,
+            "isQuote": true,
+            "quotedTweetId": "2131494304573215049"
+          },
+          {
+            "id": "2131494304573215049",
+            "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+            "createdAt": "2026-12-11T21:00:18.000Z",
+            "url": "https://x.com/thsottiaux/status/2131494304573215049",
+            "likes": 16953,
+            "retweets": 931,
+            "replies": 1858,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Yang",
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "tweets": [
+          {
+            "id": "2131582821026369825",
+            "text": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
+            "createdAt": "2026-12-12T02:52:02.000Z",
+            "url": "https://x.com/petergyang/status/2131582821026369825",
+            "likes": 171,
+            "retweets": 2,
+            "replies": 76,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131576138317336586",
+            "text": "I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.\n\nAlso, I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.",
+            "createdAt": "2026-12-12T02:25:28.000Z",
+            "url": "https://x.com/petergyang/status/2131576138317336586",
+            "likes": 84,
+            "retweets": 0,
+            "replies": 12,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131563954426290339",
+            "text": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
+            "createdAt": "2026-12-12T01:37:03.000Z",
+            "url": "https://x.com/petergyang/status/2131563954426290339",
+            "likes": 133,
+            "retweets": 3,
+            "replies": 52,
+            "isQuote": true,
+            "quotedTweetId": "2131497622548730023"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Nan Yu",
+        "handle": "thenanyu",
+        "bio": "codex @openai. prev @linear",
+        "tweets": [
+          {
+            "id": "2131499527731589212",
+            "text": "At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them.\n\nIf they don't like exactly how it works out of the box, just prompt a couple of times and customize to their needs.\n\nThis is the real malleable software, not a bucket of parts that you stick together and it never fits quite right.",
+            "createdAt": "2026-12-11T21:21:03.000Z",
+            "url": "https://x.com/thenanyu/status/2131499527731589212",
+            "likes": 91,
+            "retweets": 1,
+            "replies": 15,
+            "isQuote": true,
+            "quotedTweetId": "2131467777986945381"
+          },
+          {
+            "id": "2131495587371712803",
+            "text": "old gf and new gf are friends https://t.co/1Skr2Yf0FU",
+            "createdAt": "2026-12-11T21:05:23.000Z",
+            "url": "https://x.com/thenanyu/status/2131495587371712803",
+            "likes": 114,
+            "retweets": 0,
+            "replies": 4,
+            "isQuote": true,
+            "quotedTweetId": "2131495109216842142"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Madhu Guru",
+        "handle": "realmadhuguru",
+        "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+        "tweets": [
+          {
+            "id": "2131527015643902347",
+            "text": "How to write docs in 2026:\n\nBased:\nDump your thoughts into AI.\nKick off multiple parallel agents.\nGive increasingly nitpicky feedback.\n3 days and 50 versions later, give up and write the doc yourself.\nTell everyone a fleet of agents did the heavy lifting.\n\nCringe:\nOpen an empty doc.\nStare at it.\nWrite every word yourself.\nFeel stuck.\nFight through it.\nFinish in a day.\nGet called a boomer.",
+            "createdAt": "2026-12-11T23:10:17.000Z",
+            "url": "https://x.com/realmadhuguru/status/2131527015643902347",
+            "likes": 121,
+            "retweets": 5,
+            "replies": 13,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thariq",
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "tweets": [
+          {
+            "id": "2131588023511032238",
+            "text": "you have to start somewhere https://t.co/YCq4EknZi1",
+            "createdAt": "2026-12-12T03:12:42.000Z",
+            "url": "https://x.com/trq212/status/2131588023511032238",
+            "likes": 662,
+            "retweets": 14,
+            "replies": 34,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131522629748375631",
+            "text": "I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions.\n\nGood non-profits are possible and important!",
+            "createdAt": "2026-12-11T22:52:51.000Z",
+            "url": "https://x.com/trq212/status/2131522629748375631",
+            "likes": 35,
+            "retweets": 0,
+            "replies": 8,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131522628024488300",
+            "text": "This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities.\n\nIf you have friends you think would be excellent at this, you should encourage them and back them.",
+            "createdAt": "2026-12-11T22:52:50.000Z",
+            "url": "https://x.com/trq212/status/2131522628024488300",
+            "likes": 39,
+            "retweets": 0,
+            "replies": 3,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Google Labs",
+        "handle": "GoogleLabs",
+        "bio": "Google’s home for our latest AI tools and experiments.",
+        "tweets": [
+          {
+            "id": "2131529602875174973",
+            "text": "Did you know that anyone can experience Project Genie live? No subscription or invite required!\n\nJust sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.\n\nTry it today: https://t.co/c8aHYNFaFI",
+            "createdAt": "2026-12-11T23:20:33.000Z",
+            "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+            "likes": 165,
+            "retweets": 14,
+            "replies": 9,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Amjad Masad",
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "tweets": [
+          {
+            "id": "2131551171441827898",
+            "text": "We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq",
+            "createdAt": "2026-12-12T00:46:16.000Z",
+            "url": "https://x.com/amasad/status/2131551171441827898",
+            "likes": 61,
+            "retweets": 2,
+            "replies": 19,
+            "isQuote": true,
+            "quotedTweetId": "2131540089201181101"
+          },
+          {
+            "id": "2131534965041205721",
+            "text": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM",
+            "createdAt": "2026-12-11T23:41:52.000Z",
+            "url": "https://x.com/amasad/status/2131534965041205721",
+            "likes": 279,
+            "retweets": 8,
+            "replies": 40,
+            "isQuote": true,
+            "quotedTweetId": "2131519143082144073"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Guillermo Rauch",
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "tweets": [
+          {
+            "id": "2131560563985756662",
+            "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp; Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
+            "createdAt": "2026-12-12T01:23:35.000Z",
+            "url": "https://x.com/rauchg/status/2131560563985756662",
+            "likes": 376,
+            "retweets": 20,
+            "replies": 42,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131440812827525386",
+            "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+            "createdAt": "2026-12-11T17:27:44.000Z",
+            "url": "https://x.com/rauchg/status/2131440812827525386",
+            "likes": 426,
+            "retweets": 10,
+            "replies": 95,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Alex Albert",
+        "handle": "alexalbert__",
+        "bio": "Research @AnthropicAI",
+        "tweets": [
+          {
+            "id": "2131429732638142839",
+            "text": "listen to the first episodes wherever you get your pods\nhttps://t.co/KnPOTjCFY0",
+            "createdAt": "2026-12-11T16:43:42.000Z",
+            "url": "https://x.com/alexalbert__/status/2131429732638142839",
+            "likes": 15,
+            "retweets": 2,
+            "replies": 2,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131429731061146017",
+            "text": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6",
+            "createdAt": "2026-12-11T16:43:42.000Z",
+            "url": "https://x.com/alexalbert__/status/2131429731061146017",
+            "likes": 440,
+            "retweets": 26,
+            "replies": 159,
+            "isQuote": true,
+            "quotedTweetId": "2131398848014888976"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Aaron Levie",
+        "handle": "levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "tweets": [
+          {
+            "id": "2131605029044044078",
+            "text": "As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.\n\nTo do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.\n\nThe work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.\n\nWe’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.",
+            "createdAt": "2026-12-12T04:20:16.000Z",
+            "url": "https://x.com/levie/status/2131605029044044078",
+            "likes": 93,
+            "retweets": 5,
+            "replies": 37,
+            "isQuote": true,
+            "quotedTweetId": "2131431915831881941"
+          },
+          {
+            "id": "2131487204321202420",
+            "text": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. \n\nThe biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. \n\nWe tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.\n\nAs agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.",
+            "createdAt": "2026-12-11T20:32:05.000Z",
+            "url": "https://x.com/levie/status/2131487204321202420",
+            "likes": 262,
+            "retweets": 19,
+            "replies": 55,
+            "isQuote": true,
+            "quotedTweetId": "2131466959531442389"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Garry Tan",
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "tweets": [
+          {
+            "id": "2131598959835853265",
+            "text": "Capy Captains changed the way I even understand how my software factory can work\n\nIt is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R",
+            "createdAt": "2026-12-12T03:56:09.000Z",
+            "url": "https://x.com/garrytan/status/2131598959835853265",
+            "likes": 94,
+            "retweets": 8,
+            "replies": 12,
+            "isQuote": true,
+            "quotedTweetId": "2131523494227890394"
+          },
+          {
+            "id": "2131531718616400305",
+            "text": "Protect general purpose technologies against monopoly capture, and every American wins https://t.co/nCHrrqUJmg https://t.co/6bt3y5LF3V",
+            "createdAt": "2026-12-11T23:28:58.000Z",
+            "url": "https://x.com/garrytan/status/2131531718616400305",
+            "likes": 298,
+            "retweets": 34,
+            "replies": 9,
+            "isQuote": true,
+            "quotedTweetId": "2131478789310083093"
+          },
+          {
+            "id": "2131531131057213619",
+            "text": "ghardwarestack is coming :-)",
+            "createdAt": "2026-12-11T23:26:38.000Z",
+            "url": "https://x.com/garrytan/status/2131531131057213619",
+            "likes": 10,
+            "retweets": 0,
+            "replies": 0,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Matt Turck",
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "tweets": [
+          {
+            "id": "2131484834409111726",
+            "text": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+            "createdAt": "2026-12-11T20:22:40.000Z",
+            "url": "https://x.com/mattturck/status/2131484834409111726",
+            "likes": 1195,
+            "retweets": 34,
+            "replies": 13,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Zara Zhang",
+        "handle": "zarazhangrui",
+        "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+        "tweets": [
+          {
+            "id": "2131510289493622913",
+            "text": "latest exploration for personal website https://t.co/CyhNn0R99G",
+            "createdAt": "2026-12-11T22:03:49.000Z",
+            "url": "https://x.com/zarazhangrui/status/2131510289493622913",
+            "likes": 60,
+            "retweets": 1,
+            "replies": 4,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131493777907003718",
+            "text": "AI is turning everyone into sameness\n\nPeople need a better way to express their individuality and taste https://t.co/DNKiNgWY8S",
+            "createdAt": "2026-12-11T20:58:12.000Z",
+            "url": "https://x.com/zarazhangrui/status/2131493777907003718",
+            "likes": 165,
+            "retweets": 10,
+            "replies": 26,
+            "isQuote": true,
+            "quotedTweetId": "2131410704720892208"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Nikunj Kothari",
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "tweets": [
+          {
+            "id": "2131605451796275568",
+            "text": "I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..\n\nWhat’s default vs latest vs 6.3 Astra?\n\nEven someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅 https://t.co/S4lyoRsibN",
+            "createdAt": "2026-12-12T04:21:57.000Z",
+            "url": "https://x.com/nikunj/status/2131605451796275568",
+            "likes": 19,
+            "retweets": 0,
+            "replies": 5,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Steinberger",
+        "handle": "steipete",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+        "tweets": [
+          {
+            "id": "2131510053069087090",
+            "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+            "createdAt": "2026-12-11T22:02:52.000Z",
+            "url": "https://x.com/steipete/status/2131510053069087090",
+            "likes": 1183,
+            "retweets": 37,
+            "replies": 70,
+            "isQuote": true,
+            "quotedTweetId": "2131480908494741941"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Dan Shipper",
+        "handle": "danshipper",
+        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+        "tweets": [
+          {
+            "id": "2131471281119977977",
+            "text": "Astra 6.3 seems to have more casual and relatable writing patterns than 6.2 and every other frontier model\n\nit tends to use \"you\" and talk about concrete things in the world much more than other models: https://t.co/6NKDicvDYb",
+            "createdAt": "2026-12-11T19:28:48.000Z",
+            "url": "https://x.com/danshipper/status/2131471281119977977",
+            "likes": 96,
+            "retweets": 4,
+            "replies": 14,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131471022029160857",
+            "text": "here's how Astra 6.3 writes vs other frontier models\n\neach line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary\n\nyou can see astra has short sentences and short answers. its concision is its strenght and its weakness\n\nyou can also see why people love Neon—its shapes are just fresh:",
+            "createdAt": "2026-12-11T19:27:47.000Z",
+            "url": "https://x.com/danshipper/status/2131471022029160857",
+            "likes": 370,
+            "retweets": 7,
+            "replies": 18,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131469106389905879",
+            "text": "really interesting perspective on Astra 6.3 from Katie: https://t.co/NdWotjyv9f",
+            "createdAt": "2026-12-11T19:20:10.000Z",
+            "url": "https://x.com/danshipper/status/2131469106389905879",
+            "likes": 51,
+            "retweets": 2,
+            "replies": 1,
+            "isQuote": true,
+            "quotedTweetId": "2131467795992842345"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Sam Altman",
+        "handle": "sama",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "tweets": [
+          {
+            "id": "2131570395572842785",
+            "text": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
+            "createdAt": "2026-12-12T02:02:39.000Z",
+            "url": "https://x.com/sama/status/2131570395572842785",
+            "likes": 590,
+            "retweets": 11,
+            "replies": 54,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131569901655429287",
+            "text": "GPT-5.2 launched a year ago today\n\n🫡",
+            "createdAt": "2026-12-12T02:00:41.000Z",
+            "url": "https://x.com/sama/status/2131569901655429287",
+            "likes": 7776,
+            "retweets": 262,
+            "replies": 456,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2131546209353634026",
+            "text": "i love to see this https://t.co/RRkc0cm1sl",
+            "createdAt": "2026-12-12T00:26:33.000Z",
+            "url": "https://x.com/sama/status/2131546209353634026",
+            "likes": 3625,
+            "retweets": 128,
+            "replies": 287,
+            "isQuote": true,
+            "quotedTweetId": "2131517223546114160"
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "xBuilders": 18,
+      "totalTweets": 38
+    }
+  },
+  "podcasts": {
+    "generatedAt": "2026-12-12T06:33:04.399Z",
+    "lookbackHours": 336,
+    "podcasts": [
+      {
+        "source": "podcast",
+        "name": "The MAD Podcast with Matt Turck",
+        "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+        "guid": "664241e5-5137-4306-9d54-a794ceb0a546",
+        "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+        "publishedAt": "2026-12-10T12:30:00.000Z",
+        "transcript": "Speaker 1 | 00:00 - 00:27\nOver the next six to twelve months, every piece of software will probably need to be rewritten or at least parts of it will need to be rewritten, which is crazy and a little bit scary. Now is the time to, pardon my language, but haul ass and make these changes because the reality is, like, if you were to if you were to ask me in 2024 the odds that the Riemann hypothesis would be proven in 2026, I would have said, what... Put a gun to my head, take all my money. There's no chance. And so I think this is a it is a wake up call.\n\nSpeaker 2 | 00:28 - 00:52\nThat is Matin Greenberg, the cofounder and CEO of Factory. Matin spent a decade in theoretical physics, then left to build AI agents that write software. And in three years, Factory has become a $5,000,000,000 company. In this episode, we talk about the big AI encryption wake up call, why he thinks all software will need to be continuously rewritten, and why coding was never the hard part. I'm Matt Turk, and this is the MAD podcast.\n\nSpeaker 2 | 00:55 - 00:56\nHey, Matan. Welcome.\n\nSpeaker 1 | 00:56 - 00:58\nThank you for having me. Good to see you, Matan.\n\nSpeaker 2 | 00:58 - 01:40\nAlright. So we are going to get into factory harnesses and software factories in in a lot of detail, but I wanted to start with the biggest news of this week as we're recording this. On Wednesday, the US government said that discoveries made by AI companies affected most forms of the encryption that we use today and to upgrade to what are what people call post quantum standards. So you spent ten years in theoretical physics, including in in in quantum physics. Now you run an AI company building software, so you are the perfect person to ask this.\n\nSpeaker 2 | 01:40 - 01:42\nShould companies be worried?\n\nSpeaker 1 | 01:42 - 02:14\nDepends on what company you are, but, generally, I think the answer is yes. Although, I think healthily worried is very different from panic. And I think these days, I think people might be a little bit too eager to generate panic, whether it's because it gives you more clicks and likes and views, or in some cases, it gives you more revenue. So I think there are things that we need to disentangle there. Like, you know, this this woman on our team, Teresa, had what I thought was quite a funny tweet, which was, you know, she was saying, you know, mockingly like, hey.\n\nSpeaker 1 | 02:14 - 02:46\nWe're a PLG company, panic led growth. And and I think, you know, maybe there there are too many companies these days that are that are taking that approach because it works. Now the reality is, and I think what what seems to be the case by the way is that it seems like there is a proof that p equals BQP, which is a thing that we can get into. But, basically, it it... This is why the government and some of these companies put out this statement regarding the need to transition to post quantum.\n\nSpeaker 1 | 02:48 - 03:18\nCompanies should be worried, and they should indeed make that transition just for robustness sake. But my understanding is that this is not like a urgent thing where, you know, everything like RSA is broken and everything is kind of crumbling in a matter of weeks, I do think it might be a matter of months where we need to go and make some of these changes. Importantly, a lot of these will... These changes will live in the providers that we use. And then depending on the type of company that you are, there might be changes that you yourself need to implement.\n\nSpeaker 1 | 03:19 - 03:52\nBut, you know, if you're not at a software company, there's not anything you need to immediately take action on aside from, you know, exercising standard, you know, standard good practice, I suppose, in in how you handle, you know, your information and, you know, use encrypted messaging tools like WhatsApp or Signal if you're discussing things that you don't want to, you know, have any risk of potentially coming out. But, yeah, I think it's it's a cause for worry, not for panic.\n\nSpeaker 2 | 03:53 - 04:05\nGreat. And for companies that are affected and should worry, how big of a job are we talking about going from current RSA standards to post quantum standards? What are we talking about?\n\nSpeaker 1 | 04:05 - 04:25\nI would say for the companies that actually do need to take action, it's like, yeah. Now is the time to... Pardon my language, but haul ass and make these changes. Because the reality is, like, if you were to if you were to ask me in 2024 the odds that the Riemann hypothesis would be proven in 2026, I would have said, what... Put a gun to my head, take all my money.\n\nSpeaker 1 | 04:25 - 04:55\nThere's no chance. And so I think this is a... It is a wake up call, not in make this exact change immediately, which you should do quickly, But more so, like, we need to change the way in which we even think about putting out remediations or updating certain parts of our software. Because even if this one, we have a couple months before it starts, like, publicly being kind of vulnerable. I think the even more important thing is we need to change the cycle time for all of our software.\n\nSpeaker 1 | 04:56 - 05:11\nBecause this one, we might have more time. In the future, it might be a matter of weeks or days, in which case, you know, current cycle times just will not suffice. So I think it's it's a it's a broader... It... It's kind of a warning shot and a broader wake up call.\n\nSpeaker 1 | 05:11 - 05:22\nThere are indeed changes that you need to make, you know, sooner rather than later. And we actually... We at Factory put out a skill that can actually help you go and do some of these post quantum migrations.\n\nSpeaker 2 | 05:22 - 05:27\nYeah. Let... Let's talk about that. What was your response? Well, you did this very quickly within twenty four hours after the announcement.\n\nSpeaker 2 | 05:27 - 05:37\nYou shipped an open source skill called migrate post quantum. So what what does that do? What does the skill even mean for people that may not be following all of this very closely?\n\nSpeaker 1 | 05:37 - 06:13\nYeah. So so a skill is just a kind of set of guidelines and instructions that your agents can use that has some insight about a particular domain. In this case, the domain that this is kind of arming the agent with is the domain of cryptography and understanding kind of how to look through your current, you know, engineering estate or your code base, understand kind of where different pieces are vulnerable, and how to go and implement changes to make them robust to this post quantum regime. And so that skill does exactly that. It'll go through...\n\nSpeaker 1 | 06:13 - 06:39\nYou you give it to your agent. It'll go through, scan through your code base, understand what are the kind of vulnerable or weak points, and it'll actually go in and make those changes. It'll, like, submit a PR to to to go and fix that. And the idea here was, yeah, like, there's some people who have no idea what's going on. There are many people obviously in the cyber world where this is like, you know, they know exactly kind of what is happening here, and this is kind of something that they've...\n\nSpeaker 1 | 06:39 - 07:04\nI'm sure they've they've been, like, wargaming for years and like, oh, what's gonna happen if this day comes? But I think a majority of the world, we kind of lived in this view that, you know, you could build a piece of software. And if it's secure today, it'll probably be secure for the next couple years. And so this wasn't something that people were kind of used to doing routinely. And so this is just something we wanted to put out there to to help people make those changes if they weren't already prepared.\n\nSpeaker 2 | 07:04 - 07:18\nAnd agents are particularly adept to this. Right? In your post, you mentioned that this is basically a needle in a hashtag kind of problem. Why are agents so good at this kind of problem?\n\nSpeaker 1 | 07:18 - 07:59\nSo agents are really good because this is actually a relatively formulaic process because kind of amounts to scan the existing code base, understand where we're using, like, existing cryptographic methods. And so just to throw labels in case, you know, viewers wanna dive into it a bit more. The the kind of trigger or the the buzzwords here are like RSA or Diffie Hellman. Those are kind of the current standard tools by which we do cryptography, which makes use of these beautiful things called elliptic curves, which we can get... We can do a whole segment on elliptic curves and prime numbers and computational complexity.\n\nSpeaker 1 | 07:59 - 08:07\nMaybe towards the end, I... We might lose, much of the audience. But Including including the host. Yes. Perhaps.\n\nSpeaker 1 | 08:08 - 08:15\nYou know, funny enough, a lot of a lot of French mathematicians contributed to the field. So, you know, it's... It might perhaps be a national.\n\nSpeaker 2 | 08:15 - 08:19\nI will take full credit for that. Yes. Yes. As a proper VC, I'm very good at that.\n\nSpeaker 1 | 08:19 - 08:46\nAmazing. Sorry. Go ahead. So but so agents are really good at methodically scanning through and understanding where are we currently using those methods, understanding and triaging how would we have to transform that into a more robust close post quantum setup such that we are robust to these potential exploits and then just implementing those. Now for a human, like like, suppose in a given codebase, find a thousand instances of that, which is very...\n\nSpeaker 1 | 08:46 - 09:17\nLike, that is that is reasonable for that for that to occur. It might take a human weeks to go and do that. And, also, every instance is gonna be slightly different, and the nuance of what other software it's interfacing with is gonna be slightly different. That takes a long time. Agents are really good at taking a general transformation or general, like, framework and implementing it with slightly different nuances throughout the code base, and then can actually go and test it and verify that, you know, we we migrated it successfully.\n\nSpeaker 2 | 09:18 - 09:28\nI love that in your post, you also had a section on what agents cannot do. How do you decide what you give to agents and when the human takes over?\n\nSpeaker 1 | 09:28 - 09:39\nYeah. This... So this is something that generally we... So we have some defaults out of the box where, you know, in factory, you can select your autonomy levels. So you can choose to be...\n\nSpeaker 1 | 09:39 - 09:53\nYou know, you need to approve everything that the agent is doing, or you can say, you know what? I'm not an expert here. Like, I defer to your knowledge and just ping me if there's anything that's... You know, you really need my help. So to some degree, we...\n\nSpeaker 1 | 09:54 - 10:39\nThe assumption is we'll trust the user to decide how autonomous or not autonomous they want it to be. Generally, if I'm doing something, my guiding principle will be, do I know enough to be opinionated about when I want to do this thing or that thing, or is this something that's outside of my domain, in which case I'll trust, you know, this model that has been trained on the entire Internet and then the the harness around it to go and make some of those decisions. And I think in particular for the cyber aspect, I think there are a lot of engineers who might not be experts, in which case they're probably gonna go on a higher autonomy mode. I would suggest, though, it is a good time to learn about these things because, you know, there is one headline that that is becoming very clear to me. You know, there's been a lot said about engineers going away.\n\nSpeaker 1 | 10:40 - 10:58\nI think what seems to be true certainly for 2027 is if there are no more software engineers, it is because those software engineers are becoming security engineers. And I think there's now no longer going to be any market for software that is not secure, if there ever has been. But I think now it's gonna be very clear that that is just a nonnegotiable. Fascinating.\n\nSpeaker 2 | 10:58 - 11:17\nAnd maybe as a macro question, I mean, we are at a moment when Anthropic delayed the training in Snax model, and OpenAI said it paused back in September. So are we at a moment where the models are getting too capable to be releasable at that full speed in real time?\n\nSpeaker 1 | 11:17 - 11:56\nI think now it's certainly at the point where we need to be much more thoughtful about the way in which models are released and the way we diffuse them into kind of the the... Into the public. You know, for example, I think something that is is certainly the case, which might sound a little bit scary, but is important to realize is basically, over the next six to twelve months, every piece of software will probably need to be rewritten or at least parts of it will need to be rewritten, which is crazy and a little bit scary. However, it doesn't stop there. Every piece of software will need to be continuously rewritten every time a new frontier model comes out.\n\nSpeaker 1 | 11:57 - 12:47\nNow what do we do with that? Well, there are certain pieces of critical infrastructure that you simply cannot rewrite in a matter of days. And I think part of the release process of these models into the public will have to be some partnership where, you know, if we're deployed at a large bank and there's a new model that's gonna find new vulnerabilities in certain pieces of software, before releasing that model to the public, the responsible thing to do is probably to red team that software before it's publicly released, figure out what those vulnerabilities are, remediate them, and then release them into the public. Now there are a ton of policy implications that lie within this of, like, who counts as being within the fold of critical infrastructure and kind of gets that kind of early warning. How do you make sure it's not leaked?\n\nSpeaker 1 | 12:47 - 13:18\nBecause even leaking that there is... That this package has a vulnerability could give adversaries enough information to go and find that vulnerability that they previously didn't find and exploit it before everyone else patches it. But I think there's definitely gonna be... We need to be much more thoughtful about the timing in which we release these. It will have to be phased to some degree just because there are certain pieces of infrastructure that we need to make sure are robust to the the new capabilities of these models as they come out.\n\nSpeaker 2 | 13:18 - 13:34\nSo does that mean that you're basically in a sort of continuous software life cycle where you just constantly as models come out, you rewrite software, you test through your red team. So it's almost like a new software life cycle development.\n\nSpeaker 1 | 13:34 - 14:08\nI think this is why software factories matter so much. Like, I think there's there's much said online about, you know, are software factories slop factories, or are they actually real? Like, what are you actually building with them? And what we're seeing in particular in the enterprise is the reason these will be necessary is because the code underneath will have to be a fluid thing. And so we're going to need something that is robust that that where the the constraints and the institutional knowledge and the product requirements live, and that's like the spec or the PRD or literally the software factory itself.\n\nSpeaker 1 | 14:09 - 14:36\nThat is where the kind of information about what the software does and how it interfaces with other pieces of software or with users, that is where that lives. And then the code underneath is going to have to be dynamic and ever evolving. We're not used to that world. We're used to a world where a lot of that information lives in the code, and then there are also some archaic documents like PRDs and specs where that initial... That that information initially was in some form, but then it got really solidified into the code itself.\n\nSpeaker 1 | 14:37 - 15:24\nAnd I think we're gonna actually have to be in a reverse where information theoretically, you should have everything you need from, you know, your spec, your PRD, the software factory itself, your linters, your tests, like all of that will have to define the silhouette of your software. And then the actual code itself will kinda fill in the gaps, but that'll have to be something that's constantly evolving. There's, you know, probably some analogy here to, you know, the expression that, you know, you can never walk into the same river twice because every time it changes. And I think there is some degree to which software will be like that, where, like, the banks of the river might look the same and, like, the the path that it goes on is roughly similar. But every new model that comes out might find new vulnerabilities.\n\nSpeaker 1 | 15:24 - 15:30\nAnd so that code underneath will have to be evolving so that it's not vulnerable to to attacks. Okay.\n\nSpeaker 2 | 15:30 - 15:44\nGreat. So it feels like a perfect moment to talk about what software factory is in the first place, the name of the company, and then key concept for for what what you build. So what what is the best way to think about it very simply? A software factory is...\n\nSpeaker 1 | 15:44 - 16:07\nSo maybe the the way I typically like to describe this is whether you know it or not, you already have a software factory. Similar to how if you're a human, you have a schedule whether you know it or not, and it might just be very disorganized and you just do whatever comes to mind. And, you know, it's it's pretty spontaneous. But, generally, every day of your life has a schedule. It just might be very unplanned or whatever.\n\nSpeaker 1 | 16:07 - 16:31\nSimilarly, every... Everyone who is building software, every company has a software factory. It might just be very ad hoc or messy or bespoke or, you know, very much by hand. And the point is this world that we are going to is one where you need to automate that software factory and make it real... Like, dramatically increase the throughput.\n\nSpeaker 1 | 16:32 - 16:51\nAnd the way you do that is not just by using agents to generate code, but it also matters at the beginning of the software development life cycle. So, you know, for a given ticket, how does that ticket get created? Is that because there is a customer support request that comes in? Is there a bug report? Do you see an outage in, you know, Datadog or something?\n\nSpeaker 1 | 16:51 - 17:23\nAnd then you have some process by which humans will write those tickets, or do you have a system that does that? We wanna kind of bring all of these into that assembly line as quickly as possible to streamline and increase the bandwidth that you have. And I think naturally a question that comes when when you talk about things with this with this metaphor is, well, what happens to the humans? But I think importantly, the world that we were going the world that we were going to is one where human engineers used to build software. Now human engineers will build the factories that build their software.\n\nSpeaker 1 | 17:24 - 18:13\nIt is still very much an engineering problem where you need to decide as we build this assembly line and have all these different parties that need to opine and we have auditors and regulators and we have design review and, you know, we need to check-in with this team on the infra side and this team on the front end side. These are all very complicated processes, The more complicated as the organization grows. And as we build this software factory, what is the actual right process by which we do this? Not just based on what the org structure has looked like and what we've done in the past based on the humans, but also, you know, if we were to think from first principles, what is the optimal path by which we go from this, like, idea to a new code change that's in production? And how do we continuously monitor it and optimize it and set up loops so that it can actually improve itself?\n\nSpeaker 1 | 18:14 - 18:45\nLike, my go to example for this is onboarding. Onboarding is actually a... That is a flow that you can really set up in a self improving manner. Because if you're an engineer assigned to an onboarding flow, like, and you wanna optimize it, well, you'll look at the data and see where users drop off, see, oh, if we make this button go here, people don't see it, or they do see it, or they get confused by this thing because the copy isn't good. You can very easily, like, track that data and then go and make code changes and see an AB test to understand, how to optimize that workflow.\n\nSpeaker 1 | 18:45 - 18:58\nAnd we wanna set up our factory to optimize as many of those as possible. And that is a creative engineering problem for the human to set up. Like, you need to set up your software factory such that it can optimize all of these different kind of substeps.\n\nSpeaker 2 | 18:58 - 19:07\nAnd, practically, it's a series of agents handling discrete jobs and passing on the task to the next agent?\n\nSpeaker 1 | 19:07 - 19:32\nYes. And so I think importantly, like, it is very much a multi agent system, like a software factory. Like, there are gonna be many parts where for a given work stream, there are 10 agents or a 100 agents. Or for a certain subtask, you actually spawn many agents to work on them. I personally am very bearish on the bots and docs and, you know, personalized agents that people are putting out.\n\nSpeaker 1 | 19:33 - 19:50\nJust because, like, directionally, you know, a year ago, you would have one agent. Now people are bragging of, oh, I have 10 agents working for me. And you might be like, well, Maton, I have 50 agents working for me. I don't think three years from now, we're gonna be talking about how I have 1,320,000 agents working for me at this moment. It's like that that...\n\nSpeaker 1 | 19:50 - 20:08\nThe unit of an agent is not... It does not make sense. I think short term it does because we're used to people, and it's like we're drawing the parallel there. But, really, the unit of measure that we wanna attach to is, like, what are you actually doing? And, like, do you have a software factory or or or, like, a workflow on onboarding?\n\nSpeaker 1 | 20:08 - 20:32\nOr is it working on... You know, for us, one thing that we use it for is every new model that comes out, since we're a model agnostic platform, we wanna make sure it works really well within Droid, our agent. And so we have a software effect that goes and actually every new model that comes in, it'll go and run it on a full, like, suite of evals. It'll go on AB test and optimize to make sure that works very well. I don't care how many agents are doing that.\n\nSpeaker 1 | 20:32 - 20:56\nNow at any given point in the process, it might be three agents working in parallel, one, 10, 15. It very much... You want it to be dynamic to to where it can, like, kind of flare out and flare back in depending on the work that it's doing. And similarly to, like, right now, if I were to ask you, like, how many programs are running on your computer right now? It's like, well, I don't know.\n\nSpeaker 1 | 20:56 - 21:04\nLike, does it matter? Is that really a good metric? It's like, it's what are you doing? Like, what are you actually getting done? That's, I think, the thing that is more interesting as opposed to that unit of agent.\n\nSpeaker 2 | 21:04 - 21:07\nSo the value is in the orchestration?\n\nSpeaker 1 | 21:07 - 21:32\nThe orchestration and the the actual, like, things that you are shipping and the work that you are getting done, like the workflow. We call it in our product work streams. Like, what are the work streams that you are owning? And this kind of takes from the the quote of, like, you ship your org chart. And to some degree, you wanna map out for your product, what are the work streams on a product that makes sense?\n\nSpeaker 1 | 21:32 - 21:46\nLike, what are the... If we were to... Forget the people that we have in the organization. If we were to think about the kind of solid chunks of work that are happening, How would we define those? Not by how many numbers of agents we wanna have on them, but, like, here is a concrete task.\n\nSpeaker 1 | 21:46 - 22:09\nLike, optimize our onboarding workflow. That is pretty distinct from, you know, different part from other parts of the product, like the billing part of the product. So optimizing, you know, your onboarding workflow, that is an example of, like, something that is a work stream that you can have dedicated agents kind of working on autonomously always even while you're sleeping. And so that is an example of something that's like, okay. You know, let's have a work stream on that.\n\nSpeaker 1 | 22:10 - 22:17\nAnd then as it needs, it can spin up and spin down agents to to, you know, get whatever tasks done.\n\nSpeaker 2 | 22:17 - 22:39\nAlright. So that's the Software Factory one zero one. To help people fully understand the market, it seems that the market is split three ways. So there's the software factory idea that we just discussed. Then there is AI inside the editor, so the cursors of the world and Claude Code, the harnesses, so that that that category.\n\nSpeaker 2 | 22:39 - 22:57\nAnd then there's the AI teammate concept, you know, from your best friends at Cognition. Is that the right way to characterize the market? And quickly, what are the pros and cons? And and, presumably, why is the software factory the the the best way to go about it?\n\nSpeaker 1 | 22:57 - 23:14\nYeah. So I think that everyone's kind of on the same page that the, like, coding assistant in the IDE is no longer optimal just because we're getting too many things done. The IDE as a interface. It's still useful from time to time, of course, but that is not kind of where the future lives for sure.\n\nSpeaker 2 | 23:14 - 23:16\nSo it's it's not dead. The the IDE is not dead.\n\nSpeaker 1 | 23:16 - 23:25\nIt's not dead. It's it's just not the future. Right? Like, it's the amount of time we're spending in the IDE is strictly decreasing. Still useful, but it's just...\n\nSpeaker 1 | 23:25 - 23:41\nIt it is decreasing as a as a chunk of, like, your screen share, let's say. Like, the the amount of time that it's on your screen as a developer. Now this is something we spend a lot of time thinking about. You know? Do we want the teammate paradigm, or do we want the software factory paradigm?\n\nSpeaker 1 | 23:41 - 24:27\nNow, obviously, our name maybe betrays what our what our bias is towards, but I think it is something that is worth really thinking through thoroughly. And, basically, where you land on it is a question of do you think the way that we currently organize people in organizations is optimal to the things that we want to build, or do we think it's kind of the best that we could think of or what works for now? I I think what's very cool... There was actually a really great blog post from Jack Dorsey on this, kind of talking about how, like, the way you structure your organization is honestly kind of very similar to how you might structure like an LLM where you know, you have different nodes and they each have different amounts of compute or, like, you know, data flowing through them. And it's kind of a...\n\nSpeaker 1 | 24:27 - 25:17\nIt's an interesting optimization problem. What's clear is that the, you know, the pyramid organization structure and, like, the information flows that are associated with that made sense in a world where you don't have a system that can be literally all knowing about all context while also obeying, like, role based access control and who can have what information. Like, now we can build basically one large system that has awareness of everything in the company. When you have that, it no longer makes sense to tie yourself to the organizational structure that's worked for, like, a hundred years. And our sense is that the software factory allows you to kind of, from first principles, determine what is really the optimal information flow and workflow to get certain tasks done based on the type of task it is.\n\nSpeaker 1 | 25:17 - 25:45\nBecause it's not gonna be the same for every task. Like, solving incidents is gonna look very different than, you know, optimizing an onboarding workflow, which is gonna look different than, you know, triaging inbound customer requests. But building your software factory allows you to rethink from first principles, what is the optimal workflow and the information transfer? When does it bring in humans? And you're kind of not tied down to the structure of the organization.\n\nSpeaker 1 | 25:45 - 26:32\nMeanwhile, if you go for the teammate paradigm, well, what happens is the, you know, your teammate will inherit your permissions. And so, inherently, you are now just creating a shadow organization. So So you have your one human organization with all the hierarchy they're in, and then you're now gonna have a bot organization or agent organization that kind of inherits similarly the permissions that it has and the kind of the roles and who goes to what information source for what approval. And to me, it doesn't seem like that's gonna give us the step function improvement in terms of productivity and throughput. Short term, it's nice because we're used to thinking about, oh, well, first, goes to the billing team, and then this team approves it, and then the payments team, and then the processing.\n\nSpeaker 1 | 26:32 - 26:57\nAnd, you know, we're used to that flow, but I think that will trap us in a local minimum. And the reality is with the software factory, you can actually map to that too if you'd like. You just aren't forced to. Whereas if you go for the the, like, teammate paradigm, now if you wanna create a teammate that has broader permissions, well, then do you broaden the permissions of the user as well, or do you have to go to their boss to then create one that has broader permissions? And so then it's I think it kind of...\n\nSpeaker 1 | 26:58 - 27:02\nIt's short term gain, but long term pain if you do it in that paradigm.\n\nSpeaker 2 | 27:02 - 27:17\nWhereas in the factory, you have just more transparency and flexibility and granularity. So you can decide to move the cursor from fully transparent to something that ultimately feels like an AI teammate just to Yeah. And you're and you're\n\nSpeaker 1 | 27:17 - 27:34\nbasically saying... You're you're kind of starting with carte blanche where you're saying we have an empty empty factory floor. We are gonna go and set this thing up and decide how do we want this vulnerability remediation automation to look. What it... Who does it need to get permission from to go to what step?\n\nSpeaker 1 | 27:34 - 27:42\nAnd you don't need to say, well, this person set it up, and they live in this part of the org. So naturally, they have to ask that person. It's like, No. No. We're starting from first principles.\n\nSpeaker 1 | 27:42 - 27:57\nIf we wanna go intermediate, what does this what does this workflow look like? And I think that kind of unshackles you a bit from the existing structures within the org. Now you might find that the existing structure in the org is actually what you wanna do. In which case, great. Go and do that.\n\nSpeaker 1 | 27:57 - 28:00\nBut it just allows for much more flexibility.\n\nSpeaker 2 | 28:00 - 28:01\nAnd what's the trade off?\n\nSpeaker 1 | 28:02 - 28:17\nThe trade off is you have to have an opinion. Because now you're not just mapping to, oh, it's just my teammate, so it just in... It's it's a clone of me to start. It kind of gives you an initialization that might be simpler. Whereas for the software factor, you kind of have to you actually have to think of, like, wait.\n\nSpeaker 1 | 28:17 - 28:39\nWhat is the optimal way in which I wanna do this? Now to help with that, we have an incredible deployment team that goes and works with these organizations to figure out what is the current state of affairs and how do they... What do they want it to look like? Because a common question that that I get from a lot of CIOs that I speak with is like, you know, these these AI systems can really learn about the existing code base and can make sure new code adheres to your... What you've been doing before.\n\nSpeaker 1 | 28:39 - 29:09\nBut many of them are like, hey. I really don't like what we've we've been doing before. I wanna make sure the new code that these systems generate are way better and nothing like the past. And I think by by doing this, by being explicit about, you know, the the software factory that you build and what the steps of the process are, you can be very clear about what are the things that we've done in the past that we don't wanna do again versus what are the, you know, standard operating procedures or, you know, guidelines that we've put in place that we actually do like and we wanna continue following.\n\nSpeaker 2 | 29:09 - 29:23\nYeah. Since we're talking about CIOs, what is the typical way, is there such a thing that CIOs get started with with... For Software Factory? Is that is that a migration, or is that a just net new project?\n\nSpeaker 1 | 29:23 - 29:50\nYeah. So, generally, there are probably three places that we start. So in the last month and a half, it has all been cyber. It has all been critical vulnerability remediation because, you know, it's one thing, you know, you can use Fable and find, you know, the most important issues within your codebase and, you know, spend a lot of money to remediate them. You also have a list of the, like, a thousand others that might not be p zero issues but are still really important and you wanna get done.\n\nSpeaker 1 | 29:50 - 30:30\nBut you can't just use Fable to do it because it'll be prohibitively expensive. So a very common use case for us is setting up software factory automations to solve those vulnerabilities, both proactively and from existing... Like, if you have a triage list of things that you wanna go solve. And we also do it, in some cases, 10 x more cost efficient than the competition that's out there because of our model router. So what our research team spends a ton of time on is figuring out how to dynamically route to different models based on the task, based on the language, based on the size of the code, based the context in which the task is being done.\n\nSpeaker 1 | 30:31 - 31:00\nAnd that's been enormous on the savings side. We actually have a couple case studies that'll be coming out on that soon, but that's one, you know, obviously big thing. Another is modernizations and migrations. So a lot of the banks and financial institutions that we work with have enormous, enormous, like, COBOL, you know, estates that are, like, decades old. And they obviously wanna go and migrate those into, you know, more modern stacks or even, like, Java upgrades.\n\nSpeaker 1 | 31:00 - 31:37\nThese are things that generally engineers hate doing. And And so even if the organization is more reluctant to adopt AI, if we can go in and do the thing that the engineers absolutely hate doing, and instead of it taking two years, it takes them two months, they're going to absolutely love us, and then adoption goes way faster. And that's something that's actually really important for us is not just being the best tool that's out there, but also driving adoption better than anyone else. Because if you have the best tool and only 1% of the organization uses you, you're not gonna deliver that much ROI. So our approach is really wanna make sure we go in and say, hey, engineering teams, what are the things you absolutely hate doing?\n\nSpeaker 1 | 31:37 - 31:52\nLet's go and automate that for you. So you can see that we're not here to replace you. We are here to increase your leverage. And I think the modernizations and migrations are a really good example of that. And then lastly, the third kind of common use case is just, like, product development life cycle automation.\n\nSpeaker 1 | 31:52 - 32:13\nSo this is, you know, automating the process from, like, ticket all the way to merged PR and production. That's something that general... Like, every organization has a huge backlog. They don't wanna standardize on just, you know, any one of the model providers. They wanna be able to do it in a model agnostic manner to get the best out of all the models.\n\nSpeaker 1 | 32:14 - 32:15\nAnd so that's what we've been helping with as well.\n\nSpeaker 2 | 32:15 - 32:51\nI'm curious. At the end of 2026, almost '27, where we are in terms of bottlenecks. So as I was preparing for this, I saw a Harvard study of 655 companies that basically said that agents were very good at increasing the number of pull requests by 36%, apparently, but finished work by only 14%, and review time rose to... Rose by 56% in the same study. So is that still a bottleneck today in in in in what you see?\n\nSpeaker 1 | 32:51 - 33:24\nI think everyone in the industry should take a one on one a one on one on fluid dynamics because, generally, when you have a pipeline and if you you increase the width of one part of the pipe but do nothing for the rest of it, you do not increase your throughput. In fact, you increase the odds that you're gonna have a breakage at that at that cusp. And I think this is what everyone is getting a stark lesson in because if you measure your success by lines of code generated, you will generate a lot of lines of code. In fact, if you were to ask, generate me a million lines of code, I could do that for you immediately. I could do that very quickly.\n\nSpeaker 1 | 33:24 - 34:04\nNow would those be good lines of code that adhere to your organization's best practices and actually deliver on what you need, that will pass audit and will be human readable and will adhere to all of these standards, that's a very different question. And I think we are kind of... A lot of organizations got lost in the urgency of adopt AI by any means necessary. And I think now we're realizing that coding was actually never the hard part of software development. The hard part is understanding the constraints of the problem that you're trying to solve and then solving it in a manner that is robust, efficient, and these days, really importantly, secure.\n\nSpeaker 1 | 34:05 - 34:30\nAnd now a lot of people are feeling that pain. And I think what this requires is kind of a refocus on some of the fundamentals of developer experience. So, you know, if you can... If there are organizational standards that you have and they are not codified in your code base, that is just punting the problem down the line for some poor staff engineer. When they review that PR, they have to say, oh, we're not doing this.\n\nSpeaker 1 | 34:30 - 35:04\nWe're not doing that when we're supposed to. And what software factories do is they kind of create a feedback loop where if there is some piece of institutional knowledge that didn't live in your code base or in your kind of general context sphere that the agents have access to, going and taking the time to, like, kind of codifying that institutional knowledge into that context, It might take an hour or whatever, some amount of time now. But now every time thereafter, your agents will have that knowledge. And so every reviewer thereafter will not have to go in and say, hey. What about this thing?\n\nSpeaker 1 | 35:05 - 35:45\nAnd so this process of, like, codifying tribal knowledge and putting it into your engineering estate, this is, like, basically one of the new most important jobs of engineers. This is part of what we say when we mean engineers' jobs becomes building the factory. Part of building the factory is creating the information architecture that used to live in people's heads and putting that into the organization. Maybe a concrete example of this might be helpful. If you are a team working on a a mobile app and you have a design team, many of these teams will wait two weeks to, like, send over their mocks over to design to get their feedback, design, you know, so it's not good.\n\nSpeaker 1 | 35:45 - 35:56\nGo and do this. Make this change. And, you know, this can take weeks. What does codifying that look like? That means creating a design system, putting that into Figma or whatever else that is very robust.\n\nSpeaker 1 | 35:56 - 36:24\nThis design system kind of covers all the important details, integrating that into your software development life cycle via MCP or AirConnector or some some such thing. And And then now if you're an engineer working on a change on mobile, you don't need to go and ping that designer who might be on vacation or was busy with this other thing and then gets back to you two weeks later. Instead, you just go call the design system, make sure you adhere to it, and then continue. And now if that final review before going out into production, a designer's like, hey. Wait a minute.\n\nSpeaker 1 | 36:24 - 36:44\nYou know, I... We need to change this part about it. The fault there lies in the design system because the design system didn't have that piece of information. And so that designer's job is to go in and make sure whatever information led them to say this wasn't ready or this was missing something, they now need to go and put that into the design system. So in the future, they will never have to say that again.\n\nSpeaker 1 | 36:44 - 36:55\nAnd that is kind of like the the feedback loop that these software factories put into place where it's like, you wanna make sure that no information just lives in people's heads, and you codify as much of it as possible.\n\nSpeaker 2 | 36:55 - 37:27\nJust to replay it back, I'm I'm hearing a lot of institutional knowledge, tribal knowledge, humans. So it's an organizational problem as much as a technical problem. Right? Because what what I just said in this Harvard study, that's something that the industry has been talking about for probably the last couple of years, and it's like a whole cottage industry that emerge of companies that focus just on code review. But what I'm what I'm hearing you say is that, yes, it's a code review problem, but it's a broader kind of organizational instrument problem.\n\nSpeaker 2 | 37:27 - 37:27\nThat\n\nSpeaker 1 | 37:27 - 37:41\npercent. And in fact, I would I would argue that the barrier right now to ROI in the enterprise is much more so the architecture of context and information than it is the capability of the models.\n\nSpeaker 2 | 37:41 - 37:57\nGreat. Let's go back to that idea of multiple agents working together because, you know, this kind of like agent swarm thing is is is is so exciting and and important. So we talked about work streams. You have a concept called missions as well. What what what does that do?\n\nSpeaker 1 | 37:57 - 38:29\nYeah. So so missions are basically a way for agents to work coherently on a very large, long horizon task that might be over the course of weeks. And I think the the important thing here is, like, one of the best metrics of how capable agents are is how... On what size task can they work coherently. And having that ability to, like, dynamically increase scale and scope of the problem and, you know, spin back down depending on kind of the stage of the process that you're in.\n\nSpeaker 1 | 38:30 - 38:37\nAdmissions, you know, we released this... Oh, man. Maybe... I'm losing track of time. I think at the beginning of this year.\n\nSpeaker 1 | 38:37 - 39:11\nAnd thus far, it remains kind of the longest of the products that are out there. It can run coherently for the longest amount of time. And a lot of large enterprises are using this to take on these very kind of monumental tasks that otherwise you might have given, you know, a human engineer, you know, weeks to to get done. And I think what we're seeing actually is that work streams, which we'll we'll be kind of more broadly putting out shortly. But work streams is kind of a successor here where missions were kind of a lump sum.\n\nSpeaker 1 | 39:11 - 39:41\nAnd I was like, hey. Let's go and build this large thing that'll take three weeks. Work streams is that, plus it can also just be continuously running. So it's kind of a higher level abstraction that can, as necessary, either complete the task or just continue indefinitely based on the work that that it is you're doing. And I think at a high level, it makes sense to to have that simple or consolidation rather because you as a user don't necessarily always know, is this something that we're gonna be working on forever, or is this something that we do once and then we're done with it?\n\nSpeaker 2 | 39:41 - 39:48\nAnd, practically, if you have a bunch of agents working on one codebase, how do you make sure that they don't step on each other?\n\nSpeaker 1 | 39:48 - 40:09\nYeah. I think this... Having really good orchestration is important here. Having good information hierarchy and kind of invoking hierarchy where you have, you know, an orchestrator agent that then determines and subdivides the tasks for the agents that it's working with is really important. It's also...\n\nSpeaker 1 | 40:09 - 40:40\nWhat's great about workstreams is that they're also multiplayer. Because not all... Not only is the information hierarchy important among the agents, it's also important among the humans. Because if you're a 10,000 person organization, it's very rare that it's like, here is just one person who is doing this one thing, and there's no one else who's also working on things in parallel. And making sure these things are multiplayer actually allows us to conform to the information hierarchies that exist in human organizations anyway, and it allows you to avoid stepping on each other's toes and figuring out, oh, wait.\n\nSpeaker 1 | 40:40 - 40:48\nYou just spent 1,000,000,000 tokens on this thing while I was working on the exact same thing. This way, it actually will kind of, like, route you into the work streams that are already kind of happening.\n\nSpeaker 2 | 40:48 - 41:12\nStill at the end of 2026 on we're... As we reflect on all the progress, one typical problem in agent building that everybody's been talking about is context rot. So this idea that, you know, after half an hour or forty minutes, the agents start to just forgetting and confusing. There's just, like, too much information. How do you keep long running agents sharp?\n\nSpeaker 1 | 41:12 - 41:50\nTotal... Great question. I think part of this is you are exposed to more of this the worse your software factory is. Because if your software factory is the equivalent of just an agent, like, doing everything ad hoc, then it will have to require completely on its kind of memory and its context, and eventually, it will indeed get filled up. If instead you build a very robust software factory that has a lot of your tribal knowledge, not in documentation that has to be in the context window, but in deterministic validators, in linters, in pre commit hooks, in tests, then a lot of that gets offloaded from the context window of the agent into these static parts of the code base in the software factory itself.\n\nSpeaker 1 | 41:51 - 42:28\nAnd so, you know, just because you can stuff everything into context does not mean you should. And in fact, anything that you can offload and turn into a deterministic, like, test that you can run, Typically, that's actually a lot better because it's much more efficient, and it's much more robust. And so part of that, you know, transition to being factory engineers is thinking about things like that. Like, because these models are getting really good. And if I have a list of, like, five things that my regulator requires that I check every time I make a code change, I can have those five things live in a in a PDF that I give to my agent every time it's about to submit a code change.\n\nSpeaker 1 | 42:29 - 42:46\nOr if those are things that I could actually run deterministically in CI, I just have that in my CI, and I... My agent doesn't need to, you know, be storing this PDF into its context window. And it can instead just run that, see the outputs, and if they're failing, go back and iterate. And that's a much more efficient and robust way of doing things.\n\nSpeaker 2 | 42:46 - 43:02\nWe were talking about code review approval. Are we now at a stage where agents are checking other agents or agents are approving other agents? Is that part of the factory world?\n\nSpeaker 1 | 43:02 - 43:20\nAbsolutely. I mean, this is... It's kind of... It is in everyone's hands to decide how they wanna do these things. Just like when you build a physical factory, you know, you're gonna have robots that go in and, you know, screw the thing to the chassis and build this part, and you'll have some, you know, like, vision models go and validate like, hey.\n\nSpeaker 1 | 43:20 - 43:31\nDoes this, like, look like it'll pass, like, quality control? But then there also might be parts where you're like, you know what? We're gonna need a human's touch or a human's sight on this. Depends on where in the code base it is. It depends on what component, how risky it is.\n\nSpeaker 1 | 43:32 - 44:11\nI mean, I think similarly, as you build your software factory, part of the engineer's job is to decide what are the cases in which we're confident enough to have it be fully kind of agents verifying everything versus what are the parts that are so business critical we are going to need someone to go in and look at it. But then also in the back of your mind, it's always like, but how can we make it such that they have to spend less and less time doing it? Right? Like, what are the things that we can do to make it such that if that human expert has to spend, you know, ten minutes reviewing it, how can we make it five? Like, what are those things that we can encode into our software factory to make it, again, increased throughput, faster, you know, human touch every time.\n\nSpeaker 2 | 44:11 - 44:38\nI'd love to spend a little bit of time on on the harness part of factory. So you guys don't build models. As you alluded to, you're model agnostic. So the value is very much, as we were saying, the orchestration, the factory, the assembly line. When you release Droid one dot o, which was, I think, a couple months ago, Droid one dot o scored higher than ClaudeCode while using the same Anthropic model.\n\nSpeaker 2 | 44:38 - 44:49\nI'm curious about what you guys have learned about what makes a great harness to the point that it can create this level of performance. Yeah.\n\nSpeaker 1 | 44:49 - 45:41\nI mean, I think the the big learning that, you know, the model companies hate and I think people are often surprised by is that you actually end up building a more performance harness by making it model agnostic. Because there are certain nuances and tendencies of the different models that you get to capture by making it support all of them as opposed to kind of overfitting to work with just one model in particular. And so by needing to support OpenAI and Anthropic and Google and Grok and all of the open models, we actually allow it to be strictly more performant with every model or in the very worst case as performant. And I think that's something that's pretty nontrivial, but I think there's kind of an interesting analog to training models themselves, which is generally, you know, naively if you were to... If I wanted to train a model to be a good personal assistant for me.\n\nSpeaker 1 | 45:42 - 46:16\nIn theory, you might think, oh, train it on all of Matan's data, and then it's gonna be a really good assistant for Matan. Turns out that, you you know, what we have learned over the last, you know, ten years is that actually if we wanted to make me a good personal agent, train it on the entire Internet, and then give it a little bit of context about me, and then it ends up being way better than if we trained it on just my own data. So there's kind of an analogy that emerges where, like, data is to the model what models are to the harness. And so the more diverse models that you expose the harness to, the better the harness, just like the more data expose model to, the better the model.\n\nSpeaker 2 | 46:16 - 46:38\nIt's like the the bitter lesson of harnesses. Indeed. In the AI harness builder world, there's been this debate between giving agents a bunch of access to structured tools using MCP or giving them a sandbox and a shell to write code. Where do you guys land on that front?\n\nSpeaker 1 | 46:38 - 47:09\nI mean, generally, I'm of the belief that if you want agents to perform as well as a human, you should give them access to the same tools and information. So, you know, not only the code base, but, you know, your Jira, your Linear, your Slack, and Teams, your data, that a human has access to, agents should have access to. Humans generally get given a laptop where they can execute code. Similarly, agents should have, you know, a computer that they can use to go and execute the code that they are writing and iterate based on it. We are generally...\n\nSpeaker 1 | 47:09 - 47:29\nOur product philosophy is to be very modular where we don't wanna go and tell an organization, you need to use this type of sandbox or you need to use this kind of runtime or environment. Generally, we wanna support the kind of different nuances of their organizations. And if they're asking or if they don't know what to use, we can go into Pine and help them. But, generally, we wanna be modular.\n\nSpeaker 2 | 47:30 - 47:50\nAnd and just going back to what you were saying a second ago, I guess, seen from the harness producers' that the the the the underlying models, to some extent, matter less. Obviously, there's there's a complete flip side to this argument where a lot of people say, well, actually, the models and the model companies are gonna be absorbing the harness. So just, I guess, this argument for us.\n\nSpeaker 1 | 47:50 - 48:17\nI mean, I think the reality is our fate is not sealed either way. If the model providers get lazy, they will be very commoditized. If we get lazy, we will be commoditized. Like, it's kind of like the way I say this is it's kind of like concentric circles where you have the model is like one ring at the center, and you have the harness, which is a ring around it, and then you have, like, the company or the workflow. And these are all rings that are rapidly expanding.\n\nSpeaker 1 | 48:17 - 48:59\nNow if we get lazy and the model is expanding faster than the, like, what the harness can do is expanding, then it will indeed gonna get commoditized. And if the harness is expanding faster than, like, companies expand and raise their scale of ambition, what certain companies do, it might just be what an agent or a harness can do. And so there's kind of this dynamic of, like, you need to be raising the scale of your ambition and moving extremely quickly. Now one thing that that doesn't capture, though, is that no enterprise wants to standardize on any one model provider. And so giving them that optionality and putting that pricing pressure on the model providers since we can now dynamically route between them, that is something that they kind of can't innovate their way out of.\n\nSpeaker 1 | 48:59 - 49:05\nThe only way out of that is making your model significantly better than all others such that no one would ever want to route to a different one.\n\nSpeaker 2 | 49:05 - 49:24\nI think you predicted that open models would take the majority of tokens, even staying half a generation behind. I think in July, you said that 90% of tokens within twelve months would be open source. Is that still what you're saying right now in December?\n\nSpeaker 1 | 49:24 - 49:38\nYeah. I think we're definitely... I think we're not quite at 90% yet, but it's now way into the double digits. Like, in many customers of ours, it's above 50%. Now importantly, the Nuance...\n\nSpeaker 1 | 49:38 - 50:00\nKnow you did, you know, mention this Nuance then as well. Token share is not the same as dollar share. And it's still the case. Like, these open model tokens are way cheaper, and the percent of tokens of them is rapidly expanding. They are a lot cheaper, and, you know, the tokens that are not open are indeed, like, more expensive tokens, and people are still using those.\n\nSpeaker 1 | 50:00 - 50:48\nAnd I think that is a healthy balance. I think the question that is not obvious to me that I'm very interested in seeing is it's very clear that the amount of tokens that are used over time is going exponential. What I'm very curious to see is what does that curve look like for dollars spent on tokens, and how will that be different for AI native companies versus more traditional companies? Because you could you could imagine a world in which for traditional companies, if the horizon upon which you'll get benefit from continuing that exponential of token spend is too long, they might not be aggressive or bold enough to actually continue that investment, and we might see an s curve in the dollar spent on tokens by a bank, let's say. While Research Labs, I very much expect the...\n\nSpeaker 1 | 50:48 - 51:00\nAnd for ourselves, I very much expect to see that exponential continue. It'll be interesting to see the market dynamics and the competitive dynamics of, like, suppose there's one bank that does and one bank that s curves. How does their subsequent performance look?\n\nSpeaker 2 | 51:00 - 51:26\nYeah. I'm I'm curious what you see on that note because you have a front row seat to how large enterprises use commercial APIs versus open source models in terms of how they decide what to use for what? So is that is that purely a question of, like, cheap versus expensive? And by the way, as we found out, open source model are not always cheaper. Like, Chemistry notoriously is as expensive as Neon.\n\nSpeaker 2 | 51:27 - 51:28\nIs Neon is just...\n\nSpeaker 1 | 51:28 - 51:36\nBy the way, Neon is... What a phenomenal model. Like, just as a moment, like, props to Google. Everyone was doubting them. It's so cool to see how good Neon is.\n\nSpeaker 1 | 51:36 - 51:37\nIt's it's it's really exciting.\n\nSpeaker 2 | 51:37 - 51:48\nYeah. It's... I think everybody's fallen in love with that with that model over the last couple of weeks. It's been a beautiful thing to to to see. So is that a question of cost, or is that a question of use case?\n\nSpeaker 2 | 51:48 - 51:58\nDo you see, I don't know, people using open source AI for, like, cyber? Because that's very... That's much more sensitive. Walk us through what you sound like.\n\nSpeaker 1 | 51:58 - 52:11\nSo so there are a couple different things that we see. So on one hand, there are some organizations who are like, hey. Look. For these tasks, it's clear we don't need frontier models, so let's switch over those workloads to open models because they're sufficient. For others...\n\nSpeaker 1 | 52:11 - 52:34\nAnd this is actually, I think, the most important relevant use case right now. If you were getting attacked, there are actually a couple instances where trying to use frontier models to defend, the requests were getting denied. So imagine someone's trying to rob your house and, like, what you thought was your friend, like, ties your arm behind your back. And you're like, hey. Don't fight back.\n\nSpeaker 1 | 52:34 - 53:03\nAnd it's like, what is going on? And so, you know, a lot of our customers are actually... One one thing that they're, you know, really urgently trying to set up is, like, we need to make sure we can defend ourselves even if for whatever reason some of the frontier models are down or blocking our requests. In which case, you definitely need to use those open models, which typically have less in the way of, you know, blocking those requests. So that's one use case that's growing in relevance, especially in the last, like, month or so.\n\nSpeaker 1 | 53:04 - 53:36\nBut then also, you know, cost savings, just figuring out what are the places where we can, you know, save a bit. Also for the places where people are just very suspicious and it's, like, very highly sensitive and they wanna run it in their own infrastructure or just generally having kind of tighter control on how that information is being handled. We also see a pretty big discrepancy. Like, there are some banks where, like, we know we're just gonna keep spending more and more on tokens every year. And there are some who are like, it's gonna be this, and then we're gonna flatline and just transition more tokens to open tokens.\n\nSpeaker 1 | 53:37 - 53:53\nWhich is gonna be very interesting to see over the next couple years how they perform differently. And I want... I'm very curious to see what is the time horizon on which they'll wait to see the ROI. Because, like, in some cases, it might be over the course of years, and I'm I'm not... I wonder if they have the patience to see that.\n\nSpeaker 2 | 53:53 - 54:06\nAnd what do you see people use in terms of models? Do you see pushback on the ground in terms of, you know, the Chinese models versus Western models? What's the reality of it?\n\nSpeaker 1 | 54:06 - 54:13\nYeah. People... Some people use it and don't... Use the Chinese models and don't care. Some people kind of hold their nose and are like, oh, whatever.\n\nSpeaker 1 | 54:13 - 54:36\nBut, like, we're hosting it in The US and, you know, we're taking the security precautions that we can. Honestly, US open models are pretty good. They're not exactly at the frontier, but they're close enough that for a lot of these use cases, they still suffice. So we see a pretty broad spectrum. I personally am excited for US Open Models to continue to get closer and closer to the frontier because it's...\n\nSpeaker 1 | 54:36 - 54:41\nIt'll it'll unlock just even more diversity in the model ecosystem, which is a good thing.\n\nSpeaker 2 | 54:41 - 54:48\nYeah. And what do you guys use to the extent that is public? Is that Reflection, Thinking Machines, Nematron?\n\nSpeaker 1 | 54:48 - 55:01\nIs great. Think Thinking Machines just released a really great model. We work very closely with the Nematron team, helping them, you know, make the model really good for coding use cases in particular. We use it internally a bunch. So I think both great\n\nSpeaker 2 | 55:01 - 55:02\npost training. Right. Right. Right.\n\nSpeaker 1 | 55:02 - 55:02\nExactly.\n\nSpeaker 2 | 55:02 - 55:05\nYeah. You excited about Ergo?\n\nSpeaker 1 | 55:06 - 55:13\nYes. That was, like, out of no... I was at AWS re:Invent when I saw that. Love to see it. Truly love to see it.\n\nSpeaker 1 | 55:13 - 55:39\nJust Amazon getting into the getting into the ring with a pretty massive model. I personally haven't used it, so I I can't opine on, you know, how how good it is, but the numbers seem quite solid. And I think it's just great for the ecosystem to have more more players, more choice, more kind of competitive pressure for other providers to make their models better and cheaper.\n\nSpeaker 2 | 55:39 - 55:47\nSo we're we're talking about software... Writing software. How much of factory is written by a factory today?\n\nSpeaker 1 | 55:47 - 56:01\nGreat question. It's actually insane. Depending on where in the code... There there are parts of the code base where it's, like, 70% is, like, fully factory generated, like, based on our guidelines and all of these things. It is pretty insane to see.\n\nSpeaker 1 | 56:02 - 56:25\nAnd we're obviously always, like, trying to push the push the bounds there, but also we serve the enterprise. And so we can't be that cavalier as opposed to if we were maybe, you know, serving customers that weren't in the most heavily regulated industries. But it's still... It is it is pretty shocking to see, yet our engineers are having more fun than ever. Because it turns out that, like, a lot of the reason people became engineers is not to write code.\n\nSpeaker 1 | 56:25 - 56:42\nAlthough writing code can indeed be fun, and there is some, you know, beauty to it. But, generally, it's like to solve problems and own things end to end. And software factories kind of allow you to do that because you end up having more contact with the actual thing that you are building or what you are driving towards or the metrics that matter for your users.\n\nSpeaker 2 | 56:42 - 57:12\nOne of the fascinating things that I keep thinking throughout this conversation is is you really have a foot in in both worlds. So you're you're in the world of, like, self writing factories, like, as frontier as it gets, but you also sell to the enterprise. And so you have to convince people. Maybe walk us through the reality of how that works today. I mean, you still have to get past the CISO, if nothing else, and go through, like, hard security tests.\n\nSpeaker 2 | 57:12 - 57:16\nHow do you do it? How do you convince customers to do all of this?\n\nSpeaker 1 | 57:16 - 57:51\nYeah. Honestly, I think it's it's actually a huge privilege because one, like, I'm just very curious, and it's so fascinating to understand how all of these, like, large enterprises build software and how they're so different from one another. So having that curiosity makes it really fun. Second, it's a really good reality check because I think sometimes people in San Francisco in particular get, like, so AGI pilled where it, like, makes you lose touch with reality. And there is nothing that brings you back to reality than, like, working with, like, a Midwest software company that has, like, 10,000 engineers and, like, AI hasn't diffused that thoroughly yet into their organization.\n\nSpeaker 1 | 57:51 - 58:29\nSo I think it's actually a really good source of grounding both for myself, but also, like, our engineering team as they are, you know, doing exactly what we said. Looking over the frontier and seeing, like, this crazy singularity, but at the same time, seeing some of the world's most important organizations and how there still is a huge diffusion problem and how we can do both. And this is a really interesting research and product problem. How can we bring in these, like, frontier innovations in a in a format that can be very quickly diffused into these enterprises? Because that's a net good for the world.\n\nSpeaker 1 | 58:29 - 58:41\nLike, every enterprise that has incrementally faster diffusion means they can give better goods and services for cheaper to their customers, which is better for the economy and better for the world. And so it's a pretty it's a pretty cool position to be in.\n\nSpeaker 2 | 58:41 - 58:53\nAnd when you see some of your customers or companies in general succeed with agents versus fail with agents, what what do the companies that succeed with agents have in common?\n\nSpeaker 1 | 58:53 - 59:07\nYou have to be bold and ambitious. And And I think this is a thing that a lot of large enterprises are not used to. Like, in the Silicon Valley, we think in terms of 10 x. In the large enterprise, people think in terms of, like, 10%. And I think that is the biggest mindset shift of, like, okay.\n\nSpeaker 1 | 59:07 - 59:37\nMaybe not 10 x, but, like, we need to get into a two x mentality. How can we two x things? And that is just, like, a very difficult thing. I think this is why, like, the theme of founder mode is so interesting, especially as it relates to companies that were small startups, then became big companies, and then maybe the founder returned because they bring back the, like, the multiplicative mentality as opposed to the percentage mentality. And I think a lot of the companies that will do best with AI are the ones that will think in terms of multiplicative, not in terms of incremental improvement.\n\nSpeaker 1 | 59:37 - 1:00:06\nBut that just requires shaking a lot of these companies to their core, especially because some of these companies have been around for literally a hundred years. And so in many cases, that takes a CIO who's willing to be bold and brave or a CIO that will support that CIO or CTO in being so bold. But working with those people, it's honestly... It's so much fun because these are, like, brands that the economy relies on. And working with them on kind of rebuilding the way they work, it's it's it's a it's a huge privilege.\n\nSpeaker 2 | 1:00:06 - 1:00:08\nAnd and zooming out for\n\nSpeaker 1 | 1:00:08 - 1:00:08\nfor the\n\nSpeaker 2 | 1:00:08 - 1:00:26\nend of this conversation, where do you think this all takes us? If you fast forward, you know, I wouldn't say three years because who knows, but a couple of years, if it all plays out, what does a 50 person software company look like?\n\nSpeaker 1 | 1:00:26 - 1:00:53\nI think it's it's so hard to say. It so depends on what it is that they're doing. I think regardless, every business will now be able to refocus on what are their core competencies. What are the few things that they are uniquely able to deliver on that they're uniquely positioned to provide to their users and then be ruthless in focusing on that? And like everything else, you know, you can have your agents do, or you can buy software that does it or pay someone to do it.\n\nSpeaker 1 | 1:00:54 - 1:00:58\nBut I think it allow everyone to have, like, way more ruthless focus on things.\n\nSpeaker 2 | 1:00:58 - 1:01:20\nAnd on a on a personal note, if you went back to 20 year old Matan as you were doing your PhD in physics at Berkeley, what would you advise him to do? Is physics still something worth pursuing, or should everybody work on AI? What would you say?\n\nSpeaker 1 | 1:01:20 - 1:01:42\nIt's really hard to say. I mean, on one hand, like, obviously, working in theoretical physics for, like, a decade does not necessarily help me every single day. But on the other hand, I generally... I mean, generally, like, every day is, like, such a privilege and a blessing. And, like, this is the most fun thing to be doing, and I would not be here where I am if I wasn't a physicist for a decade.\n\nSpeaker 1 | 1:01:42 - 1:02:13\nSo, like, I'm generally quite at peace and and happy with the, you know, the decisions I've made and the time that I've spent. Obviously, know, there are things that you could look back on and be like, man, if I spent a couple years doing that, I would be in an even better position now. But I think it doesn't do well to dwell on those things. And, generally, I just try to, you know, focus on the moment and what are the things that we can do today. What are the things also that twelve months from now, I'll be kicking myself for not starting today.\n\nSpeaker 1 | 1:02:14 - 1:02:42\nAnd maybe to end actually on a on a quote. I don't know what's what's with me and the the Frenchman these days, but a quote from Albert Camus that I love and I think about every day. It's in in French, I'm sure it's much more elegant, but it's something to the effect of one must live every moment to the point of tears. And I think that is kind of the mentality that I like to have, which is like, it is every day is such a blessing. Living in the time where, like, AGI is emerging, like, we are so blessed.\n\nSpeaker 1 | 1:02:42 - 1:02:51\nIt's just like, it's hard to even sleep because every minute, every moment, there's so much to extract from it. So I don't know. That's how I think about things.\n\nSpeaker 2 | 1:02:51 - 1:02:58\nAmazing. Well, that feels like an absolutely wonderful place to live it. Thank you so much, Mutan. Really enjoyed it.\n\nSpeaker 1 | 1:02:58 - 1:02:59\nThank you, Matt. Pleasure.\n\nSpeaker 2 | 1:03:00 - 1:03:18\nHi. It's Matt Turk again. Thanks for listening to this episode of the MAD podcast. If you enjoyed it, we'd be very grateful if you would consider subscribing if you haven't already or leaving a positive review or comment on whichever platform you're watching this or listening to this episode from. This really helps us build a podcast and get great guests.\n\nSpeaker 2 | 1:03:18 - 1:03:20\nThanks, and see you on the next episode."
+      }
+    ],
+    "stats": {
+      "podcastEpisodes": 1
+    }
+  },
+  "blogs": {
+    "generatedAt": "2026-12-12T06:33:04.766Z",
+    "lookbackHours": 72,
+    "blogs": [],
+    "stats": {
+      "blogPosts": 0
+    }
+  }
+}
