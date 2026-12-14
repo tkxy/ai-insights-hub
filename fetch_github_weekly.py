@@ -360,7 +360,11 @@ def main() -> int:
     all_repos.sort(key=lambda x: (x.get("weekly_stars", 0), x.get("stargazers_count", 0)), reverse=True)
 
     # 只保留前 20 个
-    top_repos = all_repos[:20]
+    # 注意：Search API 兜底的项目没有 weekly_stars（取不到本周新增），
+    # 混进榜里会显示「本周 +0」，属于假数据。优先只保留有真实周增的项目。
+    top_repos = [r for r in all_repos if r.get("weekly_stars", 0) > 0][:20]
+    if not top_repos:
+        top_repos = all_repos[:20]
 
     # 格式化输出
     items = []
@@ -402,9 +406,13 @@ def main() -> int:
     else:
         idx = {"weeks": []}
 
-    # 去重添加
-    existing_weeks = {w["week"] for w in idx["weeks"]}
-    if target_week not in existing_weeks:
+    # 去重添加（已存在的周也要更新 count，否则重跑后索引会残留旧条数）
+    existing = {w["week"]: w for w in idx["weeks"]}
+    if target_week in existing:
+        existing[target_week]["count"] = len(items)
+        existing[target_week]["start"] = start_date
+        existing[target_week]["end"] = end_date
+    else:
         idx["weeks"].insert(0, {
             "week": target_week,
             "start": start_date,

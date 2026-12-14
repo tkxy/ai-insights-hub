@@ -1,0 +1,348 @@
+{
+  "week": "2026-W50",
+  "range": { "start": "2026-12-07", "end": "2026-12-13" },
+  "generatedAt": "2026-12-14T09:30:00+08:00",
+  "trends": [
+    {
+      "title": "开始用嘴干活了",
+      "summary": "这周好几个人不约而同在说同一件事：对着 AI 说话比打字顺手。有人散步的时候把待办念一遍，回来代码就写好了；眼镜这类硬件也开始主打实时翻译和通话。语音不再只是「懒得打字时的替代品」，它正在变成主要的干活入口。",
+      "implication": "输入法的语音不该只解决「识别准不准」，得管到「说完这一串之后活有没有被接走」。语音键按下去的那一刻，用户想的是把一件事交代出去，不是把一段文字填进框里。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Garry Tan（YC 总裁）",
+          "url": "https://x.com/garrytan/status/2131100120309694571",
+          "quote": "语音对语音对多模态模型干真活来说是件大事（Speech to speech is a huge deal for multi-modal models doing real work）"
+        },
+        {
+          "type": "tweet",
+          "who": "Boris Cherny（Anthropic，Claude）",
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "quote": "我散步的时候跟 Duet 把待办清单念一遍，等我走回来，Claude 要么已经提了个能跑的 PR，要么代码已经落地能用了（I talk through my to-do list with Duet on walks, and by the time I'm back Claude either has a working PR or the code is already landed）"
+        },
+        {
+          "type": "tweet",
+          "who": "Josh Woodward（Google 副总裁）",
+          "url": "https://x.com/joshwoodward/status/2131074439009947711",
+          "quote": "41 克，单次充电能用 9 小时，支持 70 多种语言实时翻译，还有一个物理开关（41g, last up to 9 hours, translate 70+ languages live, and have a physical off switch）"
+        }
+      ]
+    },
+    {
+      "title": "加完功能开始做减法",
+      "summary": "这周两家都在给自家产品「瘦身」。Codex 的设计团队因为被吐槽太复杂，做了一轮大简化；Claude 的 Duet 把开工前的确认次数砍了三分之一，改成「你一次性告诉它哪些不用问」。做减法的理由很一致：功能堆上去之后，用户反而不想用了。",
+      "implication": "输入法这类天天被用的工具，功能数量早就越过拐点。与其再塞一个入口，不如把「默认不问」和「哪些必须问」的边界讲清楚，让用户感觉被信任而不是被拦。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Nan Yu（OpenAI，Codex）",
+          "url": "https://x.com/thenanyu/status/2131080812401737931",
+          "quote": "我们听到了反馈说 App 变得太复杂，设计团队做了一轮大幅简化（We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification）"
+        },
+        {
+          "type": "tweet",
+          "who": "Claude 官方",
+          "url": "https://x.com/claudeai/status/2131090975585914994",
+          "quote": "Claude Duet 现在在开始处理邮件、日历、文档之前，问的次数少了大约三分之一（Claude Duet now asks about a third less often before starting email, calendar, and document-related work）"
+        },
+        {
+          "type": "podcast",
+          "who": "AI & I（Jason Fried，Basecamp CEO）",
+          "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+          "quote": "现在谁都能往里丢东西，产品很容易摊大饼，你几乎会得到一种郊区式的无序扩张（it's very easy for things to sprawl. And you almost get suburban sprawl in your product）"
+        }
+      ]
+    },
+    {
+      "title": "AI 把所有人整成一个样",
+      "summary": "这周吐槽「AI 味」的声音突然集中。有人说 AI 正在把每个人变一样，个性跟品味反而成了稀缺的东西；有人抱怨社交平台已经被 AI 生成的内容淹了；还有人专门研究怎么识别那种「每句话都挺漂亮但彼此不搭」的 AI 文风。",
+      "implication": "对设计岗是提醒：AI 能把界面做到「都挺好看」，但好看本身不再是差异点。输入法的皮肤、文案、语气这类没法被平均值覆盖的东西，价值在往上走。",
+      "evidence": [
+        {
+          "type": "tweet",
+          "who": "Zara Zhang（独立开发者）",
+          "url": "https://x.com/zarazhangrui/status/2131493777907003718",
+          "quote": "AI 正在把所有人变成一样。人们需要一个更好的方式来表达自己的个性和品味（AI is turning everyone into sameness / People need a better way to express their individuality and taste）"
+        },
+        {
+          "type": "tweet",
+          "who": "Peter Yang（AI 教程作者）",
+          "url": "https://x.com/petergyang/status/2131199082932977989",
+          "quote": "LinkedIn 上全是 AI 垃圾内容，太糟了（LinkedIn is so trash with the AI slop）"
+        },
+        {
+          "type": "tweet",
+          "who": "Dan Shipper（Every CEO）",
+          "url": "https://x.com/danshipper/status/2130712074187657332",
+          "quote": "AI 文风的招牌毛病是：每个单句听起来都很利落很漂亮，但句子之间根本接不上（every individual sentence sounds crisp and polished, but the sentences don't actually follow from one another）"
+        },
+        {
+          "type": "tweet",
+          "who": "Swyx（Latent Space）",
+          "url": "https://x.com/swyx/status/2131621015105294557",
+          "quote": "垃圾内容一直都有，真正的本事是找出其中有价值的信号（slop has always existed, the game is finding the signal）"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "role": "Box CEO",
+      "highlights": [
+        {
+          "summary": "企业 AI 真正卡住的不是模型，是「实现层」：几乎每家公司都要有人帮着把流程重搭一遍，而这件事的需求量巨大。多数组织还停在「AI 是个聊天工具」的阶段。",
+          "url": "https://x.com/levie/status/2129770794431746428"
+        },
+        {
+          "summary": "上下文决定了企业能不能从 AI 拿到真收益。人要干活得有数据，agent 需要的数据是人的 100 倍。",
+          "url": "https://x.com/levie/status/2130181274728046692"
+        },
+        {
+          "summary": "每过一个季度，你会拆掉越来越多当初为了让 agent「勉强能用」而搭的东西，同时把它能安全操作的外围系统扩得更大。以前干最基础的事都得把模型层层包起来。",
+          "url": "https://x.com/levie/status/2131605029044044078"
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "role": "独立开发者，做 AI 编程工具",
+      "highlights": [
+        {
+          "summary": "「苦涩的教训」又应验了：最新一代模型已经不需要我写的那些命令行工具，它自己直接开个 sqlite 就把活干了。",
+          "url": "https://x.com/steipete/status/2129344796506657146"
+        },
+        {
+          "summary": "让模型持续推理（persistent reasoning），效果明显好过给它设一个 /goal 目标让它冲。",
+          "url": "https://x.com/steipete/status/2131510053069087090"
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "role": "Vercel CEO",
+      "highlights": [
+        {
+          "summary": "「以后回头看我们 AI 之前的软件工程，会想：这些居然全是手工做的？」",
+          "url": "https://x.com/rauchg/status/2131026567585521758"
+        },
+        {
+          "summary": "Vercel 现在每三个月新增的部署量，超过它成立头十年的总和。用 Vercel 造 Vercel，越造越快。",
+          "url": "https://x.com/rauchg/status/2129983256737259716"
+        },
+        {
+          "summary": "本来想发一篇「求创业公司做自主运营的公司」，结果发现它们已经出现了。",
+          "url": "https://x.com/rauchg/status/2130009338416951585"
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "role": "Y Combinator 总裁兼 CEO",
+      "highlights": [
+        {
+          "summary": "他对 agent 最常说的一句魔法词是「skillify」——想让 agent 某件事做得更好，它会记进自己的技能文件，以后就照那样做。上下文学习是普通用户最被低估的用法。",
+          "url": "https://x.com/garrytan/status/2130360804856004849"
+        },
+        {
+          "summary": "语音对语音对多模态模型干真活来说是件大事。",
+          "url": "https://x.com/garrytan/status/2131100120309694571"
+        },
+        {
+          "summary": "AI 意味着只要你会说话，你就能造东西。",
+          "url": "https://x.com/garrytan/status/2130125584378528197"
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "role": "独立开发者 / 创作者",
+      "highlights": [
+        {
+          "summary": "AI 正在把所有人变成一样，人们需要一个更好的方式表达自己的个性和品味。",
+          "url": "https://x.com/zarazhangrui/status/2131493777907003718"
+        },
+        {
+          "summary": "用 AI 做东西但做出来一股 AI 味、又不知道怎么描述「别那么 AI 味」的人，值得看看这个。",
+          "url": "https://x.com/zarazhangrui/status/2130206147068223843"
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "role": "Every CEO",
+      "highlights": [
+        {
+          "summary": "对比各家前沿模型的文风：拿「每句话的长度」画成图，Astra 6.3 的句子和回答都明显更短，简洁既是它的长处也是短板。",
+          "url": "https://x.com/danshipper/status/2131471022029160857"
+        },
+        {
+          "summary": "Astra 6.3 的写法比其他模型更像人在说话，更常用「你」，更常提现实里具体的东西。",
+          "url": "https://x.com/danshipper/status/2131471281119977977"
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "role": "OpenAI Codex 团队",
+      "highlights": [
+        {
+          "summary": "收到「App 太复杂」的反馈后做了一轮大简化，并说会继续把易用性的标准往上顶。",
+          "url": "https://x.com/thenanyu/status/2131080812401737931"
+        },
+        {
+          "summary": "模型已经好到这种程度：分发单机软件最有效的办法，是给对方一份写得很完整的规格说明，让他在自己机器上跑一遍 codex 生成出来。不合口味就再提两句改。",
+          "url": "https://x.com/thenanyu/status/2131499527731589212"
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "role": "AI 教程作者",
+      "highlights": [
+        {
+          "summary": "产品开发现在的瓶颈不是代码，是人的注意力。不该再盯着「一天提一千个 PR」这种指标，该回去问那些一直没变简单的问题：为什么要做这个、它到底解决了什么。",
+          "url": "https://x.com/petergyang/status/2130828048664871185"
+        },
+        {
+          "summary": "让 Astra 6.3 用 three.js 和 Blender 复刻 GTA6 预告片的四个场景，结果「还行但没预期好」——他反问：99% 这种生成物都没变成能玩的东西，那到底算不算做成。",
+          "url": "https://x.com/petergyang/status/2131563954426290339"
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "role": "Replit CEO",
+      "highlights": [
+        {
+          "summary": "用公开数据训出来的 AI 应该是公共品。Replit 22、23 年就在训代码模型，既然吃的是开源，模型就该开源；至少预训练基座应该公开。",
+          "url": "https://x.com/amasad/status/2131273343470915880"
+        },
+        {
+          "summary": "他做了件 T 恤，上面印着一整个从 Hugging Face 下载的语言模型的完整权重——呼应 90 年代抗议政府限制加密的那批 RSA T 恤。",
+          "url": "https://x.com/amasad/status/2131109776130252818"
+        }
+      ]
+    },
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "role": "Latent Space 主理人",
+      "highlights": [
+        {
+          "summary": "「软件已经被解决了」「品味才是瓶颈」「试试我这个小工具，改变一切」——这些话听着热闹，其实都不严肃。AI 工程需要系统性的做法。",
+          "url": "https://x.com/swyx/status/2129719320594812968"
+        },
+        {
+          "summary": "苹果播客最近改了排序算法，按收听行为和完播率重排，把靠「新增关注」刷上去的一堆垃圾节目清掉了。",
+          "url": "https://x.com/swyx/status/2130639720166404205"
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "role": "OpenAI CEO",
+      "highlights": [
+        {
+          "summary": "他算了一笔账：订 Plus 之后让 ChatGPT 帮你找省钱的办法（退掉没用的订阅、找该退的钱、砍价），省下来的很可能超过订阅费。",
+          "url": "https://x.com/sama/status/2129644484980085159"
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "role": "FPV Ventures 合伙人",
+      "highlights": [
+        {
+          "summary": "AI 里住着两只狼：一辈子打磨手艺的人突然觉得没劲了——想想那些写了五到十年代码的人，醒来发现可能再也不用写了。",
+          "url": "https://x.com/nikunj/status/2130134221817802837"
+        },
+        {
+          "summary": "他对付焦虑的办法只有一个：每天都动手做东西。那些最厉害的 builder 已经习惯了这个循环——新模型出来、觉得完了、然后接着造。",
+          "url": "https://x.com/nikunj/status/2129637345133732263"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "AI & I by Every",
+      "title": "SaaS 大灭绝是真的吗？对话 Basecamp CEO Jason Fried（Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried）",
+      "guest": "Jason Fried（Basecamp CEO）",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "keyTakeaways": [
+        "一年前 Jason Fried 还说 Basecamp 只用 AI 查文档、不让它写代码；现在团队天天在用。主持人说这是看着一个很厉害的产品思考者当场把自己的世界观重新装了一遍。",
+        "产品仍然得是一个完整的想法：得有主张、有边界。现在谁都能往产品里丢功能，很容易摊成「郊区式的无序扩张」，这是新的风险。",
+        "Basecamp 一直自认是「手艺人团队」，设计上的手感是他们最在意的东西。问题变成了：怎么用 AI 而不把这份手感弄丢。"
+      ]
+    },
+    {
+      "name": "Latent Space",
+      "title": "NeurIPS 2026 前瞻：alphaXiv 选出的年度百篇论文（NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026）",
+      "guest": "alphaXiv 团队",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "keyTakeaways": [
+        "过去一年大家都在盯强化学习，但他们看到预训练这边有明显回潮。",
+        "agent 现在能写出很好的 GPU kernel 了，去年还做不到。",
+        "他们最看重的几篇：SFT 加采样的微调（比想象中好用）、RLM（改变了大家对「外壳/harness」的理解，并影响了一整批后续论文）、多策略教师蒸馏。"
+      ]
+    },
+    {
+      "name": "Latent Space",
+      "title": "代理式电商的现状：对话 Apify CEO Jan Čurn（The State of Agentic Commerce — Jan Čurn, CEO of Apify）",
+      "guest": "Jan Čurn（Apify CEO）",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "keyTakeaways": [
+        "Apify 现在每月付给创作者约 200 万美元，是去年的四倍；一个 API key 能调十万个服务。",
+        "如果想让 agent 干越来越长、越来越复杂的活，早晚得给它钱，给它一定程度的经济自主权。",
+        "关于「agent 到底会不会自己买东西」，两派吵得很凶：有人认为还早，有人提醒第一批被 agent 买的可能根本不是鞋，而是一次 API 调用。"
+      ]
+    },
+    {
+      "name": "AI & I by Every",
+      "title": "AI 有泡沫吗？一位 VC 和一位对冲基金 CEO 的看法（Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In）",
+      "guest": "Lauren Reeder（Sequoia）、Will England（Walleye Capital）",
+      "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ",
+      "keyTakeaways": [
+        "未来五年这轮建设要花掉 GDP 的 3.5%，比当年修高速公路和电网花得还多。",
+        "对冲基金侧的判断：AI 快要把数学和代码解决了，但这不代表它就能解决市场。",
+        "VC 侧的判断相反：正因为 AI 先啃下数学和代码，那恰恰是它进入真实世界的方式。"
+      ]
+    },
+    {
+      "name": "Latent Space × Syntax.fm",
+      "title": "走进 Lovable：一台 130 亿美元的「氛围编程」机器是怎么造的（Inside Lovable: Engineering the $13B Vibe Coding Machine）",
+      "guest": "Fabian Hadin（Lovable CTO 兼联合创始人）",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "keyTakeaways": [
+        "Lovable 起步时的设想是「最后一件软件」——造出它，剩下的它自己会长出来。创始人承认这事没那么顺利。",
+        "现在是 130 亿估值、6 亿年化收入，用户造了 7000 多万个项目，每月超十亿访问。",
+        "最夸张的一件事：他们用氛围编程把 Vite 整个用 Rust 重写了一遍，代号 Orange Juice。",
+        "他们的野心不止做网站，还想管到你注册公司、赚到第一块钱——本质上是 Stripe + Wix + Squarespace + WordPress 的合体。"
+      ]
+    },
+    {
+      "name": "The MAD Podcast with Matt Turck",
+      "title": "每一份软件都得重写｜对话 Factory 的 Matan Grinberg（Every Piece of Software Will Need to Be Rewritten）",
+      "guest": "Matan Grinberg（Factory CEO）",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "keyTakeaways": [
+        "未来六到十二个月，每一份软件大概都需要重写、至少部分重写。他的建议很直接：现在就该赶紧动手改。",
+        "聊到这周美国政府的表态（AI 公司的发现影响到了现有大部分加密方式，要升级到后量子标准）：该担心，但别恐慌。他吐槽现在太多公司在搞「恐慌驱动的增长」。",
+        "Factory 三年做到 50 亿美元估值，做的是让 AI 写软件。他的观点是：写代码从来都不是难的那部分。"
+      ]
+    }
+  ],
+  "blogs": []
+}
