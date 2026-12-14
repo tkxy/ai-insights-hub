@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:20:00+08:00",
+  "daily_summary": "OpenAI 公开 12 篇数学手稿的第二天，争议集中爆发：结果出自未公开的内部模型，涉及扩展黎曼猜想、abc 猜想与 Schanuel 猜想，部分已在 Lean 中通过机器验证，但明确未获同行评审，且公司有发布后撤回的先例。这条线索展示了 AI 产出进入正式体系必须经过的关卡：机器验证不等于同行理解。同周谷歌把 2.4 万篇论文做形式化验证并标注 1109 篇关键结论证伪，两件事互为对照。产业侧资本继续涌入智能体管控与算力冷却，本周 14 笔融资约 23 亿美元，Samsung 以约 145 亿美元收购数据中心冷却资产成为最大支票。",
+  "design_insights": [
+    {
+      "title": "机器验证通过不等于结论可信，AI 产出的验收环节被推到台前",
+      "summary": "12 月 12 日 OpenAI 公开 12 篇数学手稿，涉及扩展黎曼猜想、abc 猜想与 Schanuel 猜想等，部分结果已在 Lean 中通过机器自动验证，但公司明确这些结果尚未获得数学界同行验证，且自身有发布后撤回的先例。同一周谷歌把约 2.4 万篇论文做形式化验证，其中 1109 篇被标注关键结论证伪，并声明证明项合法不代表定理陈述忠于原文。",
+      "implication": "两件事合起来说明一件事：形式化只是把「算得对不对」外包给了机器，「说得对不对」仍然要人判断。这个结构在输入法里同样存在——模型输出格式完美、语句通顺，不代表它表达的是用户的意思。建议我们在 AI 生成结果上引入一个明确的「意图核对」环节，但不要做成问卷。更可行的是在结果里把关键实体单独拎出来（人名、数字、时间），用一行小字列出「我理解你要表达的是这几件事」，用户扫一眼就能判断有没有跑偏。这比让用户通读全文去校对要省力得多。",
+      "sources": [
+        "科学网",
+        "IT之家",
+        "AI 周报"
+      ],
+      "source_urls": [
+        "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm",
+        "https://m.ithome.com/html/1037898.htm",
+        "https://radar.suversal.com/weekly/2026-W50"
+      ],
+      "tags": [
+        "可信度",
+        "意图核对",
+        "形式化验证",
+        "验收"
+      ]
+    },
+    {
+      "title": "「说对话」的成本继续下探，语音产品的商业模式需要重算",
+      "summary": "12 月 12 日有测算指出，新旗舰模型在智能体编程基准上得分高于竞品的同时，单任务成本不到对手的十分之一；同期 MiniMax 的 MFlashKV 把长上下文缓存成本降低约 99.4%，语音合成蒸馏版可在两步内完成。推理链路上几乎每一环都在降价。",
+      "implication": "成本下降对做免费产品的输入法是结构性利好，但也意味着「免费」不再是差异点——当所有人都免费且都够用，用户选择的标准会回到体验细节。这里有一个容易被忽略的推论：成本下降会让「多跑一次」变得可承受。我们完全可以对同一段语音跑两次整理——第一次求忠实、第二次求得体——然后把两个结果以「原话版 / 整理版」并列呈现。过去这个设计因成本被否，现在值得重新评估。",
+      "sources": [
+        "新浪科技",
+        "GitHub AI 博客",
+        "行业周报"
+      ],
+      "source_urls": [
+        "https://cj.sina.com.cn/articles/view/9106373080/21ec839d807201jf0y",
+        "https://github.blog/"
+      ],
+      "tags": [
+        "成本",
+        "商业模式",
+        "双版本",
+        "产品设计"
+      ]
+    },
+    {
+      "title": "资本重心从模型层转向管控层与散热，基础设施的瓶颈在换位置",
+      "summary": "12 月 12 日 Karman Industries 完成 3.2 亿美元 B 轮、估值 16 亿美元做无水冷数据中心冷却；本周 Samsung 同意以约 145 亿美元现金收购 Modexus（原 Modine）的数据中心冷却资产，后者单季数据中心销售约 4.397 亿美元；同期 Runlayer、White Circle、Formal 三家做智能体管控的公司合计融资约 1.85 亿美元。",
+      "implication": "钱流向哪里，说明瓶颈在哪里。这一周的钱同时流向「让智能体别乱来」和「让机器别过热」，而不再流向「再训一个更大的模型」。对产品团队的直接启示是：模型能力在接下来一段时间会是稳定供给，不需要为等某个能力而推迟设计。真正该提前准备的是治理相关的交互——谁批准、怎么撤回、留什么痕迹。这三件事现在做，成本很低；等到监管或事故倒逼时再做，就要在已有功能上动刀。",
+      "sources": [
+        "i10X News",
+        "AI 融资跟踪"
+      ],
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "资本",
+        "基础设施",
+        "治理",
+        "趋势"
+      ]
+    }
+  ],
+  "demand_mining": [
+    {
+      "title": "用户无法快速确认 AI 有没有理解错",
+      "pain_point": "生成结果通顺，但可能把「周五前」理解成「本周五」、把「他」理解成另一个人。用户要么通读全文校对，要么干脆不信。",
+      "opportunity": "在结果上方用一行列出被识别的关键实体（人名、日期、金额、收件人），每个都可点击修改并同步更新正文。把校对从「读全文」压缩成「扫一行」，这是提升信任感最省力的一步。",
+      "priority": "high",
+      "evidence": "12 月 12 日 OpenAI 公开的数学手稿虽通过 Lean 机器验证，却仍明确未获同行评审；同周谷歌在形式化验证中标注 1109 篇关键结论与原文存在偏差，说明机器验证无法替代对「意图是否一致」的判断。"
+    },
+    {
+      "title": "只有一版结果，用户无法在「忠实」与「得体」之间取舍",
+      "pain_point": "同一段口述，用户在会议记录里希望一字不改，在发消息时希望体面得体。现在只能选一种默认风格，另一种靠手动重来。",
+      "opportunity": "对同一段语音并行生成忠实版与整理版，用两个标签页并列，默认停在用户上次选择的那个。成本下降后这个设计已经可承受，关键是切换要零延迟，不能让用户等第二次生成。",
+      "priority": "medium",
+      "evidence": "12 月 12 日有测算指出新旗舰单任务成本不到同分竞品的十分之一，MiniMax 亦把长上下文缓存成本降低约 99.4%，多跑一次整理推理的成本障碍已基本消失。"
+    }
+  ],
+  "hot_news": [
+    {
+      "title": "OpenAI 公开 12 篇数学手稿，涉及扩展黎曼猜想",
+      "summary": "12 月 12 日 OpenAI 在 GitHub 公开 12 篇数学研究手稿与配套证明，涉及扩展黎曼猜想、abc 猜想与 Schanuel 猜想等，均出自未公开的内部模型，部分已在 Lean 中通过机器验证，但尚未获数学界同行验证。",
+      "source": "科学网",
+      "source_urls": [
+        "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm"
+      ],
+      "tags": [
+        "OpenAI",
+        "数学",
+        "研究"
+      ]
+    },
+    {
+      "title": "Anthropic 数学家此前用 Claude 在同类问题上取得进展",
+      "summary": "报道指出 12 月 7 日 Anthropic 数学家 Levent Alpöge 与同事借助 Claude 在若干数学问题上取得进展，其中几个问题与 OpenAI 此次公布的手稿重合。",
+      "source": "科学网",
+      "source_urls": [
+        "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm"
+      ],
+      "tags": [
+        "Anthropic",
+        "数学",
+        "Claude"
+      ]
+    },
+    {
+      "title": "三星同意以约 145 亿美元收购数据中心冷却资产",
+      "summary": "三星宣布以约 145 亿美元现金收购 Modexus（原 Modine），后者数据中心销售一年内近乎翻倍至单季 4.397 亿美元，交易需股东投票、反垄断与 CFIUS 审查，目标 2027 年中完成。",
+      "source": "i10X News",
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "并购",
+        "数据中心",
+        "散热"
+      ]
+    },
+    {
+      "title": "Karman Industries 以 16 亿美元估值完成 3.2 亿美元 B 轮",
+      "summary": "12 月 12 日做无水冷数据中心冷却的 Karman Industries 完成 3.2 亿美元 B 轮、估值 16 亿美元，Google、Microsoft 与 Vertiv 在股东名单中，产品尚未出货。",
+      "source": "i10X News",
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "融资",
+        "散热",
+        "算力"
+      ]
+    },
+    {
+      "title": "智能体管控层一周融资约 1.85 亿美元",
+      "summary": "Runlayer 融资 9000 万美元、White Circle 6000 万美元（估值 5 亿）、Formal 3500 万美元，三家分别做管控层、实时护栏与最小权限代理，管控层成为独立品类。",
+      "source": "i10X News",
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "智能体",
+        "治理",
+        "融资"
+      ]
+    },
+    {
+      "title": "Valkai 融资超过 2.5 亿美元做医药文书智能体",
+      "summary": "做医药文书处理智能体的 Valkai 宣布融资超过 2.5 亿美元，由 Sequoia、Index、a16z 参投，指向高合规行业的智能体落地。",
+      "source": "i10X News",
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "智能体",
+        "医疗",
+        "融资"
+      ]
+    },
+    {
+      "title": "Kaon 以 2.65 亿美元出隐身做脑机接口",
+      "summary": "脑机接口公司 Kaon 以 2.65 亿美元融资出隐身，a16z 与 UC Investments 参投，临床研究不早于 2027 年。",
+      "source": "i10X News",
+      "source_urls": [
+        "https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026"
+      ],
+      "tags": [
+        "脑机接口",
+        "融资"
+      ]
+    },
+    {
+      "title": "特斯拉与 SpaceX 终止合并谈判",
+      "summary": "特斯拉 12 月 7 日提交的监管文件显示，因未能就估值等条款达成一致，特斯拉与 SpaceX 已终止合并谈判，特别委员会解散。",
+      "source": "财联社",
+      "source_urls": [
+        "https://www.cls.cn/detail/2555518"
+      ],
+      "tags": [
+        "特斯拉",
+        "并购",
+        "资本"
+      ]
+    },
+    {
+      "title": "AI 编译工具把最新旗舰设为默认模型",
+      "summary": "12 月 12 日前后 OpenAI Codex 的 rust 版本把 GPT-6.3 Astra 设为内置目录中的默认模型，Amp 等第三方编程工具亦宣布支持其持续模式。",
+      "source": "AI 简报",
+      "source_urls": [
+        "https://trending.llmnet.nl/en/briefing/2026-12-12"
+      ],
+      "tags": [
+        "开发工具",
+        "模型接入"
+      ]
+    },
+    {
+      "title": "音乐生成模型 ACE Music v1 Flash 开源",
+      "summary": "音乐生成模型 ACE Music v1 Flash 开源，可在 8GB 显存硬件上运行，最长生成 10 分钟音频。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "开源",
+        "音频",
+        "端侧"
+      ]
+    },
+    {
+      "title": "研究显示 AI 智能体易被游戏诱饵带偏",
+      "summary": "同期研究显示 AI 智能体在游戏环境中容易被诱饵干扰，部分完全忘记原本的攻击目标，指向长任务中的目标漂移问题。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "研究",
+        "智能体",
+        "目标漂移"
+      ]
+    },
+    {
+      "title": "RK 推出搭载智能语音助手的磁轴电竞键盘",
+      "summary": "RK R87HE 亮相，被称为业界首款搭载英特尔智能语音助手的磁轴电竞键盘，语音能力开始进入键盘硬件层。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "硬件",
+        "键盘",
+        "语音"
+      ]
+    },
+    {
+      "title": "养老科技产品订单排至次年三月",
+      "summary": "行业报道显示养老科技产品需求旺盛，企业订单已排到明年三月，适老化与语音交互成为主要卖点之一。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "适老化",
+        "需求",
+        "硬件"
+      ]
+    },
+    {
+      "title": "AI 需求外溢引发新一轮芯片元器件涨价",
+      "summary": "同期报道指出 AI 需求外溢正在引发新一轮芯片与元器件涨价，供应链紧张从 HBM 向更广品类扩散。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "供应链",
+        "芯片",
+        "成本"
+      ]
+    }
+  ]
+}

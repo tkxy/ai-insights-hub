@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:20:00+08:00",
+  "daily_summary": "谷歌一天放出两件事：面向批量与实时的 Gemini Transcribe 1 与 Transcribe Live 1，批量支持 93 种语言与 8 小时音频、实时支持 88 种语言；以及 AlphaFold Kinome，开放超过 1.5 亿条激酶信号预测。转写被做成标准 API，意味着语音识别本身正在彻底商品化。同时 Claude Duet 结束研究预览向 150 多国付费用户开放，逻辑是主动检查、排优先级、通知、等批准。国内侧千问办公推出餐饮行业版、豆包输入法更新至 1.5.9、Wispr Flow 的 Canto-2 被媒体当作错误率排名转述。资本端路透社报道 DeepSeek 正以约 2500 亿美元估值冲刺科创板。",
+  "design_insights": [
+    {
+      "title": "谷歌把转写做成标准 API，识别能力正式变成水电",
+      "summary": "12 月 10 日谷歌推出 Gemini Transcribe 1 与 Gemini Transcribe Live 1，均是 Gemini 3 Pro 的微调版本：批量版支持 93 种语言、最长 8 小时音频、词级时间戳、15 分钟以内录音可分最多 8 位说话人；实时版支持 88 种语言流式处理；两者都可添加最多 1000 个自定义术语，速度比上代快约 30%。在 Voice Arena 上 Live 1 的流式错误率与实体准确率排名第一。",
+      "implication": "识别能力被做成按量计费的 API 之后，任何一家输入法都能在一个月内把转写能力补到前沿水平。这意味着「我们转写准」这句话在竞争上已经不可能成为壁垒。真正被保留下来的是三样东西：离线能力、对用户个人词汇的长期理解、以及转写之后那一段编辑流程的设计。建议把资源从识别侧移走，把语音团队的编制从模型评估转向编辑流程与交互，评审标准也一并换成「用户改几个字能发出去」。这个判断越晚做，沉没成本越高。",
+      "sources": [
+        "Google AI 官方",
+        "国金证券周报",
+        "海外媒体报道"
+      ],
+      "source_urls": [
+        "https://radar.suversal.com/weekly/2026-W50",
+        "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832673098",
+        "https://www.163.com/dy/article/LDTJVDR205561FZM_pdya11y.html"
+      ],
+      "tags": [
+        "ASR商品化",
+        "竞争壁垒",
+        "战略",
+        "谷歌"
+      ]
+    },
+    {
+      "title": "主动型智能体把交互循环从「问答」改成「批准」",
+      "summary": "12 月 10 日 Anthropic 宣布 Claude Duet 结束研究预览，向 150 多个国家的 Pro、Max、Ultra 与 Team 用户开放，底层为 Claude Opus 5.5，覆盖 iOS、Android、Mac 与网页，会推送晨间简报、定时检查已连接账户、保留 Tasks 视图，并可调用一台在应用关闭后仍在工作的云电脑；欧洲经济区、英国与瑞士暂未开放。",
+      "implication": "把循环改成「检查—排优先级—准备—通知—批准」之后，产品里最难的部分从生成质量变成了权限与审核。这对输入法是一个提前预演：当我们的语音助手开始做「帮你回一句」「帮你把这段整理成邮件」这类有后果的动作时，界面上会出现一个新的组件——批准面板。而批准面板的设计难点在于用户根本不想细看。可落地的原则是让批准尽量轻：只在不可撤销的动作上要求确认，其余用「已发送，可撤回 10 秒」这类事后补救替代事前拦截。把这条写进交互规范，比每个功能各自发明一套弹窗要省得多。",
+      "sources": [
+        "Anthropic 官方更新",
+        "产品解读",
+        "技术日报"
+      ],
+      "source_urls": [
+        "https://claude.com/resources/articles/claude-duet",
+        "https://www.163.com/dy/article/LDTJVDR205561FZM_pdya11y.html",
+        "https://www.cnblogs.com/itech/p/23948987"
+      ],
+      "tags": [
+        "智能体",
+        "批准交互",
+        "可撤销",
+        "交互规范"
+      ]
+    },
+    {
+      "title": "转写模型的差异化转向「术语」与「说话人」而非通用准确率",
+      "summary": "同一天发布的两款转写模型中，谷歌明确把两个卖点放在最前面：最多 1000 个自定义术语用于专业词汇，以及 15 分钟以内录音可分离最多 8 位说话人。这两项都不是通用场景能力，而是会议、医疗、法务这类高价值场景的刚需。",
+      "implication": "厂商在通用准确率上已经打不出差异，于是转向了「术语」和「说话人」这两个能被具体场景验收的维度。输入法可以抄这条路径，但要想清楚我们服务的是哪一类术语：不是医疗法律这种专业词库，而是用户自己的同事名、项目代号、缩写。这类词的特点是无法预先枚举，只能靠使用中积累。所以设计重点不在词库有多大，而在「第一次听到一个新词时，能不能用一句话问用户这是不是人名」。这个确认动作要做得很轻，最好是在转写结果里点一下那个词就完成。",
+      "sources": [
+        "Google AI 官方",
+        "海外媒体报道",
+        "国金证券周报"
+      ],
+      "source_urls": [
+        "https://radar.suversal.com/weekly/2026-W50",
+        "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832673098"
+      ],
+      "tags": [
+        "术语识别",
+        "说话人分离",
+        "个人词汇",
+        "场景"
+      ]
+    },
+    {
+      "title": "Wispr Flow 用「连续听写」拆掉按键，把停顿重新定义",
+      "summary": "12 月 10 日前后 Wispr Flow 更新至 2.0.9，新增 Continuous Dictation：开启后切换应用不必重新开始听写，听写会跨应用持续；另有 iOS Notetaker 可从主屏、锁屏或操作按钮直接启动，锁屏或使用其他应用时录音继续。该功能默认关闭。",
+      "implication": "「默认关闭」这个选择本身就值得研究：连续听写体验上更顺，但风险是用户忘了关、把不该录的话录进去。厂商选择让用户主动打开，等于承认这个能力需要用户先建立信任。我们如果想做类似的事，建议把默认值设得更保守但把开关放得更显眼——在语音界面常驻一个「保持聆听」的开关，开着时状态栏有明显标识，关掉后立即清除缓冲。判断标准很朴素：如果用户需要读说明书才能放心使用，这个功能就应该默认关闭。",
+      "sources": [
+        "Wispr Flow 更新说明",
+        "版本发布记录"
+      ],
+      "source_urls": [
+        "https://wisprflow.ai/whats-new",
+        "https://releases.sh/wispr-flow/releases"
+      ],
+      "tags": [
+        "连续听写",
+        "默认值",
+        "信任设计",
+        "海外竞品"
+      ]
+    }
+  ],
+  "demand_mining": [
+    {
+      "title": "用户听到一个新词，系统没有机会问一句",
+      "pain_point": "转写里出现一个人名或项目代号，第一次必然听错。用户改掉之后系统也不一定学到，因为不知道这是一个稳定的专有名词还是一次性的错字。",
+      "opportunity": "在转写结果里对低置信度的实体词加一个轻量标记，点一下弹出「这是人名吗」的是非题，确认后进入个人词典并显示已记住。一次确认即可长期生效，比让用户进设置手动添加便宜一个数量级。",
+      "priority": "high",
+      "evidence": "12 月 10 日谷歌两款转写模型都把「最多 1000 个自定义术语」列为核心能力；Wispr Flow 强调会读取个人词典与文件名作为上下文。两家都在抢同一件事：让专有名词一次就对。"
+    },
+    {
+      "title": "跨应用使用时听写状态不可见",
+      "pain_point": "用户在 A 应用说完切到 B 应用，不确定上一段录音是否还在继续、是否已经停止。这种不确定会让用户反复点麦克风，产生重录与截断。",
+      "opportunity": "把「当前是否在听」做成系统级可见状态（悬浮胶囊或状态栏标识），并在切换应用时给一次轻提示。技术上需要处理后台录音权限，设计上必须保证状态标识在任何界面都不遮挡内容。",
+      "priority": "medium",
+      "evidence": "12 月 10 日 Wispr Flow 上线跨应用连续听写，说明跨应用场景真实存在；其说明中也承认关闭应用会结束听写，边界需要明确告知用户。"
+    },
+    {
+      "title": "会议场景里说话人分离缺失，纪要变成一锅粥",
+      "pain_point": "多人会议转写后所有话混在一起，用户无法分辨谁说了什么，整理出的纪要在指派任务时容易张冠李戴。这正是用户最不信任 AI 纪要的地方。",
+      "opportunity": "在会议模式下提供说话人标签，并允许用户点标签改写为真实姓名。优先保证「不瞎指派」——不确定的负责人一律留空并标黄提示补充，而不是根据语义猜一个名字填进去。",
+      "priority": "high",
+      "evidence": "12 月 10 日谷歌 Transcribe 1 支持 15 分钟以内录音分离最多 8 位说话人；微信输入法官方说明亦自划红线「整理不得凭空指派原话未指定的负责人」。"
+    }
+  ],
+  "hot_news": [
+    {
+      "title": "谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1",
+      "summary": "12 月 10 日谷歌推出两款转写模型，批量版支持 93 种语言、最长 8 小时音频、词级时间戳与最多 8 位说话人分离；实时版支持 88 种语言流式处理；均可添加最多 1000 个自定义术语，速度比上代快约 30%。",
+      "source": "Google AI 官方",
+      "source_urls": [
+        "https://radar.suversal.com/weekly/2026-W50"
+      ],
+      "tags": [
+        "转写",
+        "谷歌",
+        "API"
+      ]
+    },
+    {
+      "title": "Claude Duet 结束研究预览，向 150 多个国家开放",
+      "summary": "12 月 10 日 Anthropic 宣布 Claude Duet 结束研究预览，向 Pro、Max、Ultra 与 Team 用户开放且取消等待名单，覆盖 iOS、Android、Mac 与网页，欧洲经济区、英国与瑞士暂未开放。",
+      "source": "Anthropic 官方",
+      "source_urls": [
+        "https://claude.com/resources/articles/claude-duet"
+      ],
+      "tags": [
+        "智能体",
+        "Anthropic",
+        "发布"
+      ]
+    },
+    {
+      "title": "谷歌 DeepMind 发布 AlphaFold Kinome",
+      "summary": "12 月 10 日谷歌 DeepMind 发布基于 AlphaFold 3 的 AlphaFold Kinome，预测激酶如何通过磷酸化调控靶蛋白，联合 EMBL-EBI 开放 6 个物种超过 1.5 亿条激酶信号预测；372 种人类激酶盲测中已知激酶通常进入前 12 位。",
+      "source": "科技日报",
+      "source_urls": [
+        "https://www.stdaily.com/web/gdxw/2026-12/14/content_628518.html"
+      ],
+      "tags": [
+        "AI4Science",
+        "谷歌",
+        "生命科学"
+      ]
+    },
+    {
+      "title": "Wispr Flow 上线跨应用连续听写",
+      "summary": "Wispr Flow 更新至 2.0.9，新增 Continuous Dictation，开启后切换应用不必重新开始听写，关闭应用则结束听写；该功能默认关闭。iOS 端 Notetaker 可从主屏、锁屏或操作按钮启动。",
+      "source": "Wispr Flow 更新页",
+      "source_urls": [
+        "https://wisprflow.ai/whats-new"
+      ],
+      "tags": [
+        "海外竞品",
+        "连续听写",
+        "交互"
+      ]
+    },
+    {
+      "title": "千问办公推出餐饮行业版",
+      "summary": "12 月 10 日千问办公面向餐饮商家推出行业版，原生打通淘宝闪购、客如云等平台与 SaaS，商家用一句话即可调取数据、完成分析、生成经营方案，在行业模式中切换至餐饮经营即可体验。",
+      "source": "艾媒网",
+      "source_urls": [
+        "https://www.iimedia.cn/c1088/121536.html"
+      ],
+      "tags": [
+        "办公",
+        "垂直行业",
+        "阿里"
+      ]
+    },
+    {
+      "title": "豆包输入法移动端更新至 1.5.9",
+      "summary": "应用商店信息显示豆包输入法移动端于 12 月 8 日前后更新至 1.5.9，延续语音为核心的产品结构，宣传无网弱网也能流畅使用，并提供点击与长按两种语音触发方式。",
+      "source": "应用商店",
+      "source_urls": [
+        "https://sj.lenovomm.com/redsea/com.bytedance.android.doubaoime"
+      ],
+      "tags": [
+        "豆包",
+        "竞品",
+        "更新"
+      ]
+    },
+    {
+      "title": "路透社：DeepSeek 拟以约 2500 亿美元估值冲刺科创板",
+      "summary": "12 月 10 日路透社援引知情人士称，DeepSeek 正寻求以约 2500 亿美元估值 IPO，计划 2027 年 2 月 6 日前递交申请，有望明年年中登陆科创板；公司未回应，时间表与估值尚未最终确定。",
+      "source": "腾讯新闻",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261210A0E05Z00"
+      ],
+      "tags": [
+        "DeepSeek",
+        "IPO",
+        "资本"
+      ]
+    },
+    {
+      "title": "Meta FAIR 发布单一编码器处理五类脑电记录",
+      "summary": "12 月 10 日 Meta FAIR 发布可用同一编码器处理五种脑记录类型的研究成果，指向跨模态生理信号统一建模。",
+      "source": "AI 周报",
+      "source_urls": [
+        "https://atlas.prashish.com/weeks/2026-12-07"
+      ],
+      "tags": [
+        "研究",
+        "脑机",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Siri 联合创始人发起 AI 购物智能体开放协议",
+      "summary": "12 月 10 日消息，Siri 联合创始人 Tom Gruber 与 Ben Vigoda 合作成立非营利组织 Agentic Ecommerce Commons，计划制定面向 AI 购物智能体的开放通信协议，关注智能体究竟代表谁的利益。",
+      "source": "凤凰科技",
+      "source_urls": [
+        "https://tech.ifeng.com/c/8ykg7dXkPx0"
+      ],
+      "tags": [
+        "智能体",
+        "协议",
+        "电商"
+      ]
+    },
+    {
+      "title": "红帽把自主智能体纳入运维管控体系",
+      "summary": "红帽发布 Red Hat AI 3.6，扩展企业 AI 平台并首次把自主智能体纳入严格的运维管控，同期推出 AI 服务增强功能。",
+      "source": "极新早报",
+      "source_urls": [
+        "https://www.163.com/dy/article/LE3ICSTB05562DGT.html"
+      ],
+      "tags": [
+        "企业",
+        "治理",
+        "红帽"
+      ]
+    },
+    {
+      "title": "阿里与字节被曝在 AI 视频模型上互相限制",
+      "summary": "12 月 10 日前后多家媒体讨论阿里与字节在 AI 视频模型上的「二选一」争议，被解读为大厂云业务在模型层的代理人之战。",
+      "source": "AI 日报",
+      "source_urls": [
+        "https://blog.zgyun.com.cn/posts/ai-daily-2026-12-10"
+      ],
+      "tags": [
+        "阿里",
+        "字节",
+        "竞争"
+      ]
+    },
+    {
+      "title": "Voice Arena 与 Artificial Analysis 对流式转写给出公开排名",
+      "summary": "谷歌 Live 1 在 Voice Arena 的流式错误率与实体准确率排名第一，而 Artificial Analysis 给出的 2.6% 流式错误率排在第三，不同口径的排名差异被行业广泛引用。",
+      "source": "海外媒体报道",
+      "source_urls": [
+        "https://www.163.com/dy/article/LDTJVDR205561FZM_pdya11y.html"
+      ],
+      "tags": [
+        "评测",
+        "口径",
+        "转写"
+      ]
+    },
+    {
+      "title": "多份行业日报主题落在多模型编排与云端执行",
+      "summary": "12 月 10 日多份行业日报把当日主题概括为企业智能体加速多模型协作，小米探索循环模型提效、Midjourney 强化生成纠错等方向同时出现，智能体进入邮箱与支付场景。",
+      "source": "AI 日报",
+      "source_urls": [
+        "https://www.alldu.cn/category/ai-daily"
+      ],
+      "tags": [
+        "办公",
+        "智能体",
+        "趋势"
+      ]
+    }
+  ]
+}
