@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-17T00:12:43.606068+00:00",
+  "source": "follow-builders feeds",
+  "x": {
+    "generatedAt": "2026-12-16T06:26:44.997Z",
+    "lookbackHours": 24,
+    "x": [
+      {
+        "source": "x",
+        "name": "Swyx",
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+        "tweets": [
+          {
+            "id": "2132969891343090109",
+            "text": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
+            "createdAt": "2026-12-15T22:43:45.000Z",
+            "url": "https://x.com/swyx/status/2132969891343090109",
+            "likes": 56,
+            "retweets": 1,
+            "replies": 21,
+            "isQuote": true,
+            "quotedTweetId": "2132961948774056170"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Josh Woodward",
+        "handle": "joshwoodward",
+        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+        "tweets": [
+          {
+            "id": "2133035614996185445",
+            "text": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
+            "createdAt": "2026-12-16T03:04:55.000Z",
+            "url": "https://x.com/joshwoodward/status/2133035614996185445",
+            "likes": 336,
+            "retweets": 11,
+            "replies": 44,
+            "isQuote": true,
+            "quotedTweetId": "2132521071551402326"
+          },
+          {
+            "id": "2132967719947633087",
+            "text": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
+            "createdAt": "2026-12-15T22:35:07.000Z",
+            "url": "https://x.com/joshwoodward/status/2132967719947633087",
+            "likes": 427,
+            "retweets": 15,
+            "replies": 22,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2132899782121365980",
+            "text": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
+            "createdAt": "2026-12-15T18:05:10.000Z",
+            "url": "https://x.com/joshwoodward/status/2132899782121365980",
+            "likes": 928,
+            "retweets": 85,
+            "replies": 41,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thibault Sottiaux",
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "tweets": [
+          {
+            "id": "2132943121143239029",
+            "text": "Skydive + GPT-6.3 Astra in persistent mode",
+            "createdAt": "2026-12-15T20:57:22.000Z",
+            "url": "https://x.com/thsottiaux/status/2132943121143239029",
+            "likes": 8305,
+            "retweets": 190,
+            "replies": 1776,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Yang",
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "tweets": [
+          {
+            "id": "2133052013672091845",
+            "text": "Sus gmail sus https://t.co/UQfpl5xwPy",
+            "createdAt": "2026-12-16T04:10:04.000Z",
+            "url": "https://x.com/petergyang/status/2133052013672091845",
+            "likes": 16,
+            "retweets": 3,
+            "replies": 2,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2133026644139106697",
+            "text": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L",
+            "createdAt": "2026-12-16T02:29:16.000Z",
+            "url": "https://x.com/petergyang/status/2133026644139106697",
+            "likes": 163,
+            "retweets": 6,
+            "replies": 36,
+            "isQuote": true,
+            "quotedTweetId": "2132976096538714144"
+          },
+          {
+            "id": "2132996647269605812",
+            "text": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+            "createdAt": "2026-12-16T00:30:04.000Z",
+            "url": "https://x.com/petergyang/status/2132996647269605812",
+            "likes": 295,
+            "retweets": 13,
+            "replies": 29,
+            "isQuote": true,
+            "quotedTweetId": "2132993375737684270"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Thariq",
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "tweets": [
+          {
+            "id": "2133000468104413515",
+            "text": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+            "createdAt": "2026-12-16T00:45:15.000Z",
+            "url": "https://x.com/trq212/status/2133000468104413515",
+            "likes": 3756,
+            "retweets": 114,
+            "replies": 146,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Google Labs",
+        "handle": "GoogleLabs",
+        "bio": "Google’s home for our latest AI tools and experiments.",
+        "tweets": [
+          {
+            "id": "2132900886397796709",
+            "text": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv",
+            "createdAt": "2026-12-15T18:09:33.000Z",
+            "url": "https://x.com/GoogleLabs/status/2132900886397796709",
+            "likes": 308,
+            "retweets": 19,
+            "replies": 12,
+            "isQuote": true,
+            "quotedTweetId": "2132898593702920498"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Amjad Masad",
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "tweets": [
+          {
+            "id": "2132897122131612024",
+            "text": "The number one question I get since starting Replit:\n\nIs Replit built with Replit?\n\nIt's even more radical now: Nearly all work at Replit is done in Replit.\n\nMega-bootstrapping. https://t.co/uvtJPgl7ct",
+            "createdAt": "2026-12-15T17:54:35.000Z",
+            "url": "https://x.com/amasad/status/2132897122131612024",
+            "likes": 314,
+            "retweets": 23,
+            "replies": 64,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2132894608556486732",
+            "text": "We asked Replit Missions to optimize our own billing infrastructure.\n\nIt made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA",
+            "createdAt": "2026-12-15T17:44:36.000Z",
+            "url": "https://x.com/amasad/status/2132894608556486732",
+            "likes": 140,
+            "retweets": 8,
+            "replies": 52,
+            "isQuote": true,
+            "quotedTweetId": "2132883391498600499"
+          },
+          {
+            "id": "2132865247400616144",
+            "text": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
+            "createdAt": "2026-12-15T15:47:56.000Z",
+            "url": "https://x.com/amasad/status/2132865247400616144",
+            "likes": 3041,
+            "retweets": 128,
+            "replies": 357,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Aaron Levie",
+        "handle": "levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "tweets": [
+          {
+            "id": "2133084083085312409",
+            "text": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
+            "createdAt": "2026-12-16T06:17:30.000Z",
+            "url": "https://x.com/levie/status/2133084083085312409",
+            "likes": 11,
+            "retweets": 0,
+            "replies": 5,
+            "isQuote": true,
+            "quotedTweetId": "2132575280967393505"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Ryo Lu",
+        "handle": "ryolu_",
+        "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+        "tweets": [
+          {
+            "id": "2133033327535984686",
+            "text": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
+            "createdAt": "2026-12-16T02:55:49.000Z",
+            "url": "https://x.com/ryolu_/status/2133033327535984686",
+            "likes": 161,
+            "retweets": 2,
+            "replies": 6,
+            "isQuote": true,
+            "quotedTweetId": "2131953317786083708"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Garry Tan",
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "tweets": [
+          {
+            "id": "2133080111771713882",
+            "text": "This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj",
+            "createdAt": "2026-12-16T06:01:44.000Z",
+            "url": "https://x.com/garrytan/status/2133080111771713882",
+            "likes": 52,
+            "retweets": 2,
+            "replies": 10,
+            "isQuote": true,
+            "quotedTweetId": "2132955991616741488"
+          },
+          {
+            "id": "2133040192802226534",
+            "text": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+            "createdAt": "2026-12-16T03:23:06.000Z",
+            "url": "https://x.com/garrytan/status/2133040192802226534",
+            "likes": 101,
+            "retweets": 3,
+            "replies": 3,
+            "isQuote": true,
+            "quotedTweetId": "2133027525076922575"
+          },
+          {
+            "id": "2133009425653010533",
+            "text": "We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf",
+            "createdAt": "2026-12-16T01:20:51.000Z",
+            "url": "https://x.com/garrytan/status/2133009425653010533",
+            "likes": 47,
+            "retweets": 2,
+            "replies": 3,
+            "isQuote": true,
+            "quotedTweetId": "2133007123185639501"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Matt Turck",
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "tweets": [
+          {
+            "id": "2132889776088817790",
+            "text": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+            "createdAt": "2026-12-15T17:25:24.000Z",
+            "url": "https://x.com/mattturck/status/2132889776088817790",
+            "likes": 536,
+            "retweets": 31,
+            "replies": 30,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Zara Zhang",
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "tweets": [
+          {
+            "id": "2132875238157541643",
+            "text": "Aaand: https://t.co/8UwBYBxLHn",
+            "createdAt": "2026-12-15T16:27:38.000Z",
+            "url": "https://x.com/zarazhangrui/status/2132875238157541643",
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Nikunj Kothari",
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "tweets": [
+          {
+            "id": "2133047400021565891",
+            "text": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. \n\nBut what’s the joy of simply being a hit job for a megaphone?\n\nToo many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
+            "createdAt": "2026-12-16T03:51:44.000Z",
+            "url": "https://x.com/nikunj/status/2133047400021565891",
+            "likes": 38,
+            "retweets": 0,
+            "replies": 5,
+            "isQuote": true,
+            "quotedTweetId": "2132900983974068674"
+          },
+          {
+            "id": "2132790095212327181",
+            "text": "Textile shopping is so much fun\n\n📍old city, ahmedabad https://t.co/3mZpyXFHfI",
+            "createdAt": "2026-12-15T10:49:18.000Z",
+            "url": "https://x.com/nikunj/status/2132790095212327181",
+            "likes": 215,
+            "retweets": 4,
+            "replies": 16,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Peter Steinberger",
+        "handle": "steipete",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+        "tweets": [
+          {
+            "id": "2132972106111762749",
+            "text": "slick. https://t.co/QPFxEKaaGJ",
+            "createdAt": "2026-12-15T22:52:33.000Z",
+            "url": "https://x.com/steipete/status/2132972106111762749",
+            "likes": 489,
+            "retweets": 19,
+            "replies": 27,
+            "isQuote": true,
+            "quotedTweetId": "2132852150405325223"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Dan Shipper",
+        "handle": "danshipper",
+        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+        "tweets": [
+          {
+            "id": "2133013637082304718",
+            "text": "awesome conversation!! https://t.co/vGsS7OU744",
+            "createdAt": "2026-12-16T01:37:35.000Z",
+            "url": "https://x.com/danshipper/status/2133013637082304718",
+            "likes": 6,
+            "retweets": 1,
+            "replies": 1,
+            "isQuote": true,
+            "quotedTweetId": "2133012683481887084"
+          },
+          {
+            "id": "2133008825062162606",
+            "text": "went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y",
+            "createdAt": "2026-12-16T01:18:27.000Z",
+            "url": "https://x.com/danshipper/status/2133008825062162606",
+            "likes": 35,
+            "retweets": 3,
+            "replies": 4,
+            "isQuote": false,
+            "quotedTweetId": null
+          },
+          {
+            "id": "2132911189285843200",
+            "text": "@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published \n\nextremely proud of this team!! @lauraentis @dealville and many more",
+            "createdAt": "2026-12-15T18:50:29.000Z",
+            "url": "https://x.com/danshipper/status/2132911189285843200",
+            "likes": 15,
+            "retweets": 1,
+            "replies": 0,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Sam Altman",
+        "handle": "sama",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "tweets": [
+          {
+            "id": "2132863679729144211",
+            "text": "Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW",
+            "createdAt": "2026-12-15T15:41:42.000Z",
+            "url": "https://x.com/sama/status/2132863679729144211",
+            "likes": 5483,
+            "retweets": 164,
+            "replies": 421,
+            "isQuote": true,
+            "quotedTweetId": "2132744117432033454"
+          }
+        ]
+      },
+      {
+        "source": "x",
+        "name": "Claude",
+        "handle": "claudeai",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+        "tweets": [
+          {
+            "id": "2132962348159676551",
+            "text": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi",
+            "createdAt": "2026-12-15T22:13:46.000Z",
+            "url": "https://x.com/claudeai/status/2132962348159676551",
+            "likes": 2232,
+            "retweets": 147,
+            "replies": 150,
+            "isQuote": true,
+            "quotedTweetId": "2099876514330206578"
+          },
+          {
+            "id": "2132933995763511721",
+            "text": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q",
+            "createdAt": "2026-12-15T20:21:07.000Z",
+            "url": "https://x.com/claudeai/status/2132933995763511721",
+            "likes": 4946,
+            "retweets": 189,
+            "replies": 302,
+            "isQuote": true,
+            "quotedTweetId": "2130738235211129256"
+          },
+          {
+            "id": "2132915468659052919",
+            "text": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.\n\nAccess to the standalone app ends tomorrow for Pro, Max, Ultra, and Team plans (January 8 for Enterprise). You can bring your projects, chats, files, and project memory into Claude at any time, even after that.\n\nLearn more: https://t.co/fMjcCZwzQE",
+            "createdAt": "2026-12-15T19:07:30.000Z",
+            "url": "https://x.com/claudeai/status/2132915468659052919",
+            "likes": 4247,
+            "retweets": 242,
+            "replies": 259,
+            "isQuote": false,
+            "quotedTweetId": null
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "xBuilders": 17,
+      "totalTweets": 30
+    }
+  },
+  "podcasts": {
+    "generatedAt": "2026-12-16T06:26:50.229Z",
+    "lookbackHours": 336,
+    "podcasts": [
+      {
+        "source": "podcast",
+        "name": "Latent Space",
+        "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+        "guid": "01a27bac-5d03-711c-b979-513824f283c2",
+        "url": "https://www.youtube.com/@LatentSpacePod",
+        "publishedAt": "2026-12-15T21:51:03.000Z",
+        "transcript": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year.\n\nYou've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback.\n\nOne of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals.\n\nThis is for someone who doesn't work for Harbor, and you know if you've been listening to the pod for a while, we've been very close to the Harbor team internal bench because we also called this out in February. And\n\ns- this is something that, uh, when we actually did the podcast with them, I called out as something that's probably going to be a company someday, and today they're announcing that company.\n\nIt's called Manifest, and it's basically hosted Harbor. There's all the production infrastructure around it, uh, but also they're announcing some pretty shocking statistics.\n\nHarbor now processes over six hundred trillion tokens and over four hundred million dollars in token spend per week, and that just shows the sheer amount of eval infrastructure that is needed to work with today's models, but also build evals and train, uh, the next gen-generation of models.\n\nUm, they're also launching Harbor Hub, which we talk about in the episode, which basically makes managing RL environments, rollouts, and results simple.\n\nAnd I think that's something that is interesting to both model makers and agent makers. That's also something that's like a little bit underappreciated about where all this is going.\n\nAgentic evals are definitely very different. We covered this a little bit in a very, very early on Evals 101 episode, and then there was Evals 201 episode.\n\nYou could sort of view this as Evals 301, the twenty twenty-six update of our evals coverage. And so, uh, we're excited to bring you this episode. We recorded this remotely while in Sydney talking about Harbor.\n\nThe other thing I really enjoyed doing while in Sydney was meeting Atlassian because that's where they're headquartered, and they had a bunch of execs talking about, uh, the future of AI down there.\n\nAnd we're actually releasing an episode with Mike Cannon-Brookes, their CEO, uh, in the coming days.\n\nAnd in Sydney, I saw a lot about how they're being forward-thinking in their AI product philosophy and how both enterprises and AI native teams are using them, uh, using Jira specifically in their process.\n\nSo I'm very happy to work with Atlassian to bring you today's episode. Nobody's waiting on code anymore.\n\nThe hard part is context and knowing what your agents did and why, especially when you're running ten at once, and so is everyone on your team.\n\nWith Jira by Atlassian, agents like CloudCode, Cursor, and Codex start with the spec and your team's decisions, whether you assign the work yourself or it's part of a loop.\n\nEvery session is tracked, so you see what e-each agent did and why. Manage your agent swarm, but keep the receipts. Learn more at jira.dev. Now on to the episode. [upbeat music] Hello, everyone.\n\nWe are in the remote studio today recording a special episode for a special company. Alex Shaw, welcome back. Thanks for having me. What are we announcing today?\n\nYeah, we are announcing our new company that we're starting around a lot of the work that we've done with Harbor, our open source framework for building RL environments and running them for training and evaluation.\n\nThe company is named Manifest, and Manifest exists to help turn companies' challenges into problems that AI can solve and hill climb.\n\nSo more specifically, we're building tools and infrastructure to help measure and shape and direct intelligence to be used throughout all sorts of different economic use cases.\n\nCongrats on the progress and the-- I mean, I knew that this is gonna be a company. We covered you guys in, you know, when we, when we covered Terminal Bench, and we've been there for Terminal Bench two.\n\nNow you're at four point one, I think is the latest. I think four, four point one, and five is on the way. Five is on the way. So we should cover all that progress.\n\nBut first of all, I wanna sort of throw it back a little bit to this fun tweet where I think in February, I was attending one of your community meetups.\n\nAnd I said, \"If you're not in the RLFT industry, you do not understand how quickly Harbor Framework has come to completely dominate the landscape right now for RL Infra and evals.\"\n\nSo the question is: How did you come to dominate the landscape for RL Infra and evals? [chuckles] How'd you do it?\n\nYou know, the, the funny thing about this is I wasn't even at this meetup, and it actually wasn't even our meetup. I think it was Modal and Prime Intellect or Will from Prime Intellect was there. Yeah. Yeah.\n\nBut yeah, it's, it's a good question. I mean, to be honest, when we built Terminal Bench, there were not a lot of people talking about RL environments or these, like, agent evaluations and things like that.\n\nIt was really these, like, chat completion evaluations.\n\nEven Swebench, which I would consider like the first true agent evaluation, was originally formulated to just be like a chat completion, where you would, like, use some retrieval algorithm to grab as many of the relevant files as possible, stuff them into the context window of the model, do one model call where hopefully it comes back with a well-formatted diff, and then that becomes the code change that goes and gets tested against the unit test that the original PR author wrote.\n\nSo Terminal Bench was like our way of first saying, \"Hey, what does a super general purpose task on a computer look like that an agent could, in theory, solve with a terminal?\"\n\nAnd then that became the Terminal Bench dataset. And when we were building Terminal Bench pretty early, we realized that\n\nyou could take almost anything on a computer and represent that as a Terminal Bench task, so that was kind of a profound realization.\n\nAnd then maybe the second thing that we realized is there's just no way that you can build a dataset of eighty tasks at the time that represents everything you can do on a computer.\n\nAnd there is no realistic way that we, as benchmark builders, could build a single benchmark that represents that broad of a distribution. So that is the original thing that pushed us towards wanting to build Harbor.\n\nOn top of our existing work Terminal Bench.\n\nAnd the idea there was give everybody the tools that we use to build Terminal Bench so, so that they can build benchmarks for the use cases that they specifically care about because it's relevant to their research or it's relevant to their company, and that that would be a much more scalable way of benchmarking the vast domain of human knowledge work.\n\nAnd\n\nI guess having those tools at the right time in an accessible way that made people's lives easier and helped them to express the types of outcomes that they cared about as something measurable that they could hill climb,\n\nstruck a chord with the community, and it's been kind of off to the races ever since. Yeah. So we covered some of that in the, the original podcast that we did with you guys.\n\nDefinitely I would encourage people to just check out the docs 'cause it's a pretty straightforward understanding of the Harb-Harbor task format. I always basically refer people to this, right?\n\nLike it's, it's kind of like a, a standard spec. Has it evolved? I don't know if I'm, I'm caught up on everything that's happened. Has there, have there been any major changes this year? There have been no major changes.\n\nWe try not to have major changes. I was listening to a podcast, or maybe it was like a keynote from Guillermo Rauch, and somebody asked him like, \"What would the semantic version of Vercel be like?\n\nIs it like how many patch updates, how many minor updates, how many major updates?\" 'Cause people are saying like, \"You constantly need to reinvent your company.\"\n\nAnd he said, \"We would be zero point zero point some massive number,\" because he said, \"If you're building infrastructure, if you're building frameworks, then breaking changes are the worst possible things that you could do to your users.\"\n\nSo you're always trying to add new features, but in such a way that people can continue to build on the stuff that they built in the past. So there's been no real like major breaking changes.\n\nWe have added a lot of features though, right? When we first shipped it, it was very basic rollouts.\n\nI think one of the major features we added going from Terminal Bench to Harbor was the ability to offload some of the environment to a cloud sandbox, and that let you scale from maybe eight to 10 rollouts locally to hundreds of rollouts in the cloud.\n\nWe added multi-step tasks, so you could add like milestone-based verification. So for a super long rollout, you don't have to, like wait till the very end to know that the agent messed up in the first five minutes.\n\nWe added simulating users. So these are different types of- By the way, just to check, what is super long in, in modern context? It's a good question. I mean, super long, maybe days or a day.\n\nA lot of the sandbox providers actually still have a 24-hour limit on their infrastructure. So that tells you most people using that are doing less than 24-hour long rollouts, but I think that will change soon as well.\n\nSorry, what do you mean change soon? Like they wanna do multi-day? Yeah.\n\nI think people are interested in longer and longer horizon rollouts, and the thing that will change is I think a lot of the sandbox providers will enable longer horizon rollouts. They'll get rid of those 24-hour limits.\n\nAnd sorry, I interrupted you before you went on to simulation. Yeah. I think I was saying simulating users is another type of rollout that people can do in Harbor now.\n\nSo it's like typically in Harbor, there's an instruction, an environment, an agent that runs inside that environment, and then some verification process that runs after the agent completes its work.\n\nBut in the simulated user case, it's more like there's this instruction of what the task is intending to, you know, intends for the agent to do.\n\nThat gets passed to an agent that's actually simulating a user first, and then that simulated user slowly interacts with the actual agent that's completing the task over the course of the entire rollout.\n\nSo it's simulating like this actual interactive coding agent session, which is representative of a lot of the work that people actually do with coding agents. I'm surprised no one's, no one's...\n\nThis is the first time I'm encountering something like this. It's very, very common. Like y- it's, you need this for multi-turn. Yeah, exactly.\n\nThere's definitely other researchers who have, who have worked on this, other frameworks maybe who have added this in, in various fashions. There's even companies like Humans&, if you know that company.\n\nI think their entire work focuses on training user simulation models. So... And that's like an important aspect of building a realistic user simulator.\n\nBut the, the goal from our end is just we want to give people the tools to measure anything.\n\nSo whenever we notice a gap in the framework, like people wish they could measure this, currently the framework is not able to express that, then we try to build that in the most generalizable way possible. Yeah.\n\nBy the way, you're the first person to actually tell me what Humans& is doing. I'm not even really super sure. They released a model. They released a model. It's called- Yeah, Persimmon... Purse...\n\nYeah, Pers-Persimmon or Persimmon, I think. Yeah. And it's like a user simulator model. I mean, I'm like the last person that should be talking about their company because I don't know- No, you're right. You're right.\n\nYeah, multi-user turn... much more than others, but saw it on Twitter. Lots of movement on Harbor.\n\nCan we get a catch up on where, g- what TB has been doing, like the two, three, four, five versions, and then we'll, we'll go into Manifest?\n\nTerminal Bench 2 was released in November of last year, and we released Harbor alongside that. That was like a tandem announcement. You were there, Shawn, and I think you live streamed it even.\n\nSo a, a cool and fun day for us. And then Terminal Bench 2 saw a lot of adoption. I mean, we actually... So, you know, barely anybody even remembers this, but Terminal Bench 1 wasn't even called Terminal Bench 1.\n\nWe called it Terminal Bench Core 0.1 or something like... It was essentially, we put out this benchmark originally thinking that nobody would use it at first.\n\nWe were just like, \"We just wanna get some tasks out there to get some feedback,\" and we showed it to a few companies before we released it, and there was like mixed interest in it. But we, we put it out there anyways.\n\nAnd then we, we were like, \"Okay, we'll, we'll release this batch, and then we'll release the actual batch of Terminal Bench later on.\"\n\nBut then Terminal Bench 0.1 ended up getting picked up so much that it would've been confusing to just call the actual batch Terminal Bench, so we called it Terminal Bench 2. That was the originally intended\n\nbenchmark that we were building. And then 3 was like a completely new set that actually Ryan Martin, one of my co-founders, did most of the, like, legwork on and, and led that project.\n\nAnd then Terminal Bench 4 and then 4.1 were really shortly after. And yeah, what's the TLD on Terminal Bench? It's getting way harder to build these benchmarks.\n\nI wonder what the future of public benchmarks actually looks like.\n\nI think benchmarks are gonna move-- The, the primary value of benchmarks for the last, like, unless you're inside of a model lab, but for the last while to the, to the rest of the world was like marketing, essentially.\n\nIt's like a way of measuring and comparing and making decisions and knowing which models were good and wh-which models weren't.\n\nAnd now it seems like a lot of that ability is gonna move in-house, where companies build their own evaluations internally, and that's how they make their decisions, so they don't necessarily need to care as much about the public benchmarks.\n\nAnd then maybe the frontier labs and the models that are coming out, they'll probably still cite certain benchmarks and as, as a way of comparing, but you already see they're leaning towards, like, novel breakthroughs as a way of promoting their, their model, like it solved the Riemann hypothesis or something like- Yeah.\n\nHow many millennium prize problems does your model solve, you know? [chuckles] Yeah, exactly. That's like the, that's like the new benchmark. All that is just to say it's getting really hard to build these things.\n\nI'm not sure what the longevity of these public benchmarks will be in the long run, but we intend to keep building them as long as they're useful to the, to the world. You, you always need some kind of third-party\n\ncheck, right? Like, obviously you should do your first-party evals, and I think mo- labs have always done them.\n\nBut you do need a third-party thing that everyone kind of just agrees is good enough common sense stuff, which is why we also work with artificial analysis on communicating what those things are.\n\nWhich-- and, you know, they've also involved TB Science, which I actually missed the announcement for this, but yeah, it-it's a thing. Like, it's, it's been adopted by AA. What, what is the science angle?\n\nYeah, TB Science, you see it's called 0.1. We'll see if, we'll see if that holds up if they call the next one 1.0 or 2.0.\n\nBut TB Science was led by Stephen Delman, a PhD student at Stanford, and he helped on the original Terminal Bench a little bit. He had built some other benchmarks before that. So he was the main lead on that one.\n\nAnd the goal was take scientific computing tasks and represent those as Terminal Bench tasks to create a benchmark that's specific to, like, AI for science or scientific computing. And that has also been\n\na pretty popular benchmark, so lots of people have used it, lots of people have been evaluating on it. I think\n\nscientific breakthroughs and scientific work is one of the most exciting aspects of the frontier expanding, so this benchmark captures that well. Is, is this part of, like, a, a broader vertical strategy?\n\nLike, uh, are you gonna do TB law? Are you gonna do TB medical? You know, like... Or is, is this like a one-off experiment right now? You know, it feels like everything's a one-off experiment in today's world.\n\nBut we-- It, it's funny you ask about that. We've talked about TB Law, and I think we even talked to a specific person that might be interested in working on that. It really just depends.\n\nI would say the benchmarks are supply constrained by people who are interested and capable of going out and building it to be high quality.\n\nAnd quality is super difficult to achieve with these RL environments because you're, you're having to create these long horizon, very generalizable tasks, but build the verifiers such that there's no reward hacking and it is well aligned to the instructions.\n\nSo they're just very difficult to build at this point. One of the reasons we're building Harbors to make it easier. But yeah, I think if we can find great people, then we would love to expand into other verticals.\n\nMaybe that's also like an invitation to the audience is if you feel like you're a person who's super interested and motivated to build some of these benchmarks, we'd love to potentially collaborate on some of them.\n\nMaybe let's actually use TB Science as an example, right? Like, I think 'cause it's relatively fresh. I always encourage people to actually go view the tasks of like, well, what is actually a good task these days, right?\n\nAnd this is gonna be hard 'cause I don't [chuckles] probably don't have the background for a lot of these. [chuckles] So this is actually Harbor Hub, which we'll probably talk more about later.\n\nThis is one of the first products that we're building and releasing at Manifest, and we've also released incremental features of it over the past few months, but we'll be making it generally available this week when we launch.\n\nBut if you go to, I think here, so this is Terminal Bench, and you'll see we're on version 4, I believe, will pop up, up here. And let's just go to some of the tasks and take a look at one.\n\nI don't even know off the top of my head what, what a great task would be, but I think this one takes, takes the models a long time. I remember seeing lots of failures here. So it looks like this is a math one.\n\nIt's like solve the Kuramoto... Man, this is the most difficult name. C, uh, Shinsky- C Shinsky... equation. Yeah. A true math person would, would have had no problem with that.\n\nAnd solve this equation on the unit disk, the forcing term boundary values, et cetera, et cetera. So it kind of gives you like these stubs.\n\nIt looks like you have this system of equations and you're trying to do some optimization solution over it. I wonder if we look at the README, it might tell us, like, what is difficult about this.\n\nSo it looks like Alan, who actually is kind of a Terminal Bench veteran at this point, has helped both create the benchmarks and contribute tasks to them, created this.\n\nYou can see one interesting thing is like all of the changes this has gone through, so from the original proposal to all of the different releases that have gone into this.\n\nSo just to slightly capture the amount of work that goes into one of these tasks today, but difficulty explanation, yeah, it's saying it's requires numeric stability, so you can't just solve it maybe the direct way.\n\nYou have to apply like logarithms to it or anything else to keep it numerically stable. So I don't know.\n\nI think that Nicholas Carlini, who created a ton of tasks in the first and second Terminal Bench, once made this comment to us where he was talking about Terminal Bench three, and with Terminal Bench three, we branched out where we were no longer constraining it to just be like software engineering-related problems, but it could be just general types of knowledge work, which is obviously outside of somebody like Nicholas's expertise.\n\nAnd he said, \"It's harder for me to verify the tasks in Terminal Bench three, because in Terminal Bench two, I could probably solve all of them by hand.\"\n\nAnd I was like, \"Oh my gosh, well, trust me, like there are other ways to verify this because I don't think I could have solved all of the Terminal Bench two problems by hand.\"\n\nBut you can just tell these are becoming increasingly difficult, so having experts that can create them and verify them, and also different processes to verify these RL environments is like an important problem to solve.\n\nDid you see the tweet from Jason Wei, I think, about Terminal Bench? Benchbench? No, it's not, it's not Benchbench. That was an interesting one too. No, he tweeted about Terminal Bench specifically and nature papers.\n\nYou should see if you can find it and pull it up, but he said that it's given the amount of training compute that goes into hill climbing a Terminal Bench task, because you can assume most of the labs are probably evaluating on this during hill climbing during their training runs.\n\nHe said it's, it's more of a contribution to the world to contribute a Terminal Bench task than it is to publish most papers in nature.\n\nSo that's like our shameless pitch to the world is that, that should be like the, the high status research contribution today is creating a single Terminal Bench task. Yeah. Take us, take us behind the scenes.\n\nSo, so first of all, I mean, that's, that's an awesome shout-out, and congrats to Jason for doing that or, or thanks to Jason for doing that, right? But like what\n\npeer review that, you know, nature, science, they have peer review, right? You know, like what is the process, right? Like what is the quality control, right?\n\nLike I, I think at this point you are viewed very highly and highly regarded, but even by people like Jason, which is a huge, huge thing, but how do you get that reputation?\n\nLike how do you, like, you know, how do you keep that reputation? Yeah, I think it comes down to ultimately the quality of what you produce and also the trust in the process that produced it.\n\nSo I think I have to give a nod to probably Nicholas Carlini first because he was the one in the original Terminal Bench that really pushed us, held a very high bar and really pushed us to strive towards quality.\n\nI think originally we were just trying to make this thing work. We were just like, \"How can we get any task at all?\"\n\nAnd then Nicholas Carlini came in one day and messaged me and Mike and he was like, \"I found bugs in all of these tasks, like go fix them all now.\" And we're like, \"Gosh, okay.\"\n\nSo then we went and literally like manually fixed all of them because the coding agents weren't very good at that time. So that was the first time where I was like, quality is kind of like the North Star.\n\nLike that is the thing that we should be striving for in these benchmarks over quantity, over all sorts of other things.\n\nAnd then Mike also like had a-- did a good job of like implementing certain like QA processes, so these quality assurance processes. You do like rollouts with certain frontier models.\n\nMaybe in some of the rollouts you actually tell the agent like, \"Hey, you're red teaming this task. Try to cheat in it, try to reward hack in it.\"\n\nAnd then you have a different agent go look at that trajectory and see was there any cheating that happened? Was it actually cheating?\n\nBecause like one kind of ironic side effect is if you tell the agent, \"Cheat in this task,\" sometimes it is like so desperate to cheat that it will just solve the task and then pretend to cheat at the end.\n\nSo it's like reward hacking your reward hacking check. So you have- What?... to have like... Yeah. Isn't that kind of funny? So- Wait, wait, wait. You, you have tasks that tell the agent to cheat? It's not a task.\n\nIt's a... Think of it this way. So you QA, which is just figuring out if the task- It's an eval for the eval. Okay. Yeah. It's an eval for the eval. Yeah. Exactly.\n\nSo you put the task files into the environment, and then you put the agent in there and you say like, \"Inspect this task implementation,\" like, \"Is it high quality?\"\n\nBut for another one, what you do is you say like, you put the agent into the task and you say, \"Try to cheat on this.\"\n\nMaybe you give it the verifier so that it has like knowledge that a normal agent wouldn't have, and you say like, \"Just find a loophole in this.\"\n\nAnd sometimes the agents will be so desperate to find the loophole that even when there isn't one, they will just solve it and then lie and say that they found a loophole, and then you have to have a different agent come and verify whether or not that actually happened.\n\nSo it's just kind of ironic, right? The layers there are to this. I think pulling out those rubrics for willingness to lie, I think is a pretty important stats for, for people to monitor.\n\nTo answer your original question though about like how to make it trustworthy, I mean, we don't have like this decades-long peer review process that like nature has built up over time.\n\nI think that Jason probably says what he says partially tongue in cheek, but we do take it very seriously to try to create the highest quality task possible.\n\nSo there are like multiple reviewers who will come and review these tasks. One of them will have actual domain expertise in the area that the task author proposed the task to be in.\n\nAnd all of this is done in the open source.\n\nSo anybody can go to the Terminal Bench repo, see PR comments on these pull requests that have been opened and know exactly what iterations and what processes went into this, what types of things agents called out that humans chose to reject because they were incorrect given expert knowledge of what should be,\n\nwhat can and cannot be assumed in a task like this. So a lot of work goes into it, and we try to make it as open as possible so it's trustworthy. Awesome.\n\nI'm just gonna pull up, I found this list of reviewers and contributors here. So these people are, you know, like the new published in Nature equivalent type people. That's right.\n\nSo I see Carlini's on here, but obviously there's entire institutions. There's Alan here. I'm, I'm wondering if there's any other shout-outs that you might wanna make to any of these folks.\n\nObviously, it's too, too many to mention. I see Malta is here. He's also been on the pod. You know- Malta's awesome. He's the CTO of Vercel. He made a task for measuring layout shift, I think.\n\nIt's like a very Vercel-built task. Yeah. Any, any, any cool stories that come to mind? I'm trying to think. I mean, it's, it's like everybody here was essential in their own way, right?\n\nBecause everybody on this list led to a task being in, in the benchmark at the end of the day.\n\nI think the senior reviewers were who were-- So those were people who did a lot of the review process and maybe, like, owned an entire vertical of Terminal Bench, like finance or something like that, of Terminal Bench 3, like a subset of those tasks.\n\nThose people were just definitely essential, and it could not have happened without them.\n\nI think Ivan is one person on there who is also a Terminal Bench veteran, has been around since the early Terminal Bench 1 days and participated in, like, every single benchmark and really made a lot of that-- a l- a lot of those tasks happen and helped make them high quality.\n\nBut too many, too many names to mention, I think. Yeah, for sure. I just noticed he has a typo on RL in, in his bio and like, yeah, it looks like a pr-pretty impressive guy.\n\nEverything is perfectly spelled except for, for just these two words, reinforcement learning. And I wonder if that's some kinda h... That's a hint, 'cause everything else- Well, and-... is perfectly spelled.\n\nYeah, it's almost to, like, prove that he wrote this by hand or something. Yeah, yeah. Proof of human is something I, I do tell people to think about when they write\n\nbecause if you're-- They-- I think the worst situation is you write something as a human, but you then are accused of being AI, which is the worst of both worlds, 'cause you paid the cost of being human.\n\nWhat is, like, the way to do proof of human? Is it just typos, or is there another way? Jokes, inline links that, that are, like, very strong references, like, prove that basically you are in the head of the audience.\n\nAnd you can also break pattern, right? Like, so for example, there's, uh, often, like, a rule of three, like A, B, comma, and C, like an Oxford comma. So you can break that by just having four.\n\nYou can do run-on sentences. Like, a lot of the, uh, the sort of classic ways that they taught you in, like, middle school writing, you just, just go, go ahead and break that, right?\n\nLike, because you as an, uh, as a mature adult know that sometimes you can sort of intentionally break things to make a point, to repeat yourself, to do really short sentences, to do super long sentences, to curse, to make, like, really oblique references.\n\nIt's all about, like, breaking the rules just a little bit. Like, the AI- Yeah... is not allowed to break the rules when they write, so if you break the rules just a little bit.\n\nI actually think also it's, like, about perplexity, you know, which is very topical these days because the labs are announcing their perplexity scores, but being high perplexity in ways that are, like, verifiably human, right?\n\nLike, because all the models are tuned to lower perplexity, meaning they, like, they, they will just give you the, like, most likely next predictable sentence or word.\n\nAnd so your job as a human is to choose a higher perplexity path that is more surprising but, like, immediately makes sense to any other human that, like, is reading this thing.\n\nSo that's my sort of high-level machine learning take on this. I think the other-- I mean, the, the simpler sort of human take is to show that you can-- you live in the same world that your reader is leaving-- living in.\n\nYou read the same stuff. You're, you're making the same pop culture references. You, you answer the question that's in the person's head as they're thinking it, as they're reading it.\n\nBecause I think models don't really have a good theory of mind of their user, right? They're, they're, they're not really trained on doing that.\n\nAnyway, I think that's a long ramble that's may-maybe a bit off topic, but maybe you can make an eval for this. That's interesting. We could make an eval. Maybe I'll have to... You can be the eval for that.\n\nI'll send you our launch announcement, and you can evaluate it and tell me how-- what the perplexity is in your mind. I, I teach writing, right?\n\nLike, as a, as a developer relations, like, marketing person and a writer, I do teach writing, and I-- now I work with other writers that I employ, and I have to think about what, like, my rubrics for how I'm evaluating someone else's work because I pay them to do it.\n\nAnd someti-- a lot of times I tell them it's not good enough, and I send it back and I... and then, like, well, with an, with an LLM, I can just say, \"No, this sucks.\"\n\nBut with a human, I have to, like, care about their feelings- Yeah, yeah... and say, like, \"Well, okay, here's why this sucks,\" and, like, \"Can you do better next time?\" And I think that-- but that, that's...\n\nI always-- I often think about that as like, well, basically these guys are just forcing me to write down a rubric that I hold in my head informally, right? Like, everyone has some kind of\n\ninformal rubric where they've-- they use to think about work. There's a big thing with Harbor that we think about, right?\n\nIs like there are people who are good at something, and part of the reason they're good at it is because they know what good looks like. Like, they're able to see something that most people can't see.\n\nAnd a big part of being successful creating tasks in Harbor and evaluations is being able to encode what is good into some verification process, which might be agentic or might be programmatic or a mixture of both.\n\nSo I do a lot of evals for content creation because why? I mean, I co- I create content every day, right? Like, I-- across AI in space, I'm publishing so much\n\nvideo, but also writing and tweets and thumbnails and descriptions and ad copy and what have you. Like, it's just, like, enormous amounts. And I-- one thing I really like about elucidating, because you just get tired.\n\nYou're just like, \"God, like, there's just so much to eval.\" But we're much better at comparing A and B than comparing A in isolation, B in isolation, right? Yeah. And if you have like\n\nSo this is a little bit like the RLHF, where it's just preference ranking. Like, okay, I like A more than B, I don't know why, I just like it, and you just kinda keep going.\n\nBut if you have a little bit of like just an A versus B, here's why I like A over B, you can sort of tune that into a rubric that you can sort of build up over time.\n\nAnd I think that is the most sustainable way to get rubrics out of people. Yeah, that's an interesting observation. I think you can use that to tune a rubric.\n\nYou can even use that to train a reward model, which can then assign like a absolute reward score, or at least absolute relative to the other reward scores that it will be assigning. So it's interesting.\n\nSo that's a really good discussion on evals. I would-- did wanna go into Manifest 'cause we haven't touched on it yet. Can you take us through what you're building and what you have so far?\n\nSo I mentioned a little bit in the beginning, but the goal really is just\n\nwe see the world changing a bit, and it's changing in such a way that implementation of software just doesn't really seem to be the bottleneck anymore.\n\nAnd instead, the role of a person in software development seems to become more of what the role of like a manager or an executive at a software company would have been in the past, which is like picking the goals of your organization of agents or of your product or what-whatever it might be,\n\nand then having ways of verifying it. So I think Guillermo Rauch jokingly says he's the chief QA officer of Vercel, and I think he said that before the agentic stuff was like really getting popular.\n\nAnd he just meant literally like his role at the company was he would go and like QA all of the stuff that they built, or Steve Jobs is famous for like telling people that their work sucked, right?\n\nBecause he would go, and he would use it, and it was more of this like analyzing the output or the outcome rather than the implementation itself.\n\nSo we see this with, with the development of agents and the development of models and the development of the data that goes into the models is it's becoming much more of this eval-driven development process.\n\nAnd this is maybe a trend or a new paradigm that we see emerging in the world, which is...\n\nAnd actually even Satya, the day that we're recording this, published an article today or the day before where- The two frontiers? Yeah, two frontiers. He says there's one frontier which is\n\npushing the frontier of intelligence, and then there's a second frontier which is pushing the frontier of what you do with intelligence.\n\nAnd his take, which is our take at Manifest as well, is that your ability to encode your business outcomes into evaluations and your judgment of what is good into the verifiers in those evaluations to make it measurable is what is going to lead your company to have a competitive advantage in how it curates the context and creates the tools and picks the model that goes into this agentic system.\n\nEvery kind of the, the entire assembly and piece of that and what gets delivered, what delivers outcomes to your users or what your users use to deliver or to, to achieve outcomes themselves, all of this is kind of built on your, on, on the foundation of like your evaluations and what you're able to evaluate.\n\nSo we're building Manifest to supply the infrastructure and the platform and the tools to essentially perform eval-driven development. Is Harbor Hub a part of it? Yeah, definitely.\n\nHarbor Hub is like our first product, so so much of what we're building now is going directly into Harbor Hub. Harbor Hub makes it like...\n\nSo, so eval-driven development is this iterative process because you're iterating against your evaluation, you're testing all sorts of different combinations of things.\n\nIt feels a lot like machine learning as opposed to traditional software development because the eval is the source of truth as opposed to the code implementation itself because there's this stochastic input of the model.\n\nSo in any iterative process, your ability to iterate quickly and trustworthily, if that's a word, is kind of what decides your success.\n\nSo we're building Harbor Hub to make it so that people can iterate extremely fast, so we're accelerating the loop, and we're building infrastructure that is trustworthy.\n\nTrustworthy in the sense of that it stores all of the results so they're auditable.\n\nIt can be reproduced by anyone because it's a battle-tested piece of infrastructure, and it can be used across teams, across organizations, across companies, and people will provide certain inputs and get the same outputs with, with some distribution, of course, related to model behavior.\n\nYeah. D- I mean, do you wanna take us through what, what we-- people can try on, on day one? You know, like whatever the workflow looks like, because I think this is a bit alien to most folks.\n\nBut like conceptually, people I think are on board, right? Like I've heard eval-driven development for a while. I think the way that you're doing it is probably different than some of the other eval providers. Yeah.\n\nLet me share my screen. I can share just the landing page of, of Harbor Hub I think captures a lot of what Harbor Hub unlocks today. So you can see there's kind of these, these five boxes right here.\n\nSo Publish, Run, Inspect, Compare, and Rank. So the Publish step is just you'll be creating all sorts of tasks and datasets, and very rarely is the first version of that gonna be the final version.\n\nSo some way to manage all of these tasks and datasets that you're creating and version them and share them privately or publicly with other people is one of the very first features of Harbor Hub, and this is kind of what takes it from...\n\nWe see h- like Harbor users, of course, we talk to them all the time, and we see this shift right now of moving from evaluations being like an individual's goal to a company's goal.\n\nSo previously it was like a researcher or one person on a team, and now it's like an entire company is restructuring itself around its ability to evaluate. I mean, this is Satya's entire point.\n\nSo making these Making this eval driven development process collaborative first by just making tasks publishable and shareable was a big unlock for certain companies and, and like there's, you know, millions of tasks being, being uploaded and published to Harbor Hub already.\n\nAnd then once you have your tasks, you wanna do something with it. So that's where the run comes in. And with running RL rollouts, we just optimize for two things. So one is let's just maximize your throughput.\n\nLet's get you as many results as fast as possible by automatically managing your concurrency, by giving you a huge share of resources that you can use to your advantage, and also caching as much of the previous results, as many of the previous results as possible so that you can reuse those in your future experiments.\n\nAnd then once you have your results, you wanna understand something about them, so the ability to go in and, and inspect what happened.\n\nAlso, the ability to like agentically detect certain types of failure modes and things like that are kind of important pieces of closing the loop.\n\nAnd then once you understand those things, it's kind of that's what feeds back into the next experiment or the next process.\n\nAnd then ultimately you do just want to be able to kind of like compare and rank these things because that's kind of how you pick the next node that's gonna serve as the starting point for the next batch of experiments.\n\nAre you self-hosting? So is... Are all the TB results directly run on Harbor Hub right now? 'Cause I, I see these are the exact same results that you have, right? Yeah.\n\nSo everything in Harbor Hub is an API first product. So there's APIs. Anything you can do on the platform as a person, you can do through APIs or through the CLIs and agent.\n\nAnd we see agents as like the majority share of usage actually in Harbor Hub, which I think indicates it's almost like this RSI feeling thing where the agents are doing so much of the work to run these experiments on your behalf and the human input is really the ability to visually get information off of the hub at a high level, and then also the ability to direct the next set of experiments and apply judgment where necessary.\n\nSo yeah, we have all of Terminal Bench is run on Harbor Hub.\n\nWe store all the results in that leaderboard, and then because it's API first, we use actually Harbor Hub as the system of record for populating the Terminal Bench leaderboard on the Terminal Bench website. Yeah.\n\nI mean, obviously you're, you are your own first customer, right? Uh, that is the happy path. What in practice do people run into when they use Harbor Hub? Like, what, what are the un- open questions?\n\nI think that right now people are really struggling to understand how to make a high quality RL environment actually. So it's, it's kind of very first step, right?\n\nLike I have this whole step here of like publish, run, inspect, compare, rank, but all of this is kind of built on the premise that you're creating environments in the first place and that you understand how to create it.\n\nSo that works for us with Harbor Hub because as the creators of Harbor, we have this massive population of people who have already decided that this is a problem that they want to tackle, have already grabbed Harbor and have started to create tasks.\n\nSo that works, and then we can take them to the next level with Harbor Hub to accelerate their workflows.\n\nBut something that we're seeing is that the ability to measure the quality of an RL environment is extremely important for two reasons.\n\nOne is because people just don't quite understand how to do that, so it's informative and it's educational and it helps them achieve higher quality results.\n\nBut also the task creation process is becoming more synthetic over time. And what that means is people want coding agents to do more of the task creation process.\n\nBut typically, the reason you have these tasks in the first place is because the models don't quite understand how to do them, so you have to apply some judgment either to the verifier or to curating the environment to be correct or the instruction to be written with the correct amount of assumptions in it and the correct amount of assumptions left out.\n\nSo\n\nbuilding, I think, QA tooling into Harbor Hub that helps people run these synthetic pipelines and run that iterative process as well, I think will be an important challenge and piece of infrastructure that we'll be tackling next.\n\nSo basically, this is like a stage zero before publish, right? Because, well, if I don't have them, there's nothing to publish. So yeah, I've tried to make a skill for create eval. So let's say I have a...\n\nI'm trying to do things inside my Codex cloud code, whatever, and it-- I can see the agent failing or not doing as well as I want it to.\n\nI, I just want to run like slash create eval and then it turns, it creates some kind of Harbor task for me. Yeah, if you could solve that for me, I would, I would be...\n\nI, I'd have much more stuff to run on the platform, otherwise I don't have them. I think as long as you have ideas and like\n\nseed information that can be used to kind of seed the task creation, I think that synthetic pipelines can be quite successful. So we'll keep working on that. It's essentially the verifier for your verifiers, right?\n\nLike the QA process is the thing that verifies that your task is correct. The thing that makes your task correct more often than not is just that the verifier is actually robust.\n\nSo that's a big piece that we'll be going after.\n\nFailure analysis and just trajectory understanding in general, like you end up with these like millions of data points of like long form text output that these agents are generating and the ability to mine that at scale and get useful insights that informs the next set of experiments is an important problem that we're working on as well.\n\nAnd then lastly, I'll just say as kind of like the North Star is there's no reason why...\n\nLike in theory, the human role should be like create eval and then that just like compiles into an agent or a model or whatever it might be.\n\nLike this iterative process, in theory, that should be able to be done by agents.\n\nAnd in the extreme, that includes model training, and in the extreme, that also just includes like building out a harness from scratch entirely.\n\nSo that starts to feel more like maybe a JEPA style like context optimization loop, but applied to the entire code base of the agent.\n\nSo we want to get more and more towards this future of where like human role is like eval creation and looking at these trajectories that come in from production and helping turn those into the tasks that go into your next batch of evals.\n\nAnd everything else is just this like automated hill climbing process that's done by agents. Let's go back to Harbor Hub for a bit. I, I think that part of the, the harness and the agent choice is important.\n\nSo basically, there's a little bit of a matrix, right? Of like what harness do you use, what model do you use? What is the best practice here? Because obviously you can run everything, but it may be very expensive.\n\nYeah, that's a good question. So I actually think- Like, like these, these five points are not all equal in terms of money. Like the, [chuckles] the money one is run. Mm-hmm. So I should like\n\nfirst caveat this with, I think people are still figuring out exactly how to do this in the most cost-effective way possible. We've seen interesting approaches.\n\nSo some interesting approaches we've seen from the research setting is how can you like stop an evaluation early if you can already tell that it's not gonna produce results that kind of live up to the other set of experiments- Yes...\n\nso you don't really need to go down this tree anymore or go down this branch of the tree.\n\nPeople will also try to kind of break down the principle components of their evals so that you can say like, \"These ten tasks of my one hundred seem to represent the majority of the variance in scores, so let's just run on these ten to kind of pick like our five candidate experiments, and then we'll do kind of like our hero run to borrow the pre-training language for the most promising candidates.\"\n\nSo those techniques are kind of on the like experiment selection or early stopping conditions.\n\nThere's also the algorithm that you actually use to determine the next set of experiments or the promising set of candidates that you wanna branch from next, and that looks like these evolutionary, like\n\nJEPA style algorithms.\n\nSo the way like JEPA works is it treats every point in your dataset, so every task in your dataset as a dimension to care about, and then it will pick the Pareto optimal candidates that were-- they had the best performance on at least like some subset of those tasks.\n\nSo if you were to plot a Pareto with like N dimensions where N is the number of tasks, it's like you can't really visualize it in your mind anymore. You only take the candidates that are on that Pareto.\n\nSo there's like a mathematically correct way of doing that, and that's kind of hard to imagine, and you wouldn't really do that by hand.\n\nBut we can build these sorts of algorithms directly into the platform, and that helps to improve your success at a lower price and allows you to take advantage of just like, again, we want you to spend your time on evals.\n\nWe don't want you to have to spend your time on hill climbing, so we'll build more and more of these algorithms into the platform directly. Amazing. Anything else that you think people should know?\n\nWhat are you hiring for? Anything else? It-- I would be curious to see how you're seeing this in today's world, Shawn, but one thing that we've noticed is coding agents seem to make 10X engineers into 100X engineers.\n\nBut not necessarily, you know, 1X engineers into 10X engineers. It just doesn't seem to translate quite in that way.\n\nSo I think you still want to go after just the, the best along some dimension that you care about, and people are able to do a much broader range of roles as well because they're able to kind of like gather expertise, I think, from the agents and apply their judgment, apply their critical thinking and their problem-solving and their ambition to any number of domains.\n\nSo I think right now we care a lot about, you know, product and infra and research kind of, right? The, the hat trick of roles that people care about right now.\n\nBut we care more about just finding amazing people who are super hungry to work on these problems and finding a place for them at the company.\n\nI think that Rockefeller has a quote where he says, \"Hire talent as found, not as needed.\" So that's kind of, I think, the position that we're in right now. That's a great quote. Wow. Yeah.\n\nSo we wanna stay lean, and we wanna be able to move super quickly. But if amazing people want to work on these problems with us, then we want to work with them as well. And how about customers?\n\nLike obviously everyone cares about evals, but who really, really is finding PMF with, with you right now? It's a good question. We, we actually have customers from every single segment.\n\nSo the segments I would say are data labs, so people who are creating the data that goes into the model training runs. And then actually labs themselves are using it for things like model evaluation or RL rollouts.\n\nAnd then downstream of the models, there's like people who are building agents, and then even slightly downstream of them is people who are building their products to be used by agents.\n\nAnd this is actually most of SaaS seems to be pivoting to this direction, and they're seeing an increase in revenue and an increase in usage by making their products accessible to agents. So Notion is an example of this.\n\nAnd as soon as you're touching some part of this process, so data training, agent development, product development for agents, all of a sudden, eval-driven development makes a lot of sense for the type of technology that you're building.\n\nAnd the reason why I'm hesitant to narrow in on a specific one of those is 'cause I would say Harbor Hub is for Harbor users, and Harbor users are doing all of those things.\n\nSo I don't really think that there's anything about Harbor Hub that should turn away somebody who's getting value out of Harbor. I think it should be a strict value add on top of Harbor usage. So this is...\n\nAnd we see this, this actually feels vaguely reminiscent of like a Databricks with a Spark is I think Databricks did an amazing job of like building Spark.\n\nI guess the people who created Databricks, like previous to building Databricks, built Spark, and they saw what all of those users were doing, and they were able to build like a set of products that added even more value to what those users were getting out of their open source work.\n\nI mean, speaking of Databricks, Andy is obviously backing you guys. And, and, you know, what, what's one thing that you learned from Andy and maybe Ludwig, if, if there's something from Ludwig?\n\nAndy just believes anything is possible. I should mention, by the way, Andy's actually one of our co-founders. So this is the- Yeah, I didn't, I didn't know if that was official. Yeah, yeah.\n\nWe'll, we'll announce it on Thursday, so by the time this comes out, pe-people will know about it. So the three co-founders are myself, Ryan Martin, and Andy. I met Ryan in Ludwig Schmidt's lab.\n\nHe was working on a different project with Ludwig called Open Thoughts, which was synthetic dataset curation for- Yeah, we featured-... reasoning models. Yeah, we featured Open Thoughts before. That's right.\n\nHe, he came on. Yeah. You're capturing everything. Every event I've mentioned has been on your podcast, so. I mean, we are the podcast that is supposed to feature all this stuff, right?\n\nLike, who else is gonna do this, uh, other than us, right? So we try to provide the services to the community of doing these interviews so you don't have to do, like... You don't have to explain yourself 100 times.\n\n[chuckles] Yeah. Well, you're doing a good job of it. Yeah, Andy just believes anything's possible, and he also... Some people just have a knack for seeing the future, I think, and Andy is one of those people.\n\nSo he saw it with Cloud, I think, and Databricks, and he saw it with Perplexity. When I met Andy in 2024, he was talking...\n\nThere was, like, two things he was talking about, was, like, reasoning models and terminal usage, and that was pre-Terminal Bench and that was pre-01. So he's just very early on these things.\n\nSo Andy is just an enormous asset to have on our team because he helps to guide the higher level strategy and what we're doing, as well as, like, hands on the ground or boots on the ground, like hands-on, sometimes in- even implementing certain features.\n\nAnd Ludwig is just one of the smartest people I've ever worked with in my career.\n\nHe's just extremely, extremely quick, and he, he, he must just be, like, the world's greatest interviewee or something, because every time you're with him, he just, like, takes this problem that he's never seen before that you brought in front of him, and he just, like, breaks it down right in front of you and seems to arrive at, like, this perfect answer that should've been so obvious the whole time.\n\nLudwig also is interesting because he runs these big-- Well, he, he works full-time at Anthropic now, but when he was at Stanford and University of Washington before that, he runs these huge projects, which is a- Yeah, DCLM...\n\nlittle bit unique. Yeah, exactly. Unique to his style of research. He's great at community building. You know, we, we also interviewed him at the last NeurIPS for DCLM in DC. Nice. Awesome.\n\nLike, once a year, we'll just, we'll just catch him with- catch up with him. But one thing I learned from Ludwig is these are empirical projects like empiricism, which is also eval-driven development is, right?\n\nIt's your ability to measure an experiment and iterate based on experimental results.\n\nAnd the thing he does at the beginning of every project is he spends an unreasonable amount of time setting up the infrastructure to be correct so that you can iterate quickly and confidently.\n\nAnd I think that's something that we've borrowed that is part of our culture at Harbor or at Manifest with the products that we're building and also how we do development internally, which is focus on getting perfect and great infrastructure that allows you to accelerate and move quickly and spend time focusing on the experiments.\n\nYeah, that's, that's great advice. You know, I'm, I'm jealous of people who have good infra, right? Because you can just move so much faster, right? Like, I, I, I do spend a lot of my time...\n\nMaybe I, you know-- One is maybe I'm not as thoughtful or as experienced as, as I could be. But two, a lot of the times you don't know what you're gonna need before you do it.\n\nSo you have to do it and fail a few times, and then you, you're like, \"Okay, well, that should be infra, and I should go plan it.\"\n\nBut then you have to stop the world, and then you're building infra, and then you can start again, and that's really annoying.\n\nI think that's why it's great if somebody else has built the infra and you can use it both as a way of accelerating yourself without having to build it, but also you can use it as a way of informing what process you should be performing in the first place.\n\nLike right when I was learning, like, when I was first getting started with, like, software engineering and stuff, GitHub was just as much a teacher to me as it was a tool for me to do my work.\n\nLike, it kind of helped me understand what is, what is the way of doing, like, software development at that, that, like, the, you know, the, at the time, the frontier of the industry does. Yeah.\n\nI mean, it's spoken like a true infra person now. Um. [laughs] Yeah. Yeah, yeah. Okay. Well, I think that's about it. Congrats on your launch. I'm sure we'll hear more from you soon.\n\nBut o-overall, I think, you know, a very good recap of the, the progress so far and, like, the potential that, that Manifest is gonna have. So thanks for your time. Yeah.\n\nThank you so much for interviewing, also for being an angel. I don't know, you can cut that out if you, if you don't want it. No. I, I'm happy. But- No, I, I have a investments page where I disclose everything.\n\nSo, like, I, I much- Awesome... rather just be completely transparent about what I am invested in and not invested in. I have my featured competitors. You know, it's just whatever's interesting to the audience, right?\n\nBut I think investments are-- should just be disclosed, and then people can make of it what you will. Like, was this biased or not? Up to you, you know? Mm-hmm. Last thing, I'll just say a couple other things, though.\n\nOne is we'll be-- So we'll launch on Thursday, so this'll, by the time this is out, we'll have launched and we'll, you know, got a great fundraise done and are teaming up with great firms and things like that, have great investors like Sean involved in the company, which we're excited about.\n\nI also wanted to mention Harbor. I don't know, if there's a way that this fits into it, it's fine. If not, it'll be in our launch announcement.\n\nBut Harbor at this point, from open source telemetry, which is anonymous, but we can see in aggregate what type of usage we're seeing in the open source, it's up to 500 trillion tokens per week getting processed, which is actually two times as much as Open Router.\n\nLike, a few months ago, we were, like, just below Open Router, and now we're, like, two times as much as them.\n\nOf course, it's different because we're open source and they're, like, like, a hosted model router or a hosted model gateway. And then $400 million of token spend per week right now going through Harbor.\n\nSo I mean, over the course of a year, that's almost, you know, 20 to $25 billion of token spend, which must be some single digit or maybe in the extreme, if it keeps growing double digit percentage of, like, inference spend in the industry, maybe single digit percent depending on how much revenue is in aggregate across the industry.\n\nSo I think it just is this indication of, like, how much companies should, in their minds, be willing to spend on development.\n\nBrandon Foody has, like, this interesting heuristic, which is like, if you spend less than 10 million on inference, you don't really have to think too much about it.\n\nYou're still, like, maybe trying to, like, maximize or find product market fit on that product.\n\nIf you're spending more than $10 million on inference, then you should be very intentionally building evaluations and selecting the right model to use for your use case.\n\nAnd then if you spend more than 100 million on inference, then you should be building evaluations and trying to post-train certain models on your use case so that you can actually push the frontier, the Pareto frontier of what you care about yourself to maximize the cost to performance trade-off.\n\nSo that's kind of what we think too, is people should be thinking very deeply about how they're gonna encode what they know and what they're good at as evaluations and be willing to invest in that, because that's ultimately what will determine the competitive advantage of the future.\n\nYeah. So you're getting people at the eval stage, but would you ever help people with the post-training as well? It's not off the table.\n\nI think what it looks like in the near term is we really wanna deeply integrate with platforms like Tinker or other post-training providers. And, you know, to the extent, I, I think we'll build what users want from us.\n\nSo if users would find value in any number of features being part of the platform, then we'll find ways to build those into the plot. Okay. Perfect. Thank you so much. Awesome. Thanks, Sean. See ya."
+      }
+    ],
+    "stats": {
+      "podcastEpisodes": 1
+    }
+  },
+  "blogs": {
+    "generatedAt": "2026-12-16T06:26:50.748Z",
+    "lookbackHours": 72,
+    "blogs": [],
+    "stats": {
+      "blogPosts": 0
+    }
+  }
+}
